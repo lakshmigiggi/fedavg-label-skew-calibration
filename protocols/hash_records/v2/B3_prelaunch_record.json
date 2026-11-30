@@ -1,0 +1,27 @@
+{
+ "written_IST": "2026-11-26 18:07:35 IST",
+ "protocol_v2.md": "4e3b5049c8c6d17540601444fc4e11d72327e1f95768b12d19bc13f95e065341",
+ "v2_freeze_record.json": "9b2100b18a4ecbb2f3893081c0339efb06425f612462c9dcdb3688c2c1f9ccc9",
+ "train_B3.py": "4cb0c2918d6458fa7d2c9d647733508c7b5e420504488472c87fd6a48b8cd62e",
+ "analyze_B3.py": "6e1ac38cbbd3e8a825afea8cdc9548adb92094d1e2396f85847a2dce2937ca04",
+ "run_B3_batch.py": "02e9e3e056001c2311f4b435a27540a53cfb659b03a2f53723fa5560682ceed9",
+ "write_prelaunch_B3.py": "39abc352b3935e6ad712fb62a46a60e39fccc1121cc16566055e7c04e7936a50",
+ "make_B3_partition.py": "4073d048da23b43782c774a35820467fd22243af9ebde76d3401add4f1667f8b",
+ "deviation_log.md_at_prelaunch": "21d77beaf75883e461a350c060063ae14c1cc669f1a97f3e95314a2268d22236",
+ "brfss_processed.npz": "188cb127d2eab5328a354d2f287cb048595773f066fe4e99546548ed7bb4e341",
+ "E_2023_processed.npz": "517edd5ae40a229d657fb25eb4e92d7296d78998a22a905a1782395b78cb826d",
+ "model.py": "6a18378f6052610a08fa8d61f089f0ede248ab09fa743144e5bb93d4bf251134",
+ "natural_partition.npz": "faafc2236c3843971e8648928a6dfb55c50b42aecc52794c44d37ee5ab10b532",
+ "partition_matches_prefreeze_facts": true,
+ "inputs": {
+  "E_2023_processed.npz": "517edd5ae40a229d657fb25eb4e92d7296d78998a22a905a1782395b78cb826d",
+  "brfss_processed.npz": "188cb127d2eab5328a354d2f287cb048595773f066fe4e99546548ed7bb4e341",
+  "make_B3_partition.py": "4073d048da23b43782c774a35820467fd22243af9ebde76d3401add4f1667f8b",
+  "model.py": "6a18378f6052610a08fa8d61f089f0ede248ab09fa743144e5bb93d4bf251134",
+  "natural_partition.npz": "faafc2236c3843971e8648928a6dfb55c50b42aecc52794c44d37ee5ab10b532",
+  "natural_partition_record.json": "489c87621502d436b150653f2ca1f1cece927ad4315b427a107d09a662ea93d1",
+  "protocol_v2.md": "4e3b5049c8c6d17540601444fc4e11d72327e1f95768b12d19bc13f95e065341",
+  "v1_labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "v2_freeze_record.json": "9b2100b18a4ecbb2f3893081c0339efb06425f612462c9dcdb3688c2c1f9ccc9"
+ }
+}

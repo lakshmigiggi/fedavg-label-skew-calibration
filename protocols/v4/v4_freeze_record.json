@@ -1,0 +1,29 @@
+{
+ "freeze_IST": "2026-11-28 20:30:43 IST",
+ "dry_run": false,
+ "protocol_file": "protocol_v4.1_FINAL.md",
+ "protocol_sha256": "5f7321ff58c621e50840b33ba5a273943ee5c307f93dc1e27c14626d97665e7e",
+ "clarification_log_file": "clarification_log_v4.md",
+ "clarification_log_sha256": "b48836befe9ff6632ac928ab9454c645631d92809a7e2190b1fd44f74dac5f57",
+ "clarification_entries_approved": "1-14 (13 and 14 approved by the authors at the freeze)",
+ "check_proposition_file": "check_proposition.py",
+ "check_proposition_sha256": "8cda2ba9207d972269d59cbf6e72e5d3275a74dd24695dc4611741c9f4902d3b",
+ "scripts_sha256": {
+  "analyze_D2.py": "e4ace91d1307b9aafe43a371a2871f0a533b74fbaae1ed500b95ebbe3b7063d0",
+  "analyze_D3_subgroups.py": "aae8f83cdbcda6f3de61ae7fd7416e1b61961b17ca69a8f4f2c39692047aa26b",
+  "analyze_D4_outage.py": "3581e33aaae895fc0db422e39f04bf8f1c4bf828a5629e91d29c8bdc82f32ecd",
+  "core_v4.py": "d6627dbcd6f2e57b37f5a350231bf5f8a7079675dd8a8ebe81673c85585b8de8",
+  "dryrun_v4.py": "a44cf7a59137ee72c69f6ca650a4011d20e0257192742be98d33f6866dedb514",
+  "holm_v4.py": "c9273342c9c4505b586ac31a9a5095e673ffff7d4209831bfa880d0b55c20091",
+  "make_v4_covariate_partition.py": "b7ad39c562084035ea11d495775c51dafd48aec90c57a7d9bf4fdc4301e750d9",
+  "recalibrators.py": "d21f21ff5882214a9969b7808cb4efb2c1767f5c446ccbbed1552d6b1c06063d",
+  "redraw_fig3.py": "cf94c624e1c5ad2ca495e6e2aa4ebbfbffe054298650a5f183729830ed0e5f1c",
+  "run_D2_batch.py": "91cd4f4defce74f9d102e08467aa2b49f9aa75131578565214a90120e9369e99",
+  "subgroups_v4.py": "7398558f9397b84e077354e154bfd052860579196a89f8f63f80649eb43d0353",
+  "synthetic_D1.py": "db5d92961b2ff8e962d75a99f7c0346be3d7504c7eda216efcc62d05ce02b66b",
+  "test_v4.py": "b9ff24294d2bb66f310520d32837d41f3ea18daa232775bb6a75d69af1f57b17",
+  "train_D2.py": "2bbb3116894b011145890aef11dbba50b6f4cd422781818d33017faf4ae57a7b",
+  "write_prelaunch_D2.py": "a69d74f7e2157740931114d1f84bc40f53fe3f59b1e8909fbd8a269cba26ede8",
+  "write_v4_outputs_record.py": "d6ce6719b81fa7abf92c7f35e2b0fe4c2017faf829e104b8019fb698b0e52bed"
+ }
+}

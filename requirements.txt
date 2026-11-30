@@ -1,0 +1,12 @@
+# Python 3.13.14 (CPython, Windows AMD64)
+# Exact versions from `pip freeze` of the environment that ran every analysis, filtered to the third-party
+# packages the released scripts import (top-level imports found by parsing every script under scripts/).
+# torch was the CPU build; all training runs used one thread per process.
+joblib==1.6.0
+matplotlib==3.11.1
+numpy==2.5.2
+pandas==3.0.5
+scikit-learn==1.9.0
+scipy==1.18.1
+statsmodels==0.15.0
+torch==2.14.0

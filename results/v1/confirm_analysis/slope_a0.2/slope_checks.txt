@@ -1,0 +1,244 @@
+PASS  arm name outage allowed 
+PASS  arm outage given once 
+PASS  arm name control allowed 
+PASS  arm control given once 
+PASS  seeds are unique 
+PASS  outage 92: config test_data_loaded is False 
+PASS  outage 92: config no_test is True 
+PASS  outage 92: seed matches 92
+PASS  outage 92: no test keys in npz 
+PASS  outage 92: labels binary 
+PASS  outage 92: FIT and EVAL disjoint 
+PASS  outage 92: split indices inside y_val 
+PASS  outage 92: rounds array is 1..60 
+PASS  outage 92: shapes match the split (60, 17128) (60, 17126)
+PASS  outage 92: probs_eval finite and in [0,1] 
+PASS  outage 92: probs_fit finite and in [0,1] 
+PASS  control 92: config test_data_loaded is False 
+PASS  control 92: config no_test is True 
+PASS  control 92: seed matches 92
+PASS  control 92: no test keys in npz 
+PASS  control 92: labels binary 
+PASS  control 92: FIT and EVAL disjoint 
+PASS  control 92: split indices inside y_val 
+PASS  control 92: rounds array is 1..60 
+PASS  control 92: shapes match the split (60, 17128) (60, 17126)
+PASS  control 92: probs_eval finite and in [0,1] 
+PASS  control 92: probs_fit finite and in [0,1] 
+PASS  seed 92: y_val, fit_idx, ev_idx identical across arms 
+PASS  outage 102: config test_data_loaded is False 
+PASS  outage 102: config no_test is True 
+PASS  outage 102: seed matches 102
+PASS  outage 102: no test keys in npz 
+PASS  outage 102: labels binary 
+PASS  outage 102: FIT and EVAL disjoint 
+PASS  outage 102: split indices inside y_val 
+PASS  outage 102: rounds array is 1..60 
+PASS  outage 102: shapes match the split (60, 17128) (60, 17126)
+PASS  outage 102: probs_eval finite and in [0,1] 
+PASS  outage 102: probs_fit finite and in [0,1] 
+PASS  control 102: config test_data_loaded is False 
+PASS  control 102: config no_test is True 
+PASS  control 102: seed matches 102
+PASS  control 102: no test keys in npz 
+PASS  control 102: labels binary 
+PASS  control 102: FIT and EVAL disjoint 
+PASS  control 102: split indices inside y_val 
+PASS  control 102: rounds array is 1..60 
+PASS  control 102: shapes match the split (60, 17128) (60, 17126)
+PASS  control 102: probs_eval finite and in [0,1] 
+PASS  control 102: probs_fit finite and in [0,1] 
+PASS  seed 102: y_val, fit_idx, ev_idx identical across arms 
+PASS  outage 112: config test_data_loaded is False 
+PASS  outage 112: config no_test is True 
+PASS  outage 112: seed matches 112
+PASS  outage 112: no test keys in npz 
+PASS  outage 112: labels binary 
+PASS  outage 112: FIT and EVAL disjoint 
+PASS  outage 112: split indices inside y_val 
+PASS  outage 112: rounds array is 1..60 
+PASS  outage 112: shapes match the split (60, 17128) (60, 17126)
+PASS  outage 112: probs_eval finite and in [0,1] 
+PASS  outage 112: probs_fit finite and in [0,1] 
+PASS  control 112: config test_data_loaded is False 
+PASS  control 112: config no_test is True 
+PASS  control 112: seed matches 112
+PASS  control 112: no test keys in npz 
+PASS  control 112: labels binary 
+PASS  control 112: FIT and EVAL disjoint 
+PASS  control 112: split indices inside y_val 
+PASS  control 112: rounds array is 1..60 
+PASS  control 112: shapes match the split (60, 17128) (60, 17126)
+PASS  control 112: probs_eval finite and in [0,1] 
+PASS  control 112: probs_fit finite and in [0,1] 
+PASS  seed 112: y_val, fit_idx, ev_idx identical across arms 
+PASS  outage 122: config test_data_loaded is False 
+PASS  outage 122: config no_test is True 
+PASS  outage 122: seed matches 122
+PASS  outage 122: no test keys in npz 
+PASS  outage 122: labels binary 
+PASS  outage 122: FIT and EVAL disjoint 
+PASS  outage 122: split indices inside y_val 
+PASS  outage 122: rounds array is 1..60 
+PASS  outage 122: shapes match the split (60, 17128) (60, 17126)
+PASS  outage 122: probs_eval finite and in [0,1] 
+PASS  outage 122: probs_fit finite and in [0,1] 
+PASS  control 122: config test_data_loaded is False 
+PASS  control 122: config no_test is True 
+PASS  control 122: seed matches 122
+PASS  control 122: no test keys in npz 
+PASS  control 122: labels binary 
+PASS  control 122: FIT and EVAL disjoint 
+PASS  control 122: split indices inside y_val 
+PASS  control 122: rounds array is 1..60 
+PASS  control 122: shapes match the split (60, 17128) (60, 17126)
+PASS  control 122: probs_eval finite and in [0,1] 
+PASS  control 122: probs_fit finite and in [0,1] 
+PASS  seed 122: y_val, fit_idx, ev_idx identical across arms 
+PASS  outage 132: config test_data_loaded is False 
+PASS  outage 132: config no_test is True 
+PASS  outage 132: seed matches 132
+PASS  outage 132: no test keys in npz 
+PASS  outage 132: labels binary 
+PASS  outage 132: FIT and EVAL disjoint 
+PASS  outage 132: split indices inside y_val 
+PASS  outage 132: rounds array is 1..60 
+PASS  outage 132: shapes match the split (60, 17128) (60, 17126)
+PASS  outage 132: probs_eval finite and in [0,1] 
+PASS  outage 132: probs_fit finite and in [0,1] 
+PASS  control 132: config test_data_loaded is False 
+PASS  control 132: config no_test is True 
+PASS  control 132: seed matches 132
+PASS  control 132: no test keys in npz 
+PASS  control 132: labels binary 
+PASS  control 132: FIT and EVAL disjoint 
+PASS  control 132: split indices inside y_val 
+PASS  control 132: rounds array is 1..60 
+PASS  control 132: shapes match the split (60, 17128) (60, 17126)
+PASS  control 132: probs_eval finite and in [0,1] 
+PASS  control 132: probs_fit finite and in [0,1] 
+PASS  seed 132: y_val, fit_idx, ev_idx identical across arms 
+PASS  outage 142: config test_data_loaded is False 
+PASS  outage 142: config no_test is True 
+PASS  outage 142: seed matches 142
+PASS  outage 142: no test keys in npz 
+PASS  outage 142: labels binary 
+PASS  outage 142: FIT and EVAL disjoint 
+PASS  outage 142: split indices inside y_val 
+PASS  outage 142: rounds array is 1..60 
+PASS  outage 142: shapes match the split (60, 17128) (60, 17126)
+PASS  outage 142: probs_eval finite and in [0,1] 
+PASS  outage 142: probs_fit finite and in [0,1] 
+PASS  control 142: config test_data_loaded is False 
+PASS  control 142: config no_test is True 
+PASS  control 142: seed matches 142
+PASS  control 142: no test keys in npz 
+PASS  control 142: labels binary 
+PASS  control 142: FIT and EVAL disjoint 
+PASS  control 142: split indices inside y_val 
+PASS  control 142: rounds array is 1..60 
+PASS  control 142: shapes match the split (60, 17128) (60, 17126)
+PASS  control 142: probs_eval finite and in [0,1] 
+PASS  control 142: probs_fit finite and in [0,1] 
+PASS  seed 142: y_val, fit_idx, ev_idx identical across arms 
+PASS  outage 152: config test_data_loaded is False 
+PASS  outage 152: config no_test is True 
+PASS  outage 152: seed matches 152
+PASS  outage 152: no test keys in npz 
+PASS  outage 152: labels binary 
+PASS  outage 152: FIT and EVAL disjoint 
+PASS  outage 152: split indices inside y_val 
+PASS  outage 152: rounds array is 1..60 
+PASS  outage 152: shapes match the split (60, 17128) (60, 17126)
+PASS  outage 152: probs_eval finite and in [0,1] 
+PASS  outage 152: probs_fit finite and in [0,1] 
+PASS  control 152: config test_data_loaded is False 
+PASS  control 152: config no_test is True 
+PASS  control 152: seed matches 152
+PASS  control 152: no test keys in npz 
+PASS  control 152: labels binary 
+PASS  control 152: FIT and EVAL disjoint 
+PASS  control 152: split indices inside y_val 
+PASS  control 152: rounds array is 1..60 
+PASS  control 152: shapes match the split (60, 17128) (60, 17126)
+PASS  control 152: probs_eval finite and in [0,1] 
+PASS  control 152: probs_fit finite and in [0,1] 
+PASS  seed 152: y_val, fit_idx, ev_idx identical across arms 
+PASS  outage 162: config test_data_loaded is False 
+PASS  outage 162: config no_test is True 
+PASS  outage 162: seed matches 162
+PASS  outage 162: no test keys in npz 
+PASS  outage 162: labels binary 
+PASS  outage 162: FIT and EVAL disjoint 
+PASS  outage 162: split indices inside y_val 
+PASS  outage 162: rounds array is 1..60 
+PASS  outage 162: shapes match the split (60, 17128) (60, 17126)
+PASS  outage 162: probs_eval finite and in [0,1] 
+PASS  outage 162: probs_fit finite and in [0,1] 
+PASS  control 162: config test_data_loaded is False 
+PASS  control 162: config no_test is True 
+PASS  control 162: seed matches 162
+PASS  control 162: no test keys in npz 
+PASS  control 162: labels binary 
+PASS  control 162: FIT and EVAL disjoint 
+PASS  control 162: split indices inside y_val 
+PASS  control 162: rounds array is 1..60 
+PASS  control 162: shapes match the split (60, 17128) (60, 17126)
+PASS  control 162: probs_eval finite and in [0,1] 
+PASS  control 162: probs_fit finite and in [0,1] 
+PASS  seed 162: y_val, fit_idx, ev_idx identical across arms 
+
+script_sha256 74c1672024ffe12588d8ab9c42075a3cfe6b035db76d70c84da82fc62c6a0d1a
+imported baseline_a_temperature_scaling.py d75b4b3cada458fd2ea37ebd681447578751ccaeef929214e61181a4513cffa3
+python 3.13.14 numpy 2.5.2
+settings eps=1e-07 grad_tol=1e-10 (mean-gradient scale) max_iter=100 max_halvings=50 ptp_min=1e-09 ckpt_rounds_for_TS=(20, 40, 41, 45, 50, 60)
+alpha 0.2; seeds [92, 102, 112, 122, 132, 142, 152, 162]
+files read (sha256):
+  0063fd164f72cf949ca5d29537ef8fbcea480db46abd9858ea34193b01359fa0  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_102\config.json
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_102\standard\labels_and_split.npz
+  557767f41d9a81761c78ca76b97943dc97415d3abe83d666c98aa3b9fa180185  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_102\standard\round_probs.npz
+  ef99f2d364a91a74be3a1ce6d67a0247ae57cefa1224b7cdd1acd8f5ba74fe3e  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_112\config.json
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_112\standard\labels_and_split.npz
+  4e52a49852cc85b1658f33ba49a950592aef3b7fef447243e2c9c9176ae521d0  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_112\standard\round_probs.npz
+  97b279efc3c2abd06a2044d8cb57a2ed26dfb4d1fd35eb5c0d36c8b15ebb70bf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_122\config.json
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_122\standard\labels_and_split.npz
+  4e53bad9c8c0168c9ccb46d4d600d4d0b9d8ceb27890ea60d75d1af61703ad2a  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_122\standard\round_probs.npz
+  df28ac80c22e2ca3fd3393da10b37b6009fbad10f4d1842d2882cfd1d9fbba36  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_132\config.json
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_132\standard\labels_and_split.npz
+  b999b83c284a16f0598c6cd9f80fa8685eb62ee53cd89a890059eb3a2c1308e2  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_132\standard\round_probs.npz
+  337c6e339ff713a050a26491ab4186942e5aca6a7e5c357420d8a43a96cdf2e2  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_142\config.json
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_142\standard\labels_and_split.npz
+  c0099cefe95570acb1f6a871d75b0abc24b0515897b5325fc9ec0f3c6416bcb5  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_142\standard\round_probs.npz
+  464793b80ad736a45bca074e712687b0ba36740d94e6666ace71960172c3c1dc  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_152\config.json
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_152\standard\labels_and_split.npz
+  0b3c80f1328655040c3b1bb8f4964e34ee781bf12b8d2d6b9edcf93703f3da0f  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_152\standard\round_probs.npz
+  ec7b68e043fd0938e762f7fab342980c6de98d6cc563d049907eba2fb18864d1  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_162\config.json
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_162\standard\labels_and_split.npz
+  8e04d7cf4f54f2db4dd4c37671e8cbcd8a14ca76281cc287b6ee3fc683a6ab32  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_162\standard\round_probs.npz
+  e5758967a406bc0d38c132ecc009f66394f15da6f97c97662e7d82af620ce174  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_92\config.json
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_92\standard\labels_and_split.npz
+  52951f17e295ab5a038ccec67bf46bdd3f6fb0872ec8ee5e7afddf82f44a3afc  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_92\standard\round_probs.npz
+  3b935c90bf937bdfd24f488c44142f353e217d4ae99af9da0fcac9776672e762  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_102\config.json
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_102\standard\labels_and_split.npz
+  22711d0d5da1fb41acf5d66fd75020628a1cd543c557359a4c0b1dd6a74d2242  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_102\standard\round_probs.npz
+  da7b1637f1e6dbb7949a6bb820112a62b7bc2796f2cac71f27cce4ad10405b57  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_112\config.json
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_112\standard\labels_and_split.npz
+  d11798ae5fdd19a771434421018e3722b7a5099b80547fb1e177fc4512017f85  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_112\standard\round_probs.npz
+  6e8ce6bf2765c48a0ee2b58925bcb43ea2d93cf91e22f561ec0bd69fc8807ac4  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_122\config.json
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_122\standard\labels_and_split.npz
+  8baf796f5f490a6fcddb271378f7069dd47ea5ce0fb0d100facb150c6ee363a8  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_122\standard\round_probs.npz
+  11f118bc29811279f3e6535aa3506e023ed5466c910a2422220b5bd09ed19551  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_132\config.json
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_132\standard\labels_and_split.npz
+  af420590594d0bfdaec50bb9dcd7452f4fd582e7bb9ffd44be1ebd440b0cb313  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_132\standard\round_probs.npz
+  01b2f9c659d896ffaf670b1f6e0b24e1f32adc431bb46cd3620519e9631014ea  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_142\config.json
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_142\standard\labels_and_split.npz
+  ce6073c96899e86b7ef6d5fb36ec9fa28465d047e66f1afe811257dcfea1c989  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_142\standard\round_probs.npz
+  fc96d0eb44e331e772f4de769ec18a5906d8234a8505d43f7214449e0571a2c4  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_152\config.json
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_152\standard\labels_and_split.npz
+  8b9d8f6c2807145336272e26d74133e450ff33eca9f288e6dce0d2beff8c6953  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_152\standard\round_probs.npz
+  ea39c6e24273ff0a65540ef3a51f786029b8e36ab01efd3d95271b0fe6449055  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_162\config.json
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_162\standard\labels_and_split.npz
+  b45d3f2faa01d76f6fcbd2184a32c53f96c1b941164384aaf5a3f78254c5248a  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_162\standard\round_probs.npz
+  c0d0573a7e6e52e087900a90d126ae5dc8203e3b6db0bc569eb1687fa856e8c3  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_92\config.json
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_92\standard\labels_and_split.npz
+  f2560a20b53f343d9d23bf75c1200a25f89193057035d19a55e4b62bd71eb162  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_92\standard\round_probs.npz

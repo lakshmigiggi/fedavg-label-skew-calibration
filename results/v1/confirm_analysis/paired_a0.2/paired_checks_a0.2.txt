@@ -1,0 +1,15 @@
+PASS  arm outage present 
+PASS  arm control present 
+PASS  no unknown arms []
+PASS  every arm x seed x round x variant has exactly one row, and no other rows exist missing [] extra []
+PASS  metrics finite where defined (raw/TS: citl, ece, brier, eval_logloss; o/g: citl, ece) []
+PASS  T identical across variants within each arm x seed x round []
+PASS  pi_FIT identical in every row [0.15129043559500174]
+PASS  pi_EVAL identical in every row [0.15133115366651098]
+PASS  round 20: every arm equals the matched control (pairing; tol 1e-12) []
+
+script_sha256 7e9bcf5d8a41920990623461048f51f135eecef7a663bb599c8d9d8d37109651
+settings n_boot=10000 boot_seed=20261017 min_denom=0.001
+seeds [92, 102, 112, 122, 132, 142, 152, 162]
+files read (sha256):
+  a0c1be6172f66c92dbe80d3d2a9205d9a8a4682e9653c4f7bc83d9afd93d4d17  phase2_baseline_validation\brfss_2025\results_alpha\confirm_analysis\baseline_a_a0.2\baseline_a_scores.csv

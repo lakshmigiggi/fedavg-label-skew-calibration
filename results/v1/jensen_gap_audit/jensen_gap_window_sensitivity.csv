@@ -1,0 +1,5 @@
+window,mean_citl,mean_citl_after_j,mean_ratio_delta_req_over_delta_j,min_ratio,max_ratio,n_cells_j_overcorrects
+rounds 1-10,-0.0496775,0.00722802,0.904519,0.619272,1.22147,18
+rounds 11-20,-0.0493766,0.0065073,0.912909,0.539632,1.18514,16
+round 20 only,-0.0497045,0.00534277,0.917177,0.55846,1.27968,17
+rounds 1-20,-0.049527,0.00686766,0.908714,0.579452,1.19859,17

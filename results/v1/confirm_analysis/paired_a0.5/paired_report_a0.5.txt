@@ -1,0 +1,62 @@
+BASELINE A, PAIRED ANALYSIS (outage/placebo minus matched no-outage control). Read-only; inputs are saved scores only.
+Unit = seed, n = 8 (92 102 112 122 132 142 152 162). Exact sign-flip p has minimum 0.0078 for n = 8.
+Temperature scaling (TS) is a CENTRALISED, label-using ceiling (fitted on FIT labels), not a federated calibrator.
+Round 40 is the only scored round inside the outage window (21-40); it was not pre-registered as primary.
+Holm adjustment is across the five post-outage rounds within each contrast/variant/metric, and is exploratory.
+Arms: outage, control. Settings: n_boot=10000 boot_seed=20261017 min_denom=0.001
+
+[A] Round 40, D_H (outage - control)
+  citl  raw         mean -0.03080  t95 [-0.04378, -0.01783]  boot95 [-0.04197, -0.02259]  pos/neg 0/8 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  citl  TS          mean -0.00456  t95 [-0.00711, -0.00202]  boot95 [-0.00661, -0.00275]  pos/neg 0/8 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  citl  existing_o  mean +0.01360  t95 [+0.00154, +0.02566]  boot95 [+0.00433, +0.02287]  pos/neg 7/1 of 8  sign-flip p 0.0391  Holm(post rounds) 0.1953
+  citl  existing_g  mean -0.00131  t95 [-0.00214, -0.00047]  boot95 [-0.00197, -0.00066]  pos/neg 0/8 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  ece   raw         mean +0.03071  t95 [+0.01770, +0.04372]  boot95 [+0.02249, +0.04188]  pos/neg 8/0 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  ece   TS          mean +0.01180  t95 [+0.00613, +0.01747]  boot95 [+0.00844, +0.01678]  pos/neg 8/0 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  ece   existing_o  mean -0.01233  t95 [-0.02440, -0.00026]  boot95 [-0.02174, -0.00330]  pos/neg 1/7 of 8  sign-flip p 0.0547  Holm(post rounds) 0.2734
+  ece   existing_g  mean +0.00087  t95 [-0.00078, +0.00252]  boot95 [-0.00043, +0.00213]  pos/neg 5/3 of 8  sign-flip p 0.2188  Holm(post rounds) 1.0000
+
+[B] Round 40, share of the paired CITL offset removed (1 - |D_H(v)|/|D_H(raw)|)
+  TS          mean +0.847  t95 [+0.784, +0.911]  boot95 [+0.800, +0.899]  n 8  per seed 92:0.9776486196291538;102:0.8934028784611021;112:0.8408725700095199;122:0.7797948564232784;132:0.860827839884662;142:0.7388582563765022;152:0.7958184859278954;162:0.8923668824348453  (seeds excluded (|D_H raw| < 0.001): none)
+  existing_o  mean +0.399  t95 [+0.063, +0.735]  boot95 [+0.134, +0.652]  n 8  per seed 92:0.5771982362025103;102:-0.000831042340643684;112:0.8392764770242477;122:0.23336788993628876;132:-0.2460775424074635;142:0.45697830288788743;152:0.9445466660558229;162:0.38770290100260985  (seeds excluded (|D_H raw| < 0.001): none)
+  existing_g  mean +0.960  t95 [+0.937, +0.982]  boot95 [+0.942, +0.976]  n 8  per seed 92:0.9220812711056758;102:0.9291451572989812;112:0.9670764816339555;122:0.9848791959328644;132:0.9338686189894112;142:0.9744734112934178;152:0.9815183545008003;162:0.9844853269586998  (seeds excluded (|D_H raw| < 0.001): none)
+
+[C] TS effect on the paired offset, D_H(TS) - D_H(raw), all scored rounds
+  citl         R20  mean +0.00000  t95 [+0.00000, +0.00000]  boot95 [+0.00000, +0.00000]  pos/neg 0/0 of 8  sign-flip p 1.0000  Holm(post rounds) nan
+  citl         R40  mean +0.02624  t95 [+0.01486, +0.03762]  boot95 [+0.01869, +0.03594]  pos/neg 8/0 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  citl         R41  mean +0.00014  t95 [-0.00025, +0.00053]  boot95 [-0.00017, +0.00043]  pos/neg 5/3 of 8  sign-flip p 0.4141  Holm(post rounds) 0.5859
+  citl         R45  mean -0.00026  t95 [-0.00068, +0.00017]  boot95 [-0.00059, +0.00008]  pos/neg 2/6 of 8  sign-flip p 0.1953  Holm(post rounds) 0.5859
+  citl         R50  mean -0.00037  t95 [-0.00116, +0.00042]  boot95 [-0.00097, +0.00025]  pos/neg 3/5 of 8  sign-flip p 0.2891  Holm(post rounds) 0.5859
+  citl         R60  mean -0.00092  t95 [-0.00173, -0.00010]  boot95 [-0.00150, -0.00024]  pos/neg 2/6 of 8  sign-flip p 0.0469  Holm(post rounds) 0.1875
+  ece          R20  mean +0.00000  t95 [+0.00000, +0.00000]  boot95 [+0.00000, +0.00000]  pos/neg 0/0 of 8  sign-flip p 1.0000  Holm(post rounds) nan
+  ece          R40  mean -0.01891  t95 [-0.02633, -0.01149]  boot95 [-0.02515, -0.01395]  pos/neg 0/8 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  ece          R41  mean +0.00062  t95 [-0.00034, +0.00158]  boot95 [-0.00004, +0.00143]  pos/neg 7/1 of 8  sign-flip p 0.1250  Holm(post rounds) 0.3750
+  ece          R45  mean +0.00031  t95 [-0.00036, +0.00098]  boot95 [-0.00016, +0.00087]  pos/neg 5/3 of 8  sign-flip p 0.3359  Holm(post rounds) 0.5156
+  ece          R50  mean +0.00047  t95 [-0.00035, +0.00128]  boot95 [-0.00013, +0.00112]  pos/neg 5/3 of 8  sign-flip p 0.2578  Holm(post rounds) 0.5156
+  ece          R60  mean +0.00119  t95 [+0.00026, +0.00212]  boot95 [+0.00044, +0.00188]  pos/neg 6/2 of 8  sign-flip p 0.0312  Holm(post rounds) 0.1250
+  brier        R20  mean +0.00000  t95 [+0.00000, +0.00000]  boot95 [+0.00000, +0.00000]  pos/neg 0/0 of 8  sign-flip p 1.0000  Holm(post rounds) nan
+  brier        R40  mean -0.00575  t95 [-0.00926, -0.00224]  boot95 [-0.00868, -0.00327]  pos/neg 0/8 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  brier        R41  mean -0.00002  t95 [-0.00016, +0.00011]  boot95 [-0.00011, +0.00009]  pos/neg 2/6 of 8  sign-flip p 0.7031  Holm(post rounds) 0.7031
+  brier        R45  mean +0.00006  t95 [-0.00006, +0.00018]  boot95 [-0.00002, +0.00016]  pos/neg 6/2 of 8  sign-flip p 0.3203  Holm(post rounds) 0.6406
+  brier        R50  mean +0.00007  t95 [-0.00003, +0.00018]  boot95 [-0.00001, +0.00016]  pos/neg 5/3 of 8  sign-flip p 0.1562  Holm(post rounds) 0.5938
+  brier        R60  mean +0.00013  t95 [-0.00004, +0.00031]  boot95 [-0.00001, +0.00026]  pos/neg 7/1 of 8  sign-flip p 0.1484  Holm(post rounds) 0.5938
+  eval_logloss R20  mean +0.00000  t95 [+0.00000, +0.00000]  boot95 [+0.00000, +0.00000]  pos/neg 0/0 of 8  sign-flip p 1.0000  Holm(post rounds) nan
+  eval_logloss R40  mean -0.03376  t95 [-0.06108, -0.00644]  boot95 [-0.05717, -0.01520]  pos/neg 0/8 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  eval_logloss R41  mean +0.00002  t95 [-0.00032, +0.00035]  boot95 [-0.00022, +0.00029]  pos/neg 3/5 of 8  sign-flip p 0.9062  Holm(post rounds) 0.9062
+  eval_logloss R45  mean +0.00028  t95 [-0.00014, +0.00071]  boot95 [-0.00000, +0.00065]  pos/neg 6/2 of 8  sign-flip p 0.1406  Holm(post rounds) 0.4219
+  eval_logloss R50  mean +0.00035  t95 [-0.00006, +0.00076]  boot95 [+0.00003, +0.00067]  pos/neg 5/3 of 8  sign-flip p 0.0938  Holm(post rounds) 0.3750
+  eval_logloss R60  mean +0.00061  t95 [-0.00030, +0.00153]  boot95 [-0.00014, +0.00125]  pos/neg 7/1 of 8  sign-flip p 0.1484  Holm(post rounds) 0.4219
+
+[E] Fitted temperature, dT = T(outage) - T(control)
+  R20  mean +0.0000  t95 [+0.0000, +0.0000]  boot95 [+0.0000, +0.0000]  pos/neg 0/0 of 8  sign-flip p 1.0000  Holm(post rounds) nan
+  R40  mean +0.2875  t95 [+0.1318, +0.4432]  boot95 [+0.1780, +0.4221]  pos/neg 8/0 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  R41  mean -0.0004  t95 [-0.0042, +0.0034]  boot95 [-0.0033, +0.0025]  pos/neg 4/4 of 8  sign-flip p 0.8281  Holm(post rounds) 0.8281
+  R45  mean -0.0024  t95 [-0.0059, +0.0011]  boot95 [-0.0051, +0.0004]  pos/neg 2/6 of 8  sign-flip p 0.1484  Holm(post rounds) 0.4453
+  R50  mean -0.0036  t95 [-0.0101, +0.0030]  boot95 [-0.0085, +0.0016]  pos/neg 3/5 of 8  sign-flip p 0.2188  Holm(post rounds) 0.4453
+  R60  mean -0.0077  t95 [-0.0167, +0.0012]  boot95 [-0.0140, -0.0002]  pos/neg 2/6 of 8  sign-flip p 0.0781  Holm(post rounds) 0.3125
+
+LIMITATIONS
+- n = 8 seeds; with 5 units the bootstrap has 126 distinct resamples and tends to be too narrow; read the t-interval alongside it.
+- one scored round inside the outage; thresholds and the primary round are not pre-registered.
+- TS changes the mean prediction only as a side effect of rescaling logits around 0 (prevalence < 0.5); it is not an intercept correction.
+- validation data only (FIT/EVAL halves of the pooled validation set); not external validation; test split never opened.
+- results apply to the alpha and runs in the input file only.

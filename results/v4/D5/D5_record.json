@@ -1,0 +1,48 @@
+{
+  "script": "redraw_fig3.py",
+  "script_sha256": "cf94c624e1c5ad2ca495e6e2aa4ebbfbffe054298650a5f183729830ed0e5f1c",
+  "run_at": "2026-11-28 20:39:04 IST",
+  "dry_run": false,
+  "protocol_sha256": "5f7321ff58c621e50840b33ba5a273943ee5c307f93dc1e27c14626d97665e7e",
+  "checks": [
+    [
+      "PASS",
+      "redraw_fig3.py unchanged since the v4 freeze (cf94c624e1c5)"
+    ],
+    [
+      "PASS",
+      "core_v4.py and recalibrators.py unchanged since the v4 freeze"
+    ],
+    [
+      "PASS",
+      "protocol_v4.1_FINAL.md matches the v4 freeze record"
+    ],
+    [
+      "PASS",
+      "clarification_log_v4.md matches the v4 freeze record"
+    ],
+    [
+      "PASS",
+      "check_proposition.py matches the v4 freeze record and protocol Section 3"
+    ],
+    [
+      "PASS",
+      "freeze record is a real record, as this mode requires"
+    ],
+    [
+      "PASS",
+      "per-round series: 24 cells x rounds 1-60 (per_cell_round_series.csv)"
+    ]
+  ],
+  "input": "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\gr12_absolute_calibration_2026-11-01\\out\\per_cell_round_series.csv",
+  "input_sha256": "ee4c508ef2f6044416cd82e3e2b69755942db085186626b3546c088d120f39cf",
+  "outputs_sha256": {
+    "Figure3_redrawn.png": "2817e1a24f2c46b23fad16a1e106274fc8c3205ce3425bd947d2ee8dd41f4928",
+    "Figure3_series.csv": "d43f77da1d03f97368c61e3665ab7aada5f4401466778ff97acd52e7b535e9ef"
+  },
+  "changes": [
+    "tolerance label moved below the band, right-aligned, clear of the data lines",
+    "'CITL' replaced by 'offset' in the axis labels"
+  ],
+  "values_changed": false
+}

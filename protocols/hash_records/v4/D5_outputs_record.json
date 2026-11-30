@@ -1,0 +1,15 @@
+{
+ "written_IST": "2026-11-28 20:39:07 IST",
+ "block": "D5",
+ "dry_run": false,
+ "analysis_script": "redraw_fig3.py",
+ "analysis_script_sha256": "cf94c624e1c5ad2ca495e6e2aa4ebbfbffe054298650a5f183729830ed0e5f1c",
+ "analysis_run_at_IST": "2026-11-28 20:39:04 IST",
+ "freeze_record_sha256": "3787ebc23459a3c5b8b8eef27c83a8e0b1cddb2a74985c4aee86ad2016c96968",
+ "outputs_sha256": {
+  "output/D5_record.json": "3313e4c5efb4d69bc748f13053efcbf00984656a077644fa394d580887a70103",
+  "output/Figure3_redrawn.png": "2817e1a24f2c46b23fad16a1e106274fc8c3205ce3425bd947d2ee8dd41f4928",
+  "output/Figure3_series.csv": "d43f77da1d03f97368c61e3665ab7aada5f4401466778ff97acd52e7b535e9ef",
+  "redraw_fig3_console.log": "368dfcbce6c9aaf7b564f5ff5639ddbd8ec327edca3967a446488c2ee027709a"
+ }
+}

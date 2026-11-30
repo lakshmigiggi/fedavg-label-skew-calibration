@@ -1,0 +1,2 @@
+rho,const,n_pairs,rmse_law,rmse_const,rmse_diff,diff_boot_lo,diff_boot_hi,pearson_D_vs_minusG,law_beats_constant,diff_interval_below_zero
+0.3889,-0.0311,24,0.012105572293277711,0.013760433448255298,-0.0016548611549775868,-0.0037266606867756573,0.0009831119134297052,0.5659631865180896,True,False

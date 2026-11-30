@@ -1,0 +1,20 @@
+{
+ "written_IST": "2026-11-26 17:49:30 IST",
+ "analysis_script": "analyze_B1.py",
+ "analysis_script_sha256": "99fa1811b49b8864d395e7a3a9caec3b80b6bcaec00fcbd858f096715cddbc1b",
+ "analysis_run_at_IST": "2026-11-26 14:51:03 IST",
+ "run_log.json_sha256": "a6d2d076a4350ec7b5303a2f9830ef7d1c2a83b2d930a8cfaa7a9e3b6f4f66c2",
+ "analyze_B1_console.log_sha256": "deecd93aa8d6a3e0cc71565b5eb2ff2a5880c6b5c6beb1703f39207c3dae38c4",
+ "outputs_sha256": {
+  "analysis/B1_H1_and_decision.json": "626b8a57c8654ec78781d88bee07804a5d3d02e11023766c71b27836a0be217e",
+  "analysis/B1_per_eval.csv": "fa151d3e9e6d3c5717bc0c700f7089df9a2594baceb1555db9e63e5d0a9e31fb",
+  "analysis/B1_per_seed.csv": "0163b695c5cdd4b414bf1a9fedbcd66cbfa8250d9c0dab85244f1f9666dda012",
+  "analysis/B1_results.csv": "94d63d7fa351abd860160620b3b548cf68920be1c9bda9731465d0f7e5303821"
+ },
+ "outputs_bytes": {
+  "analysis/B1_H1_and_decision.json": 2174,
+  "analysis/B1_per_eval.csv": 369183,
+  "analysis/B1_per_seed.csv": 43798,
+  "analysis/B1_results.csv": 27324
+ }
+}

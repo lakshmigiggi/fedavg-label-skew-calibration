@@ -1,0 +1,15 @@
+{
+ "written_IST": "2026-11-28 21:59:03 IST",
+ "block": "D3",
+ "dry_run": false,
+ "analysis_script": "analyze_D3_subgroups.py",
+ "analysis_script_sha256": "aae8f83cdbcda6f3de61ae7fd7416e1b61961b17ca69a8f4f2c39692047aa26b",
+ "analysis_run_at_IST": "2026-11-28 21:59:01 IST",
+ "freeze_record_sha256": "3787ebc23459a3c5b8b8eef27c83a8e0b1cddb2a74985c4aee86ad2016c96968",
+ "outputs_sha256": {
+  "output/D3_per_run.csv": "9ca3475e42b07dfcabea8706d00d5e8179f0e3b83ba568dec674a7d3e4691c31",
+  "output/D3_subgroups.csv": "3d25fdd17872ef533ed26ec1ce6e7bb89e5fcde8dd00c92cfdca6c55f22fab3f",
+  "output/D3_summary.json": "25ba22d8db58de2fbdaf19bcf387d5f023b960097f383a8d1a255c6541816f0d",
+  "analyze_D3_subgroups_console.log": "19ac1394b97e6b95d786cdcc76724d1c7e34d74694b9f64abf53d31c4d5a95df"
+ }
+}

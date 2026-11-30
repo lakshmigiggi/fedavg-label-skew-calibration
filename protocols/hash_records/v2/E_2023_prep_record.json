@@ -1,0 +1,18 @@
+{
+  "written_IST": "2026-11-25 20:01:36 IST",
+  "script_sha256": "ccacb967ddf5e05d63f3f5fb1b84ec1f6c94441e90197f25b3a1b9fdbebb2577",
+  "source": "F:\\Research_work2\\dataset\\brfss2023\\LLCP2023XPT\\LLCP2023.XPT",
+  "source_sha256": "3d3bf8ef5195bde227828ddc4c90745b76e8b304f8f5b9a043b6d99895fd1615",
+  "records": 433323,
+  "eligible": 418492,
+  "preprocessor": "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_validation\\preprocessor.joblib",
+  "preprocessor_sha256": "13ee15ea9194bb4f88f78a0609c69334d25932cfceb85e797aec951c60b6599a",
+  "output": "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_v2\\data\\E_2023_processed.npz",
+  "output_sha256": "517edd5ae40a229d657fb25eb4e92d7296d78998a22a905a1782395b78cb826d",
+  "X_shape": [
+    418492,
+    38
+  ],
+  "unseen_codes": "none",
+  "fitted_on_E": false
+}

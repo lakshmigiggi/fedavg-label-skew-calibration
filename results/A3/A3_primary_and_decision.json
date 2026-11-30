@@ -1,0 +1,494 @@
+{
+ "script": "analyze_A3.py",
+ "script_sha256": "574f424831df34639ffa32db2674bef54e06b60bf12d1b5fc14a14208634a368",
+ "run_at": "2026-11-25 16:56:38 IST",
+ "numpy": "2.5.2",
+ "addendum_sha256": "7b810ebe495e869125fa1ce3718aca9f4b585253fdb7632e07b432dd69cef263",
+ "inputs_sha256": {
+  "runs\\C1\\seed_92\\round_series.csv": "5e08790c48270eed15c25d40f6899dc7533dec85d85494956418220243c3426b",
+  "runs\\C1\\seed_102\\round_series.csv": "0a44ac4eb17a9678d9639a0a51dc6d2cc447db7060f0d63ebe43570edbef2454",
+  "runs\\C1\\seed_112\\round_series.csv": "d3094164cc9516b3921d0fa6244341e7909ea59431f6338531593d61eb1192a0",
+  "runs\\C1\\seed_122\\round_series.csv": "a3c9ac5633c2574b3655136f7ee501ac23f66d8ce0ceedb7dcd4f19eb0f15d54",
+  "runs\\C1\\seed_132\\round_series.csv": "0889d42d803f77ed014b12231478e032d0983b131bb7180083ea1e515e8ab97a",
+  "runs\\C1\\seed_142\\round_series.csv": "2abe8332308fd2e02e2095b51d0278ab02a1cba224ec3489200746b37e19cd5d",
+  "runs\\C1\\seed_152\\round_series.csv": "e6c1209bd45e99987b1a5abe514df79599bb34e0424f6b087228907f262c971d",
+  "runs\\C1\\seed_162\\round_series.csv": "eb7d1399f1077c235e179b4c5c9b2dcad14232c8c26eb0ec32ed2df573472f9e",
+  "runs\\C2\\seed_92\\round_series.csv": "049f6d8efbf4a82b5158fab7beaaa7ba1254da8d4492683232ba4158be9a2843",
+  "runs\\C2\\seed_102\\round_series.csv": "5bd47ed8a155a0383f38c8a6ce6d452974649c722e685afcde55aea445cf27b1",
+  "runs\\C2\\seed_112\\round_series.csv": "e4820893ff727410b5604cece4c4849c3dddc285f14f4848acb27e2de8f2adbc",
+  "runs\\C2\\seed_122\\round_series.csv": "143328e1bf7b8a0968a5b91b3b9c4c8f1798acf87bc68dca16f9f54495e7d67f",
+  "runs\\C2\\seed_132\\round_series.csv": "a3cda184c230e11c201f9a9bbd1658ecc230e0df82ec0f01ea8f796e177c5924",
+  "runs\\C2\\seed_142\\round_series.csv": "329b3a8000bce5e4ea6a5e3f83051907a212dbb8c9d02dfe488bec54eb7a0eb2",
+  "runs\\C2\\seed_152\\round_series.csv": "9625c00b502cb19d6af1f7471130832608ce7bf491dd2ae2acebc1f5854c5861",
+  "runs\\C2\\seed_162\\round_series.csv": "b45e546bde602598aa21ab0aa4eec07e04bf5a99eae693fa0ef966b1bcb047b9",
+  "gr12/per_cell_round_series.csv": "ee4c508ef2f6044416cd82e3e2b69755942db085186626b3546c088d120f39cf",
+  "gr12/absolute_citl_auroc_summary.csv": "14578008a2b1c1cec752f27df0d04a080d7a99018ed6b9aa5f50f97ba84b3767"
+ },
+ "checks": [
+  [
+   "PASS",
+   "run_log: all 16 runs exit 0, training script unchanged before/after every run, inputs unchanged"
+  ],
+  [
+   "PASS",
+   "C1 s92: test not loaded, n_train 239777, 1 thread"
+  ],
+  [
+   "PASS",
+   "C1 s92: config script hash equals run_log before/after hash"
+  ],
+  [
+   "PASS",
+   "C1 s92: 60 rounds at epochs 3,6,...,180"
+  ],
+  [
+   "PASS",
+   "C1 s92: optimizer inits = 1"
+  ],
+  [
+   "PASS",
+   "C1 s92: clipped vs unclipped offset |diff| < 1e-9"
+  ],
+  [
+   "PASS",
+   "C1 s92: EVAL prevalence = protocol-v1 value"
+  ],
+  [
+   "PASS",
+   "C1 s102: test not loaded, n_train 239777, 1 thread"
+  ],
+  [
+   "PASS",
+   "C1 s102: config script hash equals run_log before/after hash"
+  ],
+  [
+   "PASS",
+   "C1 s102: 60 rounds at epochs 3,6,...,180"
+  ],
+  [
+   "PASS",
+   "C1 s102: optimizer inits = 1"
+  ],
+  [
+   "PASS",
+   "C1 s102: clipped vs unclipped offset |diff| < 1e-9"
+  ],
+  [
+   "PASS",
+   "C1 s102: EVAL prevalence = protocol-v1 value"
+  ],
+  [
+   "PASS",
+   "C1 s112: test not loaded, n_train 239777, 1 thread"
+  ],
+  [
+   "PASS",
+   "C1 s112: config script hash equals run_log before/after hash"
+  ],
+  [
+   "PASS",
+   "C1 s112: 60 rounds at epochs 3,6,...,180"
+  ],
+  [
+   "PASS",
+   "C1 s112: optimizer inits = 1"
+  ],
+  [
+   "PASS",
+   "C1 s112: clipped vs unclipped offset |diff| < 1e-9"
+  ],
+  [
+   "PASS",
+   "C1 s112: EVAL prevalence = protocol-v1 value"
+  ],
+  [
+   "PASS",
+   "C1 s122: test not loaded, n_train 239777, 1 thread"
+  ],
+  [
+   "PASS",
+   "C1 s122: config script hash equals run_log before/after hash"
+  ],
+  [
+   "PASS",
+   "C1 s122: 60 rounds at epochs 3,6,...,180"
+  ],
+  [
+   "PASS",
+   "C1 s122: optimizer inits = 1"
+  ],
+  [
+   "PASS",
+   "C1 s122: clipped vs unclipped offset |diff| < 1e-9"
+  ],
+  [
+   "PASS",
+   "C1 s122: EVAL prevalence = protocol-v1 value"
+  ],
+  [
+   "PASS",
+   "C1 s132: test not loaded, n_train 239777, 1 thread"
+  ],
+  [
+   "PASS",
+   "C1 s132: config script hash equals run_log before/after hash"
+  ],
+  [
+   "PASS",
+   "C1 s132: 60 rounds at epochs 3,6,...,180"
+  ],
+  [
+   "PASS",
+   "C1 s132: optimizer inits = 1"
+  ],
+  [
+   "PASS",
+   "C1 s132: clipped vs unclipped offset |diff| < 1e-9"
+  ],
+  [
+   "PASS",
+   "C1 s132: EVAL prevalence = protocol-v1 value"
+  ],
+  [
+   "PASS",
+   "C1 s142: test not loaded, n_train 239777, 1 thread"
+  ],
+  [
+   "PASS",
+   "C1 s142: config script hash equals run_log before/after hash"
+  ],
+  [
+   "PASS",
+   "C1 s142: 60 rounds at epochs 3,6,...,180"
+  ],
+  [
+   "PASS",
+   "C1 s142: optimizer inits = 1"
+  ],
+  [
+   "PASS",
+   "C1 s142: clipped vs unclipped offset |diff| < 1e-9"
+  ],
+  [
+   "PASS",
+   "C1 s142: EVAL prevalence = protocol-v1 value"
+  ],
+  [
+   "PASS",
+   "C1 s152: test not loaded, n_train 239777, 1 thread"
+  ],
+  [
+   "PASS",
+   "C1 s152: config script hash equals run_log before/after hash"
+  ],
+  [
+   "PASS",
+   "C1 s152: 60 rounds at epochs 3,6,...,180"
+  ],
+  [
+   "PASS",
+   "C1 s152: optimizer inits = 1"
+  ],
+  [
+   "PASS",
+   "C1 s152: clipped vs unclipped offset |diff| < 1e-9"
+  ],
+  [
+   "PASS",
+   "C1 s152: EVAL prevalence = protocol-v1 value"
+  ],
+  [
+   "PASS",
+   "C1 s162: test not loaded, n_train 239777, 1 thread"
+  ],
+  [
+   "PASS",
+   "C1 s162: config script hash equals run_log before/after hash"
+  ],
+  [
+   "PASS",
+   "C1 s162: 60 rounds at epochs 3,6,...,180"
+  ],
+  [
+   "PASS",
+   "C1 s162: optimizer inits = 1"
+  ],
+  [
+   "PASS",
+   "C1 s162: clipped vs unclipped offset |diff| < 1e-9"
+  ],
+  [
+   "PASS",
+   "C1 s162: EVAL prevalence = protocol-v1 value"
+  ],
+  [
+   "PASS",
+   "C2 s92: test not loaded, n_train 239777, 1 thread"
+  ],
+  [
+   "PASS",
+   "C2 s92: config script hash equals run_log before/after hash"
+  ],
+  [
+   "PASS",
+   "C2 s92: 60 rounds at epochs 3,6,...,180"
+  ],
+  [
+   "PASS",
+   "C2 s92: optimizer inits = 60"
+  ],
+  [
+   "PASS",
+   "C2 s92: clipped vs unclipped offset |diff| < 1e-9"
+  ],
+  [
+   "PASS",
+   "C2 s92: EVAL prevalence = protocol-v1 value"
+  ],
+  [
+   "PASS",
+   "C2 s102: test not loaded, n_train 239777, 1 thread"
+  ],
+  [
+   "PASS",
+   "C2 s102: config script hash equals run_log before/after hash"
+  ],
+  [
+   "PASS",
+   "C2 s102: 60 rounds at epochs 3,6,...,180"
+  ],
+  [
+   "PASS",
+   "C2 s102: optimizer inits = 60"
+  ],
+  [
+   "PASS",
+   "C2 s102: clipped vs unclipped offset |diff| < 1e-9"
+  ],
+  [
+   "PASS",
+   "C2 s102: EVAL prevalence = protocol-v1 value"
+  ],
+  [
+   "PASS",
+   "C2 s112: test not loaded, n_train 239777, 1 thread"
+  ],
+  [
+   "PASS",
+   "C2 s112: config script hash equals run_log before/after hash"
+  ],
+  [
+   "PASS",
+   "C2 s112: 60 rounds at epochs 3,6,...,180"
+  ],
+  [
+   "PASS",
+   "C2 s112: optimizer inits = 60"
+  ],
+  [
+   "PASS",
+   "C2 s112: clipped vs unclipped offset |diff| < 1e-9"
+  ],
+  [
+   "PASS",
+   "C2 s112: EVAL prevalence = protocol-v1 value"
+  ],
+  [
+   "PASS",
+   "C2 s122: test not loaded, n_train 239777, 1 thread"
+  ],
+  [
+   "PASS",
+   "C2 s122: config script hash equals run_log before/after hash"
+  ],
+  [
+   "PASS",
+   "C2 s122: 60 rounds at epochs 3,6,...,180"
+  ],
+  [
+   "PASS",
+   "C2 s122: optimizer inits = 60"
+  ],
+  [
+   "PASS",
+   "C2 s122: clipped vs unclipped offset |diff| < 1e-9"
+  ],
+  [
+   "PASS",
+   "C2 s122: EVAL prevalence = protocol-v1 value"
+  ],
+  [
+   "PASS",
+   "C2 s132: test not loaded, n_train 239777, 1 thread"
+  ],
+  [
+   "PASS",
+   "C2 s132: config script hash equals run_log before/after hash"
+  ],
+  [
+   "PASS",
+   "C2 s132: 60 rounds at epochs 3,6,...,180"
+  ],
+  [
+   "PASS",
+   "C2 s132: optimizer inits = 60"
+  ],
+  [
+   "PASS",
+   "C2 s132: clipped vs unclipped offset |diff| < 1e-9"
+  ],
+  [
+   "PASS",
+   "C2 s132: EVAL prevalence = protocol-v1 value"
+  ],
+  [
+   "PASS",
+   "C2 s142: test not loaded, n_train 239777, 1 thread"
+  ],
+  [
+   "PASS",
+   "C2 s142: config script hash equals run_log before/after hash"
+  ],
+  [
+   "PASS",
+   "C2 s142: 60 rounds at epochs 3,6,...,180"
+  ],
+  [
+   "PASS",
+   "C2 s142: optimizer inits = 60"
+  ],
+  [
+   "PASS",
+   "C2 s142: clipped vs unclipped offset |diff| < 1e-9"
+  ],
+  [
+   "PASS",
+   "C2 s142: EVAL prevalence = protocol-v1 value"
+  ],
+  [
+   "PASS",
+   "C2 s152: test not loaded, n_train 239777, 1 thread"
+  ],
+  [
+   "PASS",
+   "C2 s152: config script hash equals run_log before/after hash"
+  ],
+  [
+   "PASS",
+   "C2 s152: 60 rounds at epochs 3,6,...,180"
+  ],
+  [
+   "PASS",
+   "C2 s152: optimizer inits = 60"
+  ],
+  [
+   "PASS",
+   "C2 s152: clipped vs unclipped offset |diff| < 1e-9"
+  ],
+  [
+   "PASS",
+   "C2 s152: EVAL prevalence = protocol-v1 value"
+  ],
+  [
+   "PASS",
+   "C2 s162: test not loaded, n_train 239777, 1 thread"
+  ],
+  [
+   "PASS",
+   "C2 s162: config script hash equals run_log before/after hash"
+  ],
+  [
+   "PASS",
+   "C2 s162: 60 rounds at epochs 3,6,...,180"
+  ],
+  [
+   "PASS",
+   "C2 s162: optimizer inits = 60"
+  ],
+  [
+   "PASS",
+   "C2 s162: clipped vs unclipped offset |diff| < 1e-9"
+  ],
+  [
+   "PASS",
+   "C2 s162: EVAL prevalence = protocol-v1 value"
+  ],
+  [
+   "PASS",
+   "seed 92: C1 and C2 identical at r = 1 (no reset before epoch 4)"
+  ],
+  [
+   "PASS",
+   "seed 102: C1 and C2 identical at r = 1 (no reset before epoch 4)"
+  ],
+  [
+   "PASS",
+   "seed 112: C1 and C2 identical at r = 1 (no reset before epoch 4)"
+  ],
+  [
+   "PASS",
+   "seed 122: C1 and C2 identical at r = 1 (no reset before epoch 4)"
+  ],
+  [
+   "PASS",
+   "seed 132: C1 and C2 identical at r = 1 (no reset before epoch 4)"
+  ],
+  [
+   "PASS",
+   "seed 142: C1 and C2 identical at r = 1 (no reset before epoch 4)"
+  ],
+  [
+   "PASS",
+   "seed 152: C1 and C2 identical at r = 1 (no reset before epoch 4)"
+  ],
+  [
+   "PASS",
+   "seed 162: C1 and C2 identical at r = 1 (no reset before epoch 4)"
+  ],
+  [
+   "PASS",
+   "federated series: 24 cells x 60 rounds"
+  ],
+  [
+   "PASS",
+   "federated per-round series reproduce absolute_citl_auroc_summary.csv per_seed (8 rows; max |diff| 0.00e+00)"
+  ]
+ ],
+ "primary": {
+  "n": 8,
+  "mean": -0.047563778460015665,
+  "sd": 0.008637096751845022,
+  "t_lo": -0.05478457204794163,
+  "t_hi": -0.0403429848720897,
+  "n_neg": 8,
+  "n_pos": 0,
+  "min": -0.06326003450139381,
+  "max": -0.036668363460945756,
+  "signflip_p": 0.0078125
+ },
+ "decision": {
+  "row1": true,
+  "row2": false,
+  "row3": false,
+  "row4_C2_differs_by_gt_0.01": false,
+  "applies": "Row 1: C1 |offset| <= 0.01 and Delta < 0 with CI excluding 0 -> under-prediction specific to federated training; Section 2 prediction supported; add as confirmatory-for-A3 result in Section 4.1; Row 4 does not apply (|C2 - C1| <= 0.01)",
+  "inputs_to_rules": {
+   "C1_offset_W1_mean": -0.001963253331467537,
+   "C1_offset_W1_t_CI": [
+    -0.0029788770518481243,
+    -0.0009476296110869492
+   ],
+   "C1_seeds_with_abs_offset_le_0.01": 8,
+   "Delta_mean": -0.047563778460015665,
+   "Delta_t_CI": [
+    -0.05478457204794163,
+    -0.0403429848720897
+   ],
+   "Delta_signflip_p": 0.0078125,
+   "C2_minus_C1_W1_mean": 0.0005242073657534413,
+   "C2_minus_C1_W2_mean": 0.001690424461592831,
+   "C2_minus_C1_W3_mean": 0.0020710873030683422
+  },
+  "statistic_used": "seed means (n = 8) over window r 1-20, as in the primary analysis"
+ }
+}

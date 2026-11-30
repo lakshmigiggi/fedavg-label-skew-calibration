@@ -1,0 +1,20 @@
+{
+  "law_RMSE_minus_rho_G_R": 0.026861761544435196,
+  "zero_predictor_RMSE": 0.04868760516596203,
+  "RMSE_difference_law_minus_zero": -0.021825843621526834,
+  "RMSE_difference_seed_cluster_boot95": [
+    -0.02934673863139971,
+    -0.012310024573238976
+  ],
+  "pearson_D_R_vs_G_R": -0.9402961378624076,
+  "pearson_D_R_vs_removed_share_R": 0.7149159167860258,
+  "pearson_D_H_vs_G_H": -0.5659631865199426,
+  "pearson_D_H_vs_removed_share_H": -0.9552320558828153,
+  "pearson_D_all48_vs_G": -0.9327732742348215,
+  "pearson_D_all48_vs_removed_share": 0.6037492222301352,
+  "mean_removed_share_R": 0.37756106020733154,
+  "mean_removed_share_H": 0.22085086698613013,
+  "mean_G_R": -0.02185454358468425,
+  "mean_G_H": 0.07647778092289446,
+  "note": "descriptive associations across cells (not independent); no causal interpretation (A2.1)"
+}

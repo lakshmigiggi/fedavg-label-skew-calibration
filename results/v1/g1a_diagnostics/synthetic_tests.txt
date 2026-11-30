@@ -1,0 +1,47 @@
+PASS  citl known value
+PASS  brier known value
+PASS  logloss known value
+PASS  logloss clips p=0 and p=1
+PASS  ECE equals brute-force equal-mass binning (continuous p)
+PASS  ECE small for perfectly calibrated draws (n=5000)
+PASS  ECE grows under a uniform -0.1 shift
+PASS  ECE zero for constant p equal to prevalence
+PASS  reliability counts sum to n
+PASS  reliability bins are equal mass (+/-1)
+PASS  slope fit ok (a=0.4, b=0.8)
+PASS  slope fit matches scipy BFGS to 1e-5 (a=0.4, b=0.8)
+PASS  slope fit recovers truth within 0.08 (a=0.4, b=0.8)
+PASS  a1 fit matches scipy to 1e-6 (a=0.4, b=0.8)
+PASS  slope fit ok (a=-0.3, b=1.25)
+PASS  slope fit matches scipy BFGS to 1e-5 (a=-0.3, b=1.25)
+PASS  slope fit recovers truth within 0.08 (a=-0.3, b=1.25)
+PASS  a1 fit matches scipy to 1e-6 (a=-0.3, b=1.25)
+PASS  slope fit ok (a=0.0, b=1.0)
+PASS  slope fit matches scipy BFGS to 1e-5 (a=0.0, b=1.0)
+PASS  slope fit recovers truth within 0.08 (a=0.0, b=1.0)
+PASS  a1 fit matches scipy to 1e-6 (a=0.0, b=1.0)
+PASS  slope fit refuses one class
+PASS  slope fit refuses constant z
+PASS  calibrated data give slope near 1 and intercept near 0
+PASS  sign-flip p for 8/8 negative equals 2/256
+PASS  sign-flip p equals 1 for a zero-mean symmetric vector
+PASS  t interval matches scipy
+PASS  bootstrap reproducible with the same generator
+PASS  bootstrap interval brackets the mean
+PASS  holm known values
+PASS  t_enter = first round within margin (monotone decay)
+PASS  t_sustain = t_enter for monotone decay
+PASS  n_up = 0 for monotone decay
+PASS  no crossings for one-sided decay
+PASS  t_half for e^(-t/2): first round with ratio <= 0.5 is 42
+PASS  re-excursion delays t_sustain past it
+PASS  re-excursion counted in n_up
+PASS  oscillation: immediate entry at 41
+PASS  oscillation: 19 crossings
+PASS  oscillation: overshoot = 0.002 (opposite side of a negative effect)
+PASS  never returns -> times are None
+PASS  d_out_mean correct
+PASS  identical inputs give exactly identical metrics (pairing check basis)
+PASS  abs_citl = |citl|
+
+45 tests, 0 failed

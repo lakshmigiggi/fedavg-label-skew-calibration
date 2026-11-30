@@ -1,0 +1,14 @@
+{
+ "written_IST": "2026-11-28 20:38:59 IST",
+ "block": "D4",
+ "dry_run": false,
+ "analysis_script": "analyze_D4_outage.py",
+ "analysis_script_sha256": "3581e33aaae895fc0db422e39f04bf8f1c4bf828a5629e91d29c8bdc82f32ecd",
+ "analysis_run_at_IST": "2026-11-28 20:38:56 IST",
+ "freeze_record_sha256": "3787ebc23459a3c5b8b8eef27c83a8e0b1cddb2a74985c4aee86ad2016c96968",
+ "outputs_sha256": {
+  "output/D4_per_cell.csv": "1f0a51aa1e8dfc1b3fa4cc8e1b9f2430b9e57a647aa7f85b5d4e225ac6d614bd",
+  "output/D4_summary.json": "43757ee10ae37532170689b6dbba132945f847cd3dd843940d67d154f7c52364",
+  "analyze_D4_outage_console.log": "28ad269c7bc6ec93162ac1a84b8c57a0e37a26342d9c58ddb5870f869212f37b"
+ }
+}

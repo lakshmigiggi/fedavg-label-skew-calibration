@@ -1,0 +1,545 @@
+{
+  "script": "analyze_D4_outage.py",
+  "script_sha256": "3581e33aaae895fc0db422e39f04bf8f1c4bf828a5629e91d29c8bdc82f32ecd",
+  "run_at": "2026-11-28 20:38:56 IST",
+  "dry_run": false,
+  "protocol_sha256": "5f7321ff58c621e50840b33ba5a273943ee5c307f93dc1e27c14626d97665e7e",
+  "post_hoc": true,
+  "checks_passed": 79,
+  "checks": [
+    [
+      "PASS",
+      "analyze_D4_outage.py unchanged since the v4 freeze (3581e33aaae8)"
+    ],
+    [
+      "PASS",
+      "core_v4.py and recalibrators.py unchanged since the v4 freeze"
+    ],
+    [
+      "PASS",
+      "protocol_v4.1_FINAL.md matches the v4 freeze record"
+    ],
+    [
+      "PASS",
+      "clarification_log_v4.md matches the v4 freeze record"
+    ],
+    [
+      "PASS",
+      "check_proposition.py matches the v4 freeze record and protocol Section 3"
+    ],
+    [
+      "PASS",
+      "freeze record is a real record, as this mode requires"
+    ],
+    [
+      "PASS",
+      "a0.2 s92: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.2 s92: absent clients match random4_per_cell.csv (H [0, 1, 4, 9], R [1, 2, 8, 9])"
+    ],
+    [
+      "PASS",
+      "a0.2 s92: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.2 s102: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.2 s102: absent clients match random4_per_cell.csv (H [4, 5, 6, 7], R [0, 1, 2, 3])"
+    ],
+    [
+      "PASS",
+      "a0.2 s102: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.2 s112: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.2 s112: absent clients match random4_per_cell.csv (H [3, 5, 8, 9], R [0, 2, 3, 4])"
+    ],
+    [
+      "PASS",
+      "a0.2 s112: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.2 s122: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.2 s122: absent clients match random4_per_cell.csv (H [2, 3, 7, 9], R [0, 2, 6, 8])"
+    ],
+    [
+      "PASS",
+      "a0.2 s122: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.2 s132: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.2 s132: absent clients match random4_per_cell.csv (H [0, 5, 8, 9], R [1, 2, 3, 5])"
+    ],
+    [
+      "PASS",
+      "a0.2 s132: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.2 s142: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.2 s142: absent clients match random4_per_cell.csv (H [6, 7, 8, 9], R [0, 1, 6, 9])"
+    ],
+    [
+      "PASS",
+      "a0.2 s142: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.2 s152: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.2 s152: absent clients match random4_per_cell.csv (H [0, 3, 4, 9], R [0, 2, 5, 8])"
+    ],
+    [
+      "PASS",
+      "a0.2 s152: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.2 s162: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.2 s162: absent clients match random4_per_cell.csv (H [0, 1, 4, 7], R [1, 3, 4, 5])"
+    ],
+    [
+      "PASS",
+      "a0.2 s162: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.5 s92: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.5 s92: absent clients match random4_per_cell.csv (H [0, 2, 3, 9], R [0, 6, 7, 8])"
+    ],
+    [
+      "PASS",
+      "a0.5 s92: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.5 s102: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.5 s102: absent clients match random4_per_cell.csv (H [0, 2, 5, 9], R [2, 5, 8, 9])"
+    ],
+    [
+      "PASS",
+      "a0.5 s102: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.5 s112: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.5 s112: absent clients match random4_per_cell.csv (H [0, 1, 3, 6], R [2, 3, 7, 9])"
+    ],
+    [
+      "PASS",
+      "a0.5 s112: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.5 s122: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.5 s122: absent clients match random4_per_cell.csv (H [1, 4, 5, 7], R [2, 3, 4, 9])"
+    ],
+    [
+      "PASS",
+      "a0.5 s122: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.5 s132: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.5 s132: absent clients match random4_per_cell.csv (H [2, 7, 8, 9], R [0, 2, 5, 7])"
+    ],
+    [
+      "PASS",
+      "a0.5 s132: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.5 s142: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.5 s142: absent clients match random4_per_cell.csv (H [2, 7, 8, 9], R [1, 2, 5, 6])"
+    ],
+    [
+      "PASS",
+      "a0.5 s142: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.5 s152: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.5 s152: absent clients match random4_per_cell.csv (H [0, 3, 7, 8], R [0, 6, 7, 9])"
+    ],
+    [
+      "PASS",
+      "a0.5 s152: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.5 s162: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a0.5 s162: absent clients match random4_per_cell.csv (H [3, 4, 5, 7], R [0, 4, 7, 9])"
+    ],
+    [
+      "PASS",
+      "a0.5 s162: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a1 s92: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a1 s92: absent clients match random4_per_cell.csv (H [1, 2, 6, 8], R [1, 3, 5, 8])"
+    ],
+    [
+      "PASS",
+      "a1 s92: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a1 s102: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a1 s102: absent clients match random4_per_cell.csv (H [0, 4, 5, 9], R [0, 1, 5, 6])"
+    ],
+    [
+      "PASS",
+      "a1 s102: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a1 s112: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a1 s112: absent clients match random4_per_cell.csv (H [0, 2, 7, 9], R [2, 4, 7, 8])"
+    ],
+    [
+      "PASS",
+      "a1 s112: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a1 s122: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a1 s122: absent clients match random4_per_cell.csv (H [1, 2, 3, 9], R [2, 5, 7, 9])"
+    ],
+    [
+      "PASS",
+      "a1 s122: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a1 s132: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a1 s132: absent clients match random4_per_cell.csv (H [0, 4, 5, 8], R [0, 6, 7, 9])"
+    ],
+    [
+      "PASS",
+      "a1 s132: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a1 s142: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a1 s142: absent clients match random4_per_cell.csv (H [0, 2, 4, 8], R [3, 6, 7, 9])"
+    ],
+    [
+      "PASS",
+      "a1 s142: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a1 s152: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a1 s152: absent clients match random4_per_cell.csv (H [0, 2, 8, 9], R [3, 5, 6, 8])"
+    ],
+    [
+      "PASS",
+      "a1 s152: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a1 s162: same clients in all arms; control has no absence; absences only in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "a1 s162: absent clients match random4_per_cell.csv (H [0, 2, 6, 7], R [1, 4, 8, 9])"
+    ],
+    [
+      "PASS",
+      "a1 s162: slope_scores has a1 for outage and control in rounds 21-40"
+    ],
+    [
+      "PASS",
+      "H a1 difference: slope_scores and random4_per_cell agree (max |diff| 3.3e-16)"
+    ]
+  ],
+  "inputs_sha256": {
+    "random4_per_cell.csv": "aea4b8ce9aa1782edaaa5ff12faeef9f00fea7b06ec16be67769ba3797a1da27",
+    "slope_a0.2/slope_scores.csv": "5da46f4222bb66810e08dbd688170467e71e320e7d70c3cc1f59b16fd3335577",
+    "slope_a0.5/slope_scores.csv": "7817d8ed6e78d74ea0269859e1cc2847fcb23879f518937c76125b2e430dc802",
+    "slope_a1/slope_scores.csv": "398a1fd5c512cc1051d94a1bd99bf341cf1569f089e5568048aa140d2a0f7196",
+    "runs_v8_confirm_control/a0.2/seed_92/client_round_stats.csv": "08c21b4666f1e001e5916f5641d45a3c6f514c3a7d74e23324c40a8b2c2148a2",
+    "runs_v8_confirm_outage/a0.2/seed_92/client_round_stats.csv": "0bf4f47f54ee1c7d563580ec86b2a1f26d9b1b7c6695c05e2b738a8bbe266d31",
+    "runs_v8_random4/a0.2/seed_92/client_round_stats.csv": "65c96d3679fad9f856c7ebbe04056775f3b06891fd77b7686abb5640d4bf4c5d",
+    "runs_v8_confirm_control/a0.2/seed_102/client_round_stats.csv": "05afed9c3bd4257c68480dccafff96df1f72ae5c59fc18040b7bcb36b8aa9388",
+    "runs_v8_confirm_outage/a0.2/seed_102/client_round_stats.csv": "055e11ab609058669f933d3c29fc8e1dcad32c495d352a0021233d96cbbd1c41",
+    "runs_v8_random4/a0.2/seed_102/client_round_stats.csv": "c8cb141dc35315e000ca480dbf5be6536259370fb312173aedb3250d4b9bc88e",
+    "runs_v8_confirm_control/a0.2/seed_112/client_round_stats.csv": "b798c1e95d43fcd0ca3dd561e349ead29069ef13cc74081c2180ac3b3e2e6ea3",
+    "runs_v8_confirm_outage/a0.2/seed_112/client_round_stats.csv": "5f7761a2f4773dd87a6e0ae7852af8dfe267c0abc8d92d770af032fd83ade2f9",
+    "runs_v8_random4/a0.2/seed_112/client_round_stats.csv": "7c9115f416eb626b6d70d4422ce54179e04173a607c81ab3ab40c74e791c9fac",
+    "runs_v8_confirm_control/a0.2/seed_122/client_round_stats.csv": "fd187cc7364d1962ce077f284c0f5c88366011d07b9d9096eb1008b0db1cc0eb",
+    "runs_v8_confirm_outage/a0.2/seed_122/client_round_stats.csv": "8a676a48b68d8ba695d577a48f124fa4a285b76a5feb470031c3da39bb163d89",
+    "runs_v8_random4/a0.2/seed_122/client_round_stats.csv": "23e27e4ffb68b63496b0b18d88e6abbc98f432f81002b40eab40a96a007a3e3c",
+    "runs_v8_confirm_control/a0.2/seed_132/client_round_stats.csv": "3b76b70f912e0200eb0bd7ceb2aa5e3d49580d78919a7bfb1e5afcfddbd76376",
+    "runs_v8_confirm_outage/a0.2/seed_132/client_round_stats.csv": "edc13a7e85f79ed2ab802b8751af58d3d48e55e39166603e7cfe05100cedc28d",
+    "runs_v8_random4/a0.2/seed_132/client_round_stats.csv": "6e9f5c105a1485abbc6273366433fb3ee968d9b37115fa2f0213667c5418f0bf",
+    "runs_v8_confirm_control/a0.2/seed_142/client_round_stats.csv": "f5e2e8ca683dd3fa93dbcc259768f665a7e07b029758e4126ca5b953149a17f2",
+    "runs_v8_confirm_outage/a0.2/seed_142/client_round_stats.csv": "33439f51f49bdde3a1aa17623f30f62522cf371913b16adcf38173e1d4ad4ffd",
+    "runs_v8_random4/a0.2/seed_142/client_round_stats.csv": "a1ebd23cd9ef9e1cd32a90e44e9edc117df69804e5c5dcdfcde67c373d44ac58",
+    "runs_v8_confirm_control/a0.2/seed_152/client_round_stats.csv": "1a506945b7edbafd8d8eb6a7f3ce73464b868dd0717b7fa7b63dc80b8494e386",
+    "runs_v8_confirm_outage/a0.2/seed_152/client_round_stats.csv": "eb511f3b6bd21f3bad093391e73703e47f0dc2ea34d526bf1fc2451217ec64ca",
+    "runs_v8_random4/a0.2/seed_152/client_round_stats.csv": "361ed273e04279cb0d7194835607657b10f20f165468c251d377eec9083fa67f",
+    "runs_v8_confirm_control/a0.2/seed_162/client_round_stats.csv": "478c8f66f902faf8521069fd5555576e1306ab7de50b38ffdb3e215ffc11a057",
+    "runs_v8_confirm_outage/a0.2/seed_162/client_round_stats.csv": "a9e160197d787d4ab5cbcb6205528f02a97dda31cf771523e72fdbaa9fc5c49e",
+    "runs_v8_random4/a0.2/seed_162/client_round_stats.csv": "b2292a6e8988c62e09eb2c7ce3f5ec30a3151e861907b198193314f4ea3edf66",
+    "runs_v8_confirm_control/a0.5/seed_92/client_round_stats.csv": "d404e44b46ceef898b1979a0163d73d61913cdc472e8f8bae0d6e051a1d13403",
+    "runs_v8_confirm_outage/a0.5/seed_92/client_round_stats.csv": "cecfb6562381d20f3e5c35cf34871f979da124cb729b40c3118862533ba2c656",
+    "runs_v8_random4/a0.5/seed_92/client_round_stats.csv": "846468cdda3e22b6bef43eb171935b0b04714021b710cb92d87c57597530db1a",
+    "runs_v8_confirm_control/a0.5/seed_102/client_round_stats.csv": "db585f1541ec73cf95de8d9d06f8c8936a015ccf7ba28470c6793e4d851240e8",
+    "runs_v8_confirm_outage/a0.5/seed_102/client_round_stats.csv": "d715b5a1f42e8dc139aacf3048609659661be06d11cb6c5f8d0244d82842cfb6",
+    "runs_v8_random4/a0.5/seed_102/client_round_stats.csv": "971ba6022abaec43e4a250ab4285d47e6817d1d93befa37033663b97939c1096",
+    "runs_v8_confirm_control/a0.5/seed_112/client_round_stats.csv": "9bb6963a3be7e5b9e4cdf7aa990e63578c924f69c7f0800a6611d125be067f80",
+    "runs_v8_confirm_outage/a0.5/seed_112/client_round_stats.csv": "a18b65f188c8b014599a5feac3e6ea85caad400da321786a050168777d301b64",
+    "runs_v8_random4/a0.5/seed_112/client_round_stats.csv": "161ae7b92388cfada88e1b1b666f81047bbe667c9dcf4962fa8a15af2d84c06c",
+    "runs_v8_confirm_control/a0.5/seed_122/client_round_stats.csv": "b778f3981663a5ee7c197b1ba7fbc901babb08e83dec50b07ebc29bf93472a1b",
+    "runs_v8_confirm_outage/a0.5/seed_122/client_round_stats.csv": "ca3cf11c91a05079fcc7e4a44841f9876c2f66ce71a657eae5c1c71c8c2ebcfb",
+    "runs_v8_random4/a0.5/seed_122/client_round_stats.csv": "d833593c098bf6f53dc6dfa99b40ffc90809934529920f06d2b66e75cbcc35de",
+    "runs_v8_confirm_control/a0.5/seed_132/client_round_stats.csv": "0b049c8fb7e860ef82015cfaf45b6d09ebc7fadd651d60be243dd8825da55f9f",
+    "runs_v8_confirm_outage/a0.5/seed_132/client_round_stats.csv": "e3f2c0876a46b963527b4f54598589ed0c8394e1e9d73b1ca9d38cb59cf35052",
+    "runs_v8_random4/a0.5/seed_132/client_round_stats.csv": "b724a55d710c39670b09d000dd62180d1d5676e93d3056fe24e73942a09876c5",
+    "runs_v8_confirm_control/a0.5/seed_142/client_round_stats.csv": "6588ed4cf240d9160484a257d440a2558c916c08dbaba35bba7a8f72c143e5b0",
+    "runs_v8_confirm_outage/a0.5/seed_142/client_round_stats.csv": "d956de4ae3651545db2b15ab70ee45b2b91cb95be685838000e22509d60d6aa4",
+    "runs_v8_random4/a0.5/seed_142/client_round_stats.csv": "a6936aa2bc3608f29055d4a65906199c4c8e78f90768bbff6017e34a1a637444",
+    "runs_v8_confirm_control/a0.5/seed_152/client_round_stats.csv": "dad88bd4dda520df920064491133e5d7af0ef9281013f2de6f97a4ddd06b2866",
+    "runs_v8_confirm_outage/a0.5/seed_152/client_round_stats.csv": "71167729c3ef62367e4598efaeb256d2cb25c57ceca8b311a8aa703ce4894db5",
+    "runs_v8_random4/a0.5/seed_152/client_round_stats.csv": "8e438dd464e22e364ff154f572735640a08ca8f7b7802eb3a35e0b04cb1d85ad",
+    "runs_v8_confirm_control/a0.5/seed_162/client_round_stats.csv": "173bc55633c8fb76708857847779be6b6b33c707b4450e209b458adb016c3597",
+    "runs_v8_confirm_outage/a0.5/seed_162/client_round_stats.csv": "c2f589c66999a5938efcb7658bb3c47d7fa0f2f50be7e433ffd03fd9b0dee192",
+    "runs_v8_random4/a0.5/seed_162/client_round_stats.csv": "ca5d3da5f420137cec50021e16a84621f593cf7078db141ecf7c9634a01e0a12",
+    "runs_v8_confirm_control/a1/seed_92/client_round_stats.csv": "78f72bee161313f73f1311cbf8088014d5a3cb70f720364234d86789318dbbf4",
+    "runs_v8_confirm_outage/a1/seed_92/client_round_stats.csv": "056f0952dd94c530a9cfebb4aac69f0124b95a799db2b2e4e3e1b5496d589da7",
+    "runs_v8_random4/a1/seed_92/client_round_stats.csv": "40b585d63e124794fa34f3d7b889e8b5951cb1d0f4deedf3f9f6ed83c639b132",
+    "runs_v8_confirm_control/a1/seed_102/client_round_stats.csv": "e63da32f9ea5ba1b61d1a149d8b68dc3cc3232ce63100216b0cd27408381a2bf",
+    "runs_v8_confirm_outage/a1/seed_102/client_round_stats.csv": "711687921d36f211ea7cc7ba13879220d4fad3df07df75b192937ae3efc47ec8",
+    "runs_v8_random4/a1/seed_102/client_round_stats.csv": "77343b333444f8522b2fc20c2f3fb114d8ccd97d52da2e1f403f14fb87955962",
+    "runs_v8_confirm_control/a1/seed_112/client_round_stats.csv": "73e4407c719c1df56b6effc2a5685a349012d6f11b8189ea1bbfef2df3b740d1",
+    "runs_v8_confirm_outage/a1/seed_112/client_round_stats.csv": "ee0395437956b8b43c241c6799e7e90e47bf1735433b14b5275cc04f11e4143c",
+    "runs_v8_random4/a1/seed_112/client_round_stats.csv": "c88675bb17d8ec288977d00ab9fffc846d7d81f919c92d3adf2760407e9aa920",
+    "runs_v8_confirm_control/a1/seed_122/client_round_stats.csv": "143b7561e9608397caed2f0e2876e6e49d97433a7bcc3e19c5140cfda7921cac",
+    "runs_v8_confirm_outage/a1/seed_122/client_round_stats.csv": "32fff1f6f3954fb86d08a385e077e02c611cbab2542cc8b0517dfc20ea9f3d79",
+    "runs_v8_random4/a1/seed_122/client_round_stats.csv": "1146a6f65063bfd9a396eed128f4b08552627e9babf312238e69e3aed210b99f",
+    "runs_v8_confirm_control/a1/seed_132/client_round_stats.csv": "a822c344d10db1cabcb3896f91c0696b3c187c0cf27f790a00bc5e2623c8839d",
+    "runs_v8_confirm_outage/a1/seed_132/client_round_stats.csv": "eb4df70abc1a64f500fbb96c822418313369233248189082adaad352aea071d6",
+    "runs_v8_random4/a1/seed_132/client_round_stats.csv": "b53e65472f9cd68a3793ac130abfccc77222c9dcaf333fa2e67e1f5dd9e36465",
+    "runs_v8_confirm_control/a1/seed_142/client_round_stats.csv": "2a2a41b6dd1ed8f2852f79deb41237dfe052fb3775d21cc7b4b9c103fd9ad025",
+    "runs_v8_confirm_outage/a1/seed_142/client_round_stats.csv": "18a400d747b8a69879c5efcde5a624648312f655a9139f022d5a16c219e019de",
+    "runs_v8_random4/a1/seed_142/client_round_stats.csv": "06a703d163c76e3073af4377a1dcf5e2ed9cc0917af7b1a34ee6ad6faa84a0a3",
+    "runs_v8_confirm_control/a1/seed_152/client_round_stats.csv": "d8890b7dd6e72b5adce377b5f4472afc9367238189455431ae2bd7fd964fc750",
+    "runs_v8_confirm_outage/a1/seed_152/client_round_stats.csv": "3c252e18c55f940e8ded96731029c4e2f2baf5e5af30753c115ccdf562df0592",
+    "runs_v8_random4/a1/seed_152/client_round_stats.csv": "cc3bc92a093d0cc0692d18a6707d48f578cde0f66c687f44a34e4ec14a0304bd",
+    "runs_v8_confirm_control/a1/seed_162/client_round_stats.csv": "e83483bd6ce44aa282ba1fde60ead8d522c690551ac9cdcee00ab90679a41e70",
+    "runs_v8_confirm_outage/a1/seed_162/client_round_stats.csv": "0a6abdec41f1de6ebbb52785c141700f4d378d8cb9632324203f4640feb89ae5",
+    "runs_v8_random4/a1/seed_162/client_round_stats.csv": "f92b614e726d8c6102ababe8b2e8768e42d40f660b625fc878501524104e7cc7"
+  },
+  "H": {
+    "n": 24,
+    "n_cells_opposite_sign": 24,
+    "pearson_r": -0.9875927901948401,
+    "ols_slope": -1.0508365099714927,
+    "ols_intercept": -0.04573256696416269,
+    "median_ratio_observed_over_dm": -0.9634485725038924,
+    "residuals": [
+      -0.10297672465477103,
+      0.025992626933121876,
+      0.011552083082392778,
+      -0.06233367569461912,
+      0.06065460708072268,
+      -0.04813028819418519,
+      0.012805506660535038,
+      -0.041563119498855716,
+      0.025468038966356188,
+      -0.04511166006820061,
+      0.0465785152128847,
+      0.023237878831676495,
+      -0.0276634039836145,
+      0.033671469054948916,
+      0.04156233694020911,
+      -0.02620056479572902,
+      0.048016539084469845,
+      0.02062180036895936,
+      -0.05042140534341211,
+      -0.023263837035975954,
+      0.028221660741014565,
+      0.034383966736587834,
+      -0.036930632145997566,
+      0.05182828172148635
+    ]
+  },
+  "R": {
+    "n": 24,
+    "n_cells_opposite_sign": 24,
+    "pearson_r": -0.9956272210675923,
+    "ols_slope": -0.9299403333015648,
+    "ols_intercept": 0.011792569716034384,
+    "median_ratio_observed_over_dm": -0.9392352593350284,
+    "residuals": [
+      -0.021269240351582508,
+      0.01293740110803604,
+      0.0291214568221698,
+      -0.13991159198242586,
+      -0.004805624271794151,
+      0.036279986554481836,
+      -0.0537796785552624,
+      0.0005801382068240657,
+      0.06646666927321654,
+      -0.015942560014365004,
+      0.12467018552788212,
+      -0.012308745844457902,
+      -0.09700765824609187,
+      -0.013941668813153618,
+      0.01642214607451009,
+      0.009090061616515266,
+      0.03496350780137936,
+      0.007008478040884239,
+      -0.0358234321883254,
+      0.012660543550875897,
+      0.022747230679746877,
+      0.04088781918716533,
+      0.005553377359960532,
+      -0.024598801536187764
+    ]
+  },
+  "pooled": {
+    "n": 48,
+    "n_cells_opposite_sign": 48,
+    "pearson_r": -0.9959039761394467,
+    "ols_slope": -0.9482885731190636,
+    "ols_intercept": 0.014564706501957049,
+    "median_ratio_observed_over_dm": -0.9469973054754666,
+    "residuals": [
+      -0.11392242860279778,
+      0.06836458228572839,
+      -0.030391111487622635,
+      -0.056647257295090014,
+      0.086330604292841,
+      -0.01776147214278634,
+      -0.007211856040683806,
+      -0.013676253001132621,
+      0.06231720696713661,
+      -0.05670773467729123,
+      0.08705644603427198,
+      -0.004539040325713395,
+      -0.033428040092681466,
+      -0.0018107081894555566,
+      0.013568447732950406,
+      -0.054508161452694215,
+      0.03451758627488416,
+      -0.011361784848531065,
+      -0.03006950151235188,
+      -0.04078770871402526,
+      0.0005442971796778551,
+      0.04772149424046834,
+      -0.026579921946022877,
+      0.07723378402768355,
+      -0.009305429013723221,
+      0.004417688727710922,
+      0.02631483373381124,
+      -0.12287327301858753,
+      -4.675274671445129e-05,
+      0.02236160298302614,
+      -0.05918005035133132,
+      -0.005416456466067671,
+      0.09659296844254661,
+      -0.024434901004341036,
+      0.13532027368971378,
+      -0.01278943436552199,
+      -0.09279246527301532,
+      -0.01090651794276759,
+      0.019174015769666153,
+      -0.007396776669863159,
+      0.02999870365828758,
+      0.0031250187231654514,
+      -0.0473327372349836,
+      0.0051885483988542425,
+      0.027516887067379647,
+      0.04817714381572402,
+      0.0056573254181305765,
+      -0.009621685047862094
+    ]
+  },
+  "prediction_by_arm": {
+    "R": {
+      "n_cells_opposite_sign": 24,
+      "n_cells": 24,
+      "prediction_met": true
+    },
+    "H": {
+      "n_cells_opposite_sign": 24,
+      "n_cells": 24,
+      "prediction_met": true
+    }
+  },
+  "prediction_rule": "delta a1 opposite in sign to dm in >= 20 of 24 cells, separately for R and H (v4.1 Section 8)",
+  "max_abs_diff_H_slope_scores_vs_random4": 3.3306690738754696e-16
+}

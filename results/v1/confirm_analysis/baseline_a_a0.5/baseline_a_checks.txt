@@ -1,0 +1,277 @@
+PASS  arm=outage seed=92  config test_data_loaded is False 
+PASS  arm=outage seed=92  seed matches 92
+PASS  arm=outage seed=92  labels_and_split has no test keys 
+PASS  arm=outage seed=92  FIT and EVAL halves are disjoint 
+PASS  arm=outage seed=92  FIT and EVAL indices in range 
+PASS  arm=outage seed=92  saved shapes match the split 
+PASS  arm=outage seed=92  probabilities finite and in [0,1] 
+PASS  arm=outage seed=92  round 20 in saved arrays and history 
+PASS  arm=outage seed=92  round 40 in saved arrays and history 
+PASS  arm=outage seed=92  round 41 in saved arrays and history 
+PASS  arm=outage seed=92  round 45 in saved arrays and history 
+PASS  arm=outage seed=92  round 50 in saved arrays and history 
+PASS  arm=outage seed=92  round 60 in saved arrays and history 
+PASS  arm=outage seed=102  config test_data_loaded is False 
+PASS  arm=outage seed=102  seed matches 102
+PASS  arm=outage seed=102  labels_and_split has no test keys 
+PASS  arm=outage seed=102  FIT and EVAL halves are disjoint 
+PASS  arm=outage seed=102  FIT and EVAL indices in range 
+PASS  arm=outage seed=102  saved shapes match the split 
+PASS  arm=outage seed=102  probabilities finite and in [0,1] 
+PASS  arm=outage seed=102  round 20 in saved arrays and history 
+PASS  arm=outage seed=102  round 40 in saved arrays and history 
+PASS  arm=outage seed=102  round 41 in saved arrays and history 
+PASS  arm=outage seed=102  round 45 in saved arrays and history 
+PASS  arm=outage seed=102  round 50 in saved arrays and history 
+PASS  arm=outage seed=102  round 60 in saved arrays and history 
+PASS  arm=outage seed=112  config test_data_loaded is False 
+PASS  arm=outage seed=112  seed matches 112
+PASS  arm=outage seed=112  labels_and_split has no test keys 
+PASS  arm=outage seed=112  FIT and EVAL halves are disjoint 
+PASS  arm=outage seed=112  FIT and EVAL indices in range 
+PASS  arm=outage seed=112  saved shapes match the split 
+PASS  arm=outage seed=112  probabilities finite and in [0,1] 
+PASS  arm=outage seed=112  round 20 in saved arrays and history 
+PASS  arm=outage seed=112  round 40 in saved arrays and history 
+PASS  arm=outage seed=112  round 41 in saved arrays and history 
+PASS  arm=outage seed=112  round 45 in saved arrays and history 
+PASS  arm=outage seed=112  round 50 in saved arrays and history 
+PASS  arm=outage seed=112  round 60 in saved arrays and history 
+PASS  arm=outage seed=122  config test_data_loaded is False 
+PASS  arm=outage seed=122  seed matches 122
+PASS  arm=outage seed=122  labels_and_split has no test keys 
+PASS  arm=outage seed=122  FIT and EVAL halves are disjoint 
+PASS  arm=outage seed=122  FIT and EVAL indices in range 
+PASS  arm=outage seed=122  saved shapes match the split 
+PASS  arm=outage seed=122  probabilities finite and in [0,1] 
+PASS  arm=outage seed=122  round 20 in saved arrays and history 
+PASS  arm=outage seed=122  round 40 in saved arrays and history 
+PASS  arm=outage seed=122  round 41 in saved arrays and history 
+PASS  arm=outage seed=122  round 45 in saved arrays and history 
+PASS  arm=outage seed=122  round 50 in saved arrays and history 
+PASS  arm=outage seed=122  round 60 in saved arrays and history 
+PASS  arm=outage seed=132  config test_data_loaded is False 
+PASS  arm=outage seed=132  seed matches 132
+PASS  arm=outage seed=132  labels_and_split has no test keys 
+PASS  arm=outage seed=132  FIT and EVAL halves are disjoint 
+PASS  arm=outage seed=132  FIT and EVAL indices in range 
+PASS  arm=outage seed=132  saved shapes match the split 
+PASS  arm=outage seed=132  probabilities finite and in [0,1] 
+PASS  arm=outage seed=132  round 20 in saved arrays and history 
+PASS  arm=outage seed=132  round 40 in saved arrays and history 
+PASS  arm=outage seed=132  round 41 in saved arrays and history 
+PASS  arm=outage seed=132  round 45 in saved arrays and history 
+PASS  arm=outage seed=132  round 50 in saved arrays and history 
+PASS  arm=outage seed=132  round 60 in saved arrays and history 
+PASS  arm=outage seed=142  config test_data_loaded is False 
+PASS  arm=outage seed=142  seed matches 142
+PASS  arm=outage seed=142  labels_and_split has no test keys 
+PASS  arm=outage seed=142  FIT and EVAL halves are disjoint 
+PASS  arm=outage seed=142  FIT and EVAL indices in range 
+PASS  arm=outage seed=142  saved shapes match the split 
+PASS  arm=outage seed=142  probabilities finite and in [0,1] 
+PASS  arm=outage seed=142  round 20 in saved arrays and history 
+PASS  arm=outage seed=142  round 40 in saved arrays and history 
+PASS  arm=outage seed=142  round 41 in saved arrays and history 
+PASS  arm=outage seed=142  round 45 in saved arrays and history 
+PASS  arm=outage seed=142  round 50 in saved arrays and history 
+PASS  arm=outage seed=142  round 60 in saved arrays and history 
+PASS  arm=outage seed=152  config test_data_loaded is False 
+PASS  arm=outage seed=152  seed matches 152
+PASS  arm=outage seed=152  labels_and_split has no test keys 
+PASS  arm=outage seed=152  FIT and EVAL halves are disjoint 
+PASS  arm=outage seed=152  FIT and EVAL indices in range 
+PASS  arm=outage seed=152  saved shapes match the split 
+PASS  arm=outage seed=152  probabilities finite and in [0,1] 
+PASS  arm=outage seed=152  round 20 in saved arrays and history 
+PASS  arm=outage seed=152  round 40 in saved arrays and history 
+PASS  arm=outage seed=152  round 41 in saved arrays and history 
+PASS  arm=outage seed=152  round 45 in saved arrays and history 
+PASS  arm=outage seed=152  round 50 in saved arrays and history 
+PASS  arm=outage seed=152  round 60 in saved arrays and history 
+PASS  arm=outage seed=162  config test_data_loaded is False 
+PASS  arm=outage seed=162  seed matches 162
+PASS  arm=outage seed=162  labels_and_split has no test keys 
+PASS  arm=outage seed=162  FIT and EVAL halves are disjoint 
+PASS  arm=outage seed=162  FIT and EVAL indices in range 
+PASS  arm=outage seed=162  saved shapes match the split 
+PASS  arm=outage seed=162  probabilities finite and in [0,1] 
+PASS  arm=outage seed=162  round 20 in saved arrays and history 
+PASS  arm=outage seed=162  round 40 in saved arrays and history 
+PASS  arm=outage seed=162  round 41 in saved arrays and history 
+PASS  arm=outage seed=162  round 45 in saved arrays and history 
+PASS  arm=outage seed=162  round 50 in saved arrays and history 
+PASS  arm=outage seed=162  round 60 in saved arrays and history 
+PASS  arm=control seed=92  config test_data_loaded is False 
+PASS  arm=control seed=92  seed matches 92
+PASS  arm=control seed=92  labels_and_split has no test keys 
+PASS  arm=control seed=92  FIT and EVAL halves are disjoint 
+PASS  arm=control seed=92  FIT and EVAL indices in range 
+PASS  arm=control seed=92  saved shapes match the split 
+PASS  arm=control seed=92  probabilities finite and in [0,1] 
+PASS  arm=control seed=92  round 20 in saved arrays and history 
+PASS  arm=control seed=92  round 40 in saved arrays and history 
+PASS  arm=control seed=92  round 41 in saved arrays and history 
+PASS  arm=control seed=92  round 45 in saved arrays and history 
+PASS  arm=control seed=92  round 50 in saved arrays and history 
+PASS  arm=control seed=92  round 60 in saved arrays and history 
+PASS  arm=control seed=102  config test_data_loaded is False 
+PASS  arm=control seed=102  seed matches 102
+PASS  arm=control seed=102  labels_and_split has no test keys 
+PASS  arm=control seed=102  FIT and EVAL halves are disjoint 
+PASS  arm=control seed=102  FIT and EVAL indices in range 
+PASS  arm=control seed=102  saved shapes match the split 
+PASS  arm=control seed=102  probabilities finite and in [0,1] 
+PASS  arm=control seed=102  round 20 in saved arrays and history 
+PASS  arm=control seed=102  round 40 in saved arrays and history 
+PASS  arm=control seed=102  round 41 in saved arrays and history 
+PASS  arm=control seed=102  round 45 in saved arrays and history 
+PASS  arm=control seed=102  round 50 in saved arrays and history 
+PASS  arm=control seed=102  round 60 in saved arrays and history 
+PASS  arm=control seed=112  config test_data_loaded is False 
+PASS  arm=control seed=112  seed matches 112
+PASS  arm=control seed=112  labels_and_split has no test keys 
+PASS  arm=control seed=112  FIT and EVAL halves are disjoint 
+PASS  arm=control seed=112  FIT and EVAL indices in range 
+PASS  arm=control seed=112  saved shapes match the split 
+PASS  arm=control seed=112  probabilities finite and in [0,1] 
+PASS  arm=control seed=112  round 20 in saved arrays and history 
+PASS  arm=control seed=112  round 40 in saved arrays and history 
+PASS  arm=control seed=112  round 41 in saved arrays and history 
+PASS  arm=control seed=112  round 45 in saved arrays and history 
+PASS  arm=control seed=112  round 50 in saved arrays and history 
+PASS  arm=control seed=112  round 60 in saved arrays and history 
+PASS  arm=control seed=122  config test_data_loaded is False 
+PASS  arm=control seed=122  seed matches 122
+PASS  arm=control seed=122  labels_and_split has no test keys 
+PASS  arm=control seed=122  FIT and EVAL halves are disjoint 
+PASS  arm=control seed=122  FIT and EVAL indices in range 
+PASS  arm=control seed=122  saved shapes match the split 
+PASS  arm=control seed=122  probabilities finite and in [0,1] 
+PASS  arm=control seed=122  round 20 in saved arrays and history 
+PASS  arm=control seed=122  round 40 in saved arrays and history 
+PASS  arm=control seed=122  round 41 in saved arrays and history 
+PASS  arm=control seed=122  round 45 in saved arrays and history 
+PASS  arm=control seed=122  round 50 in saved arrays and history 
+PASS  arm=control seed=122  round 60 in saved arrays and history 
+PASS  arm=control seed=132  config test_data_loaded is False 
+PASS  arm=control seed=132  seed matches 132
+PASS  arm=control seed=132  labels_and_split has no test keys 
+PASS  arm=control seed=132  FIT and EVAL halves are disjoint 
+PASS  arm=control seed=132  FIT and EVAL indices in range 
+PASS  arm=control seed=132  saved shapes match the split 
+PASS  arm=control seed=132  probabilities finite and in [0,1] 
+PASS  arm=control seed=132  round 20 in saved arrays and history 
+PASS  arm=control seed=132  round 40 in saved arrays and history 
+PASS  arm=control seed=132  round 41 in saved arrays and history 
+PASS  arm=control seed=132  round 45 in saved arrays and history 
+PASS  arm=control seed=132  round 50 in saved arrays and history 
+PASS  arm=control seed=132  round 60 in saved arrays and history 
+PASS  arm=control seed=142  config test_data_loaded is False 
+PASS  arm=control seed=142  seed matches 142
+PASS  arm=control seed=142  labels_and_split has no test keys 
+PASS  arm=control seed=142  FIT and EVAL halves are disjoint 
+PASS  arm=control seed=142  FIT and EVAL indices in range 
+PASS  arm=control seed=142  saved shapes match the split 
+PASS  arm=control seed=142  probabilities finite and in [0,1] 
+PASS  arm=control seed=142  round 20 in saved arrays and history 
+PASS  arm=control seed=142  round 40 in saved arrays and history 
+PASS  arm=control seed=142  round 41 in saved arrays and history 
+PASS  arm=control seed=142  round 45 in saved arrays and history 
+PASS  arm=control seed=142  round 50 in saved arrays and history 
+PASS  arm=control seed=142  round 60 in saved arrays and history 
+PASS  arm=control seed=152  config test_data_loaded is False 
+PASS  arm=control seed=152  seed matches 152
+PASS  arm=control seed=152  labels_and_split has no test keys 
+PASS  arm=control seed=152  FIT and EVAL halves are disjoint 
+PASS  arm=control seed=152  FIT and EVAL indices in range 
+PASS  arm=control seed=152  saved shapes match the split 
+PASS  arm=control seed=152  probabilities finite and in [0,1] 
+PASS  arm=control seed=152  round 20 in saved arrays and history 
+PASS  arm=control seed=152  round 40 in saved arrays and history 
+PASS  arm=control seed=152  round 41 in saved arrays and history 
+PASS  arm=control seed=152  round 45 in saved arrays and history 
+PASS  arm=control seed=152  round 50 in saved arrays and history 
+PASS  arm=control seed=152  round 60 in saved arrays and history 
+PASS  arm=control seed=162  config test_data_loaded is False 
+PASS  arm=control seed=162  seed matches 162
+PASS  arm=control seed=162  labels_and_split has no test keys 
+PASS  arm=control seed=162  FIT and EVAL halves are disjoint 
+PASS  arm=control seed=162  FIT and EVAL indices in range 
+PASS  arm=control seed=162  saved shapes match the split 
+PASS  arm=control seed=162  probabilities finite and in [0,1] 
+PASS  arm=control seed=162  round 20 in saved arrays and history 
+PASS  arm=control seed=162  round 40 in saved arrays and history 
+PASS  arm=control seed=162  round 41 in saved arrays and history 
+PASS  arm=control seed=162  round 45 in saved arrays and history 
+PASS  arm=control seed=162  round 50 in saved arrays and history 
+PASS  arm=control seed=162  round 60 in saved arrays and history 
+
+script_sha256 d75b4b3cada458fd2ea37ebd681447578751ccaeef929214e61181a4513cffa3
+rounds scored (only these): [20, 40, 41, 45, 50, 60]
+method: one scalar temperature per round, fitted on FIT labels only, scored on EVAL; no intercept (no Platt)
+files read (sha256):
+  14cd2d29ebac86a4aeab68998d3eb8b172060229307fe06da73cfdc2ae2fb38b  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_102\config.json
+  a8e5764e50c5eba3aff183a71450d6cf28523df0bff92a39ddc33a985db57d40  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_102\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_102\standard\labels_and_split.npz
+  97ba7d7717a259515145457a87dfa262384fa7929e48ce1ebd8d7f301124a3a1  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_102\standard\round_probs.npz
+  e607c20496206af93eead4ee5564c65c83c0c1b8a84ea2fadca7048157e613a8  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_112\config.json
+  7083c8fe7fe3da85fba89fc57cef33daadcee7e00684bbcec5d2615e923ffca4  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_112\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_112\standard\labels_and_split.npz
+  ec2848ff65baaef8fffc993631023a171a1f7ddd439c16a6081f50148cc9a133  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_112\standard\round_probs.npz
+  881402372f65d3b7c861733a22bf4d8d07f39da354bbf5a1ef0012ac55a6b305  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_122\config.json
+  365c8a84add0b1041c7012af17ce38ba3dc3f37bf6e5e6ded3d163845ca2dc38  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_122\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_122\standard\labels_and_split.npz
+  3fcc9ecce57f9766b8226bb460d97faf19ee59c35f9d85c0ccda57337c5d94d4  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_122\standard\round_probs.npz
+  673059cf4a014279bd8c2583466ac3929148c43c1126070bba52f1ead63a624c  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_132\config.json
+  7101d3b9681b7ace89802276fdafe48a1fbc4484b85fac05d8094f16dac74bf5  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_132\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_132\standard\labels_and_split.npz
+  911d3a525b4bc2029f9f9695396a972eefc4046e91b01b4acd4e7d3b9fa99339  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_132\standard\round_probs.npz
+  8f5053135e1e68ac9a341546a9d03dc1ddfa381b869603354ba6e500663773c1  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_142\config.json
+  eb5bf12b70543edd7b57cb3fab53744473d19887987e538b1c96da3ff8bc4d30  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_142\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_142\standard\labels_and_split.npz
+  8511dd8bd340d44af050e33431bec90e4f45aa84f2f5008620efabdebb761942  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_142\standard\round_probs.npz
+  e164425ab94e2e223cf001d23b4e9a3ed53db515115befd9c3134eb94aad740c  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_152\config.json
+  4e23fa83098459b8f2ae95a3107162df69b0a8ce78cbda508feda8de64ed1b45  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_152\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_152\standard\labels_and_split.npz
+  1dcc4e50ddba9183fbdbb4629305f9fc43d39a2d02da72d382edcb05613bb1cf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_152\standard\round_probs.npz
+  24e9c12e144bdee703636825a8482169810611ae29ff7b88b29ecc34fa48a825  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_162\config.json
+  e2a159539d0f3959a977bcfda067414f73023e7fe39064e7560384b3ebd0b3c8  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_162\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_162\standard\labels_and_split.npz
+  3c25709488285a9ad3560d6f208454ce7c831b62c68f1b82b0c5e1dc93260d97  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_162\standard\round_probs.npz
+  87bb7f19b0737fd8e0a6c135dfb22be56b44cb0cc8693ddcb0c587d3f321abaa  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_92\config.json
+  cad95ee71963fd43c3df5a64f40c6a7bde680db3a037b2306e70956ecdfce056  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_92\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_92\standard\labels_and_split.npz
+  5b700ca73768b56b79e390ea71b83d3baf81a45dd299d6ae344e7b1f77e8110a  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_92\standard\round_probs.npz
+  dcd8422fd65ac8f93f62629a4b7dedd8f0df5fd8d271aa2ad78e0c5a349c2b22  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_102\config.json
+  2185cfd833797bf2913998341e6e4e03ccc7ef0227b9d66f0a9ab3fafeb5515f  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_102\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_102\standard\labels_and_split.npz
+  123b0159e9374798a39c86511eeff1152e968510ab9aac70f27e6268da04754c  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_102\standard\round_probs.npz
+  03e19b01d52516a84d417533b29d6b1458615fbf2365a7e072f02b1c53c30865  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_112\config.json
+  4065a51c8ba54a503feb10173e96c414d013038bbd1eb36fa128b8392df276d4  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_112\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_112\standard\labels_and_split.npz
+  8311f0b0cffea611064d2a558df10afa56f6809b67d4c17a63d09dc9a9f8db74  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_112\standard\round_probs.npz
+  26c040d9c5f8aec3b8e469d70269412d30cef8e536701908b28dcc56d2227646  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_122\config.json
+  71f844db05b704635d626fa1defd1b578e0d8d051f83fedb22704454f8a163ca  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_122\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_122\standard\labels_and_split.npz
+  40b548c08b53bc43dabbf58cb72d28c2bb00ef224b3b7a0fef07eb7f7fc1a6f1  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_122\standard\round_probs.npz
+  8532733aaa08a299e747f054de65f2e81605f104f7c7a5ec3cff7c79e9cd0045  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_132\config.json
+  a96358d37c05d6dbaaa3d9bea950b4a51eb6bf31995d467be38933f8efa1afa4  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_132\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_132\standard\labels_and_split.npz
+  84a40b35d1c03f4e952329aa97d7ae084e79fdaa4d10b8f68d3a31f60d9bea70  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_132\standard\round_probs.npz
+  408dbdafc9f683dd78fc190e8f5fa14cb3499234172b7b209e1b3478d94679c4  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_142\config.json
+  1c5df2aff81860d5ada7eab016fac7491a32064d6dcaa95d7c77853bdf17da1c  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_142\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_142\standard\labels_and_split.npz
+  1d2f96a27600b511f328d81678ec7f2ea113ebd11c0e21e49a2f5b2198bea7d3  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_142\standard\round_probs.npz
+  43c6a327a900ac8c7540b6f20d17a00a902d996e498442559534fd87c2e9713b  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_152\config.json
+  9882eca1827dcf135cd94b5d6c7d0eb3746ad071345fa11f90d0ddba809a071b  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_152\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_152\standard\labels_and_split.npz
+  e1d9f0fe35b76c744217d4b30786883ef68f303dc3060bb694e885dae48832c3  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_152\standard\round_probs.npz
+  aeb234fea9f0414e3c8069d98b5a3e552c72364bd7bf8b7f07ade9cdc7d075ec  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_162\config.json
+  da039b66acceb427c824f52bb4affd2503657a85370347c75f82d0a8d83fde9e  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_162\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_162\standard\labels_and_split.npz
+  48e27823553237d586d5683c1fedaab829a12325772572df091419f4c2cbcae0  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_162\standard\round_probs.npz
+  c02885a9adfd55b623521c6c53d76fba5637095eed98c1b40f5b8f9842e6b90e  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_92\config.json
+  6f5641e129d73058d4bf0ade5e7dfb08d78a3687dd67f89e38b9a2da13e0d9e1  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_92\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_92\standard\labels_and_split.npz
+  084cf9169b11fb57e68b417571dc499f338c4ad88e5cec0efcd4a63d420cfaf9  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_92\standard\round_probs.npz

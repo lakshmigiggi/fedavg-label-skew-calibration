@@ -1,0 +1,89 @@
+{
+  "script": "redraw_fig3_fix.py",
+  "script_sha256": "7d52aa1dda3c1315b2232d6fcc05815f7f7072ac191c3161868faf7710c7536d",
+  "run_at": "2026-11-29 06:13:42 IST",
+  "dry_run": false,
+  "deviation": "deviation_log_v4.md, 2026-11-29 06:09 IST (D5 redraw, presentation only)",
+  "deviation_log_sha256": "f472118986ecbeef55534a3cbc4083bd591489384a2088c534cf98afd6651af2",
+  "copied_from": "redraw_fig3.py",
+  "copied_from_sha256_frozen": "cf94c624e1c5ad2ca495e6e2aa4ebbfbffe054298650a5f183729830ed0e5f1c",
+  "protocol_sha256": "5f7321ff58c621e50840b33ba5a273943ee5c307f93dc1e27c14626d97665e7e",
+  "checks": [
+    [
+      "PASS",
+      "frozen redraw_fig3.py unchanged since the v4 freeze"
+    ],
+    [
+      "PASS",
+      "frozen core_v4.py unchanged since the v4 freeze"
+    ],
+    [
+      "PASS",
+      "frozen recalibrators.py unchanged since the v4 freeze"
+    ],
+    [
+      "PASS",
+      "protocol, clarification log and check_proposition.py equal the v4 freeze record"
+    ],
+    [
+      "PASS",
+      "freeze record mode agrees"
+    ],
+    [
+      "PASS",
+      "deviation_log_v4.md records the D5 redraw deviation"
+    ],
+    [
+      "PASS",
+      "per-round series: 24 cells x rounds 1-60 (per_cell_round_series.csv)"
+    ],
+    [
+      "PASS",
+      "plotted values equal the frozen D5 Figure3_series.csv exactly (all 300 values)"
+    ]
+  ],
+  "overlap_checks": [
+    {
+      "element": "panel A legend",
+      "line_points_inside_box": 0,
+      "clear": true,
+      "outside_both_axes": true
+    },
+    {
+      "element": "panel B tolerance label",
+      "line_points_inside_box": 0,
+      "clear": true,
+      "data_x_range": [
+        1.6000000000000014,
+        18.09295171424313
+      ],
+      "data_y_range": [
+        0.004199999999999995,
+        0.015186493925809383
+      ],
+      "within_rounds_1_19": true,
+      "above_band": true
+    },
+    {
+      "element": "no two text elements overlap (legends, labels, axis titles)",
+      "overlapping_pairs": [],
+      "clear": true
+    },
+    {
+      "element": "outage-window label box bottom vs zero line (unchanged element; informational, not blocking: the frozen layout measures -1.0 pt, its descenders touching the line)",
+      "gap_pt": -2.4674389802631596,
+      "clear": true
+    }
+  ],
+  "input": "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\gr12_absolute_calibration_2026-11-01\\out\\per_cell_round_series.csv",
+  "input_sha256": "ee4c508ef2f6044416cd82e3e2b69755942db085186626b3546c088d120f39cf",
+  "outputs_sha256": {
+    "Figure3_redrawn_fix.png": "1c23dd598930454b2aa2e7ec62c657887fd00b9267da15e484e8e8c6fd8c0166",
+    "Figure3_series.csv": "d43f77da1d03f97368c61e3665ab7aada5f4401466778ff97acd52e7b535e9ef"
+  },
+  "changes": [
+    "panel B tolerance label moved into rounds 1-19, just above the band (two lines)",
+    "panel A legend moved below the axes (figure bottom, two columns)"
+  ],
+  "values_changed": false
+}

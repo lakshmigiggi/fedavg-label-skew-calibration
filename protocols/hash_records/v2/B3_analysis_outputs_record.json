@@ -1,0 +1,14 @@
+{
+ "written_IST": "2026-11-26 19:28:57 IST",
+ "analysis_script_sha256": "6e1ac38cbbd3e8a825afea8cdc9548adb92094d1e2396f85847a2dce2937ca04",
+ "analysis_run_at_IST": "2026-11-26 19:25:31 IST",
+ "run_log.json_sha256": "e8619c5f7501eaa85143bcc35da3f996679429cbca56b294f94812f5658d45f7",
+ "analyze_B3_console.log_sha256": "9a93519d254227addc0847e6463260e2bcc1d0507440592fa1cb57f943978cb6",
+ "outputs_sha256": {
+  "analysis/B3_delta_req.csv": "4e895c3b5518ad46aca9088a96321a5ebaf4698189a92a1fded9956623e59f4b",
+  "analysis/B3_H3_and_decision.json": "b7c133ebc8e2504287edece6b35ed2dee4561cef63806f11e607dbec4fec0deb",
+  "analysis/B3_per_round.csv": "dfa6774eb1526a9fafa8e196220f6e81e8f426fb618a4e118725da52d1e71345",
+  "analysis/B3_per_seed.csv": "fe59ea050af087373342b0079a82dd50a1fd6ec6f3b859885190233a04c376a8",
+  "analysis/B3_results.csv": "00d78aec989d7719a3e2553e38e5deb81ae95d96651504e2ad70d101a5967741"
+ }
+}

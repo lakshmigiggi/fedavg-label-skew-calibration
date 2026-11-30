@@ -1,0 +1,14 @@
+{
+ "written_IST": "2026-11-28 20:38:51 IST",
+ "block": "D1",
+ "dry_run": false,
+ "analysis_script": "synthetic_D1.py",
+ "analysis_script_sha256": "db5d92961b2ff8e962d75a99f7c0346be3d7504c7eda216efcc62d05ce02b66b",
+ "analysis_run_at_IST": "2026-11-28 20:38:47 IST",
+ "freeze_record_sha256": "3787ebc23459a3c5b8b8eef27c83a8e0b1cddb2a74985c4aee86ad2016c96968",
+ "outputs_sha256": {
+  "output/D1_per_setting.csv": "06b018e65224a59f57d42a750345060acf3e2b642194fe3e755922931dbbcb0b",
+  "output/D1_summary.json": "fa1cb0f8ecc95bb13a13aa151462b988ea40c67aa65d0523d66f3fcef4954c5a",
+  "synthetic_D1_console.log": "52e481cc7cb0f20183ae2cc0faddbbccc240422dd48ca90e54ca0ae5afdc3610"
+ }
+}

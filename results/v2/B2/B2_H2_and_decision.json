@@ -1,0 +1,463 @@
+{
+  "script": "analyze_B2.py",
+  "script_sha256": "a71b010aa96d30b5174baa46de52219696bc990d8cb07d63ed33dc0a6d2a5b1d",
+  "run_at": "2026-11-25 22:15:22 IST",
+  "protocol_sha256": "4e3b5049c8c6d17540601444fc4e11d72327e1f95768b12d19bc13f95e065341",
+  "checks_passed": 103,
+  "checks": [
+    [
+      "PASS",
+      "analysis script unchanged since pre-launch record (a71b010aa96d)"
+    ],
+    [
+      "PASS",
+      "protocol_v2.md matches v2_freeze_record.json"
+    ],
+    [
+      "PASS",
+      "run_log: 24 runs, all exit code 0"
+    ],
+    [
+      "PASS",
+      "run_log: training script and inputs unchanged"
+    ],
+    [
+      "PASS",
+      "training script hash equals pre-launch record"
+    ],
+    [
+      "PASS",
+      "EVAL half re-derived (rng 20251014) equals protocol-v1 ev_idx"
+    ],
+    [
+      "PASS",
+      "E: n = 418,492, 59,786 positive (protocol Section 3)"
+    ],
+    [
+      "PASS",
+      "a0.2 s202: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a0.2 s202: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s202: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s202: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a0.2 s212: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a0.2 s212: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s212: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s212: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a0.2 s222: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a0.2 s222: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s222: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s222: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a0.2 s232: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a0.2 s232: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s232: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s232: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a0.2 s242: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a0.2 s242: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s242: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s242: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a0.2 s252: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a0.2 s252: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s252: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s252: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a0.2 s262: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a0.2 s262: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s262: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s262: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a0.2 s272: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a0.2 s272: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s272: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s272: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a0.5 s202: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a0.5 s202: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s202: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s202: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a0.5 s212: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a0.5 s212: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s212: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s212: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a0.5 s222: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a0.5 s222: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s222: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s222: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a0.5 s232: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a0.5 s232: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s232: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s232: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a0.5 s242: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a0.5 s242: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s242: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s242: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a0.5 s252: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a0.5 s252: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s252: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s252: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a0.5 s262: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a0.5 s262: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s262: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s262: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a0.5 s272: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a0.5 s272: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s272: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s272: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a1 s202: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a1 s202: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s202: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s202: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a1 s212: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a1 s212: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s212: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s212: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a1 s222: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a1 s222: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s222: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s222: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a1 s232: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a1 s232: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s232: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s232: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a1 s242: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a1 s242: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s242: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s242: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a1 s252: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a1 s252: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s252: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s252: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a1 s262: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a1 s262: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s262: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s262: 60 rounds of finite logits on EVAL and E"
+    ],
+    [
+      "PASS",
+      "a1 s272: test not loaded, E labels not loaded in training, 1 thread"
+    ],
+    [
+      "PASS",
+      "a1 s272: script, data, E and partition hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s272: client counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s272: 60 rounds of finite logits on EVAL and E"
+    ]
+  ],
+  "H2_primary_E": {
+    "n": 8,
+    "mean": -0.04418017291572922,
+    "sd": 0.014059774519689152,
+    "t_lo": -0.0559344385696099,
+    "t_hi": -0.03242590726184854,
+    "n_neg": 8,
+    "n_pos": 0,
+    "min": -0.07046535818886329,
+    "max": -0.03161234836826919,
+    "signflip_p": 0.0078125
+  },
+  "H2_sensitivity_EVAL": {
+    "n": 8,
+    "mean": -0.05412807002031547,
+    "sd": 0.013086146900115168,
+    "t_lo": -0.06506836261421559,
+    "t_hi": -0.04318777742641536,
+    "n_neg": 8,
+    "n_pos": 0,
+    "min": -0.08066492004369163,
+    "max": -0.04277866847532058,
+    "signflip_p": 0.0078125
+  },
+  "H2_met": true,
+  "H2_success_rule": "mean Q < 0 and exact sign-flip p <= 0.05 and t-interval upper limit < 0",
+  "decision_row": "H2 met: LA is presented as a prospectively validated, counts-only correction.",
+  "prevalence": {
+    "training_2025": 0.1513030857838742,
+    "EVAL_2025": 0.15133115366651098,
+    "E_2023": 0.14286055647419785,
+    "E_minus_training": -0.008442529309676344,
+    "E_minus_EVAL": -0.008470597192313134
+  },
+  "corr_g_a_vs_raw_offset_n24": {
+    "E W1_r1-20": 0.9600607673945266,
+    "E W2_r21-40": 0.9624919391812663,
+    "E W3_r41-60": 0.95909889782095,
+    "EVAL W1_r1-20": 0.9595765239979581,
+    "EVAL W2_r21-40": 0.9614890937323707,
+    "EVAL W3_r41-60": 0.9579507317703937
+  }
+}

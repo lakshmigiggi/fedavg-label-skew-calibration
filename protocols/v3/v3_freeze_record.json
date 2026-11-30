@@ -1,0 +1,20 @@
+{
+ "freeze_IST": "2026-11-27 17:06:31 IST",
+ "protocol_file": "protocol_v3.1_FINAL.md",
+ "sha256": "a9950a056ad64039523242462ae623dc4f0ac6d4ae5ab45a92c28cf25d085619",
+ "clarification_log_file": "clarification_log.md",
+ "clarification_log_sha256": "77aff2501fed300e8905fe778748339b0ff2bb8712943a43a4274ccce952c715",
+ "scripts_sha256": {
+  "v3/analyze_C1.py": "30969d4b2241e1a9ab3e6dc59a5642703ce12c536a1e8bd8bd55332860dbf7f5",
+  "v3/dryrun_v3.py": "0434a3fb8a3a368ababfd266d4ee4b40cd1a7648ea18c750a1ebd6054df4451f",
+  "v3/holm_v3.py": "e6e5b860a20d1886e52a2c2a393930fe6d18cd431acd5c742f12828f502edd42",
+  "v3/make_v3_partitions.py": "a3400b4ff7b818a54e1a0b8ee3cdd7e6a5eb08371113f4e94b5d64bd55b98df3",
+  "v3/recalibrators.py": "d21f21ff5882214a9969b7808cb4efb2c1767f5c446ccbbed1552d6b1c06063d",
+  "v3/run_C1_batch.py": "9a53b639083af87582b2b2f205ca7013d520e4abbc225fc9cb4368199d358074",
+  "v3/test_v3.py": "9fa6d6e14bcea515b82240c269e802d34135e1a652bf422858e5991746095991",
+  "v3/train_C1.py": "c2434b699b680c47aca7627187468a6f823610043221a05c4bd87f49959af046",
+  "v3/write_C1_outputs_record.py": "4f2ab94226968556bac8d292e869f616eb547774c2af550486d2b42f88549eba",
+  "v3/write_prelaunch_C1.py": "26ce61d19966e038833463dcf28496ec1caee2c396e929191189bbcf8a2eeb5b"
+ },
+ "dry_run": false
+}

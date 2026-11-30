@@ -1,0 +1,80 @@
+{
+ "script": "analyze_B4.py",
+ "script_sha256": "b07258b1abafaa1f7c20d4d7915c78cbc747a30a0819441c8cdbd2cf821d814f",
+ "run_at": "2026-11-26 21:46:39 IST",
+ "protocol_sha256": "4e3b5049c8c6d17540601444fc4e11d72327e1f95768b12d19bc13f95e065341",
+ "checks_passed": 74,
+ "H4": {
+  "n": 8,
+  "mean": -0.06799120670898025,
+  "sd": 0.013266983166116486,
+  "t_lo": -0.0790826822046729,
+  "t_hi": -0.0568997312132876,
+  "n_neg": 8,
+  "n_pos": 0,
+  "min": -0.08891437577485742,
+  "max": -0.05169742711898235,
+  "signflip_p": 0.0078125
+ },
+ "decision": {
+  "H4_status": "met (pending Holm)",
+  "H4_met_unadjusted": true,
+  "section7_row_pending_Holm": "H4 met",
+  "section7_consequence": "The offset is not specific to the MLP.",
+  "note": "p values unadjusted; Holm across H1a, H1b, H3, H4 is applied by holm_v2.py (C7)."
+ },
+ "g_a_All_by_alpha": {
+  "0.2": {
+   "n": 8,
+   "mean": -1.0896503566607847,
+   "sd": 0.15728379915577148,
+   "t_lo": "",
+   "t_hi": "",
+   "n_neg": 8,
+   "n_pos": 0,
+   "min": -1.28904433007431,
+   "max": -0.8578690127680046,
+   "signflip_p": ""
+  },
+  "0.5": {
+   "n": 8,
+   "mean": -0.8962059317125726,
+   "sd": 0.42684276857491416,
+   "t_lo": "",
+   "t_hi": "",
+   "n_neg": 8,
+   "n_pos": 0,
+   "min": -1.6235119632300148,
+   "max": -0.37354283584821224,
+   "signflip_p": ""
+  },
+  "1": {
+   "n": 8,
+   "mean": -0.5326250547744947,
+   "sd": 0.24528326955390586,
+   "t_lo": "",
+   "t_hi": "",
+   "n_neg": 8,
+   "n_pos": 0,
+   "min": -0.9872031228783065,
+   "max": -0.30672766620597325,
+   "signflip_p": ""
+  }
+ },
+ "correlation_post_hoc": {
+  "E": {
+   "label": "POST HOC (C6): Pearson r, g_a(All) vs federated LR offset rounds 1-20, 24 cells",
+   "r": 0.9907257874427305,
+   "n": 24
+  },
+  "EVAL": {
+   "label": "POST HOC (C6): Pearson r, g_a(All) vs federated LR offset rounds 1-20, 24 cells",
+   "r": 0.9906989729044144,
+   "n": 24
+  }
+ },
+ "prevalence": {
+  "E": 0.14286055647419785,
+  "EVAL": 0.15133115366651098
+ }
+}

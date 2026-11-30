@@ -1,0 +1,66 @@
+{
+  "alphas": [
+    "0.2",
+    "0.5",
+    "1"
+  ],
+  "seeds": [
+    92,
+    102,
+    112,
+    122,
+    132,
+    142,
+    152,
+    162
+  ],
+  "windows": {
+    "PRE": [
+      1,
+      20
+    ],
+    "OUT": [
+      21,
+      40
+    ],
+    "ER": [
+      41,
+      50
+    ],
+    "LR": [
+      51,
+      60
+    ]
+  },
+  "metrics": [
+    "citl",
+    "abs_citl",
+    "ece",
+    "brier",
+    "logloss",
+    "slope_b",
+    "intercept_a",
+    "intercept_a1"
+  ],
+  "margin": 0.003,
+  "bootstrap": 10000,
+  "bootstrap_seed": 20261031,
+  "bootstrap_rng": "default_rng([20261031, crc32(label)])",
+  "reliability_rounds": [
+    20,
+    30,
+    40,
+    41,
+    45,
+    50,
+    60
+  ],
+  "ece_bins": 10,
+  "logit_clip": 1e-07,
+  "newton": {
+    "grad_tol": 1e-10,
+    "max_iter": 100
+  },
+  "unit": "seed (n=8); seed_avg = mean over the 3 alphas within seed",
+  "confirmatory": "EVAL CITL OUT/ER/LR reproduction only"
+}

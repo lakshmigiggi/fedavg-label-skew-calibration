@@ -1,0 +1,49 @@
+x,y,scope,n,pearson_r,pearson_p,spearman_rho,spearman_p,note
+g_a_logodds,citl_pre_prob,all_24_cells,24,0.929086,5.64714e-11,0.949565,1.46442e-12,mixed scale (log-odds vs probability): the comparison under audit
+g_a_logodds,citl_pre_prob,within alpha=0.2,8,0.865811,0.00544907,0.857143,0.00653002,mixed scale (log-odds vs probability): the comparison under audit
+g_a_logodds,citl_pre_prob,within alpha=0.5,8,0.939064,0.000540144,0.952381,0.0002604,mixed scale (log-odds vs probability): the comparison under audit
+g_a_logodds,citl_pre_prob,within alpha=1.0,8,0.978154,2.56412e-05,0.97619,3.3144e-05,mixed scale (log-odds vs probability): the comparison under audit
+g_a_logodds,citl_pre_prob,"between alpha (3 group means; descriptive, no p-value)",3,0.988042,,1,,mixed scale (log-odds vs probability): the comparison under audit
+g_a_logodds,citl_pre_prob,pooled within-alpha (alpha-demeaned / within-alpha ranks),24,0.912292,4.99975e-05,0.928571,4.99975e-05,mixed scale (log-odds vs probability): the comparison under audit; p from 20000 within-alpha permutations (two-sided)
+g_a_logodds,citl_pre_prob,OLS slope: unadjusted vs alpha fixed effects,24,,3.37213e-09,,,"slope_unadjusted=0.063417; slope_alphaFE=0.0598 (SE 0.006, p in pearson_p column); eta2_alpha(x)=0.223; eta2_alpha(y)=0.283"
+g_a_logodds,logit_gap_pre_logodds,all_24_cells,24,0.937761,1.40033e-11,0.949565,1.46442e-12,log-odds vs log-odds of mean probability (jensen_gap.py definition)
+g_a_logodds,logit_gap_pre_logodds,within alpha=0.2,8,0.882586,0.00369866,0.857143,0.00653002,log-odds vs log-odds of mean probability (jensen_gap.py definition)
+g_a_logodds,logit_gap_pre_logodds,within alpha=0.5,8,0.951897,0.000268315,0.952381,0.0002604,log-odds vs log-odds of mean probability (jensen_gap.py definition)
+g_a_logodds,logit_gap_pre_logodds,within alpha=1.0,8,0.980906,1.71557e-05,0.97619,3.3144e-05,log-odds vs log-odds of mean probability (jensen_gap.py definition)
+g_a_logodds,logit_gap_pre_logodds,"between alpha (3 group means; descriptive, no p-value)",3,0.987099,,1,,log-odds vs log-odds of mean probability (jensen_gap.py definition)
+g_a_logodds,logit_gap_pre_logodds,pooled within-alpha (alpha-demeaned / within-alpha ranks),24,0.924825,4.99975e-05,0.928571,4.99975e-05,log-odds vs log-odds of mean probability (jensen_gap.py definition); p from 20000 within-alpha permutations (two-sided)
+g_a_logodds,logit_gap_pre_logodds,OLS slope: unadjusted vs alpha fixed effects,24,,7.60824e-10,,,"slope_unadjusted=0.741972; slope_alphaFE=0.698216 (SE 0.0642, p in pearson_p column); eta2_alpha(x)=0.223; eta2_alpha(y)=0.292"
+delta_j_logodds,delta_req_pre_logodds,all_24_cells,24,0.940643,8.4268e-12,0.949565,1.46442e-12,log-odds vs log-odds: predicted vs required intercept shift
+delta_j_logodds,delta_req_pre_logodds,within alpha=0.2,8,0.88746,0.00326938,0.857143,0.00653002,log-odds vs log-odds: predicted vs required intercept shift
+delta_j_logodds,delta_req_pre_logodds,within alpha=0.5,8,0.952179,0.000263684,0.952381,0.0002604,log-odds vs log-odds: predicted vs required intercept shift
+delta_j_logodds,delta_req_pre_logodds,within alpha=1.0,8,0.981794,1.48805e-05,0.97619,3.3144e-05,log-odds vs log-odds: predicted vs required intercept shift
+delta_j_logodds,delta_req_pre_logodds,"between alpha (3 group means; descriptive, no p-value)",3,0.988348,,1,,log-odds vs log-odds: predicted vs required intercept shift
+delta_j_logodds,delta_req_pre_logodds,pooled within-alpha (alpha-demeaned / within-alpha ranks),24,0.928007,4.99975e-05,0.928571,4.99975e-05,log-odds vs log-odds: predicted vs required intercept shift; p from 20000 within-alpha permutations (two-sided)
+delta_j_logodds,delta_req_pre_logodds,OLS slope: unadjusted vs alpha fixed effects,24,,5.00391e-10,,,"slope_unadjusted=0.844478; slope_alphaFE=0.797117 (SE 0.0716, p in pearson_p column); eta2_alpha(x)=0.223; eta2_alpha(y)=0.288"
+jensen_implied_offset_prob,citl_pre_prob,all_24_cells,24,0.888968,6.46597e-09,0.921739,1.61312e-10,probability vs probability (exact transform of delta_j)
+jensen_implied_offset_prob,citl_pre_prob,within alpha=0.2,8,0.766671,0.0264595,0.761905,0.0280049,probability vs probability (exact transform of delta_j)
+jensen_implied_offset_prob,citl_pre_prob,within alpha=0.5,8,0.916938,0.0013449,0.904762,0.00200828,probability vs probability (exact transform of delta_j)
+jensen_implied_offset_prob,citl_pre_prob,within alpha=1.0,8,0.971443,5.69822e-05,0.97619,3.3144e-05,probability vs probability (exact transform of delta_j)
+jensen_implied_offset_prob,citl_pre_prob,"between alpha (3 group means; descriptive, no p-value)",3,0.974154,,1,,probability vs probability (exact transform of delta_j)
+jensen_implied_offset_prob,citl_pre_prob,pooled within-alpha (alpha-demeaned / within-alpha ranks),24,0.869143,4.99975e-05,0.880952,4.99975e-05,probability vs probability (exact transform of delta_j); p from 20000 within-alpha permutations (two-sided)
+jensen_implied_offset_prob,citl_pre_prob,OLS slope: unadjusted vs alpha fixed effects,24,,1.53146e-07,,,"slope_unadjusted=0.740133; slope_alphaFE=0.682489 (SE 0.0868, p in pearson_p column); eta2_alpha(x)=0.194; eta2_alpha(y)=0.283"
+weighted_sd_client_prev,citl_pre_prob,SENSITIVITY competing heterogeneity index | all_24_cells,24,-0.887508,7.41253e-09,-0.873043,2.61519e-08,probability-scale SD of client prevalence (not a logit-averaging quantity)
+weighted_sd_client_prev,citl_pre_prob,SENSITIVITY competing heterogeneity index | within alpha=0.2,8,-0.804916,0.0159514,-0.595238,0.11953,probability-scale SD of client prevalence (not a logit-averaging quantity)
+weighted_sd_client_prev,citl_pre_prob,SENSITIVITY competing heterogeneity index | within alpha=0.5,8,-0.858024,0.00641439,-0.619048,0.101733,probability-scale SD of client prevalence (not a logit-averaging quantity)
+weighted_sd_client_prev,citl_pre_prob,SENSITIVITY competing heterogeneity index | within alpha=1.0,8,-0.980368,1.86394e-05,-0.904762,0.00200828,probability-scale SD of client prevalence (not a logit-averaging quantity)
+g_a_logodds,citl_prob,SENSITIVITY window rounds 1-10 | all_24_cells,24,0.932665,3.24911e-11,0.954783,4.51435e-13,mixed scale; window sensitivity
+g_a_logodds,citl_prob,SENSITIVITY window rounds 1-10 | within alpha=0.2,8,0.869241,0.00505546,0.857143,0.00653002,mixed scale; window sensitivity
+g_a_logodds,citl_prob,SENSITIVITY window rounds 1-10 | within alpha=0.5,8,0.94904,0.000318328,0.952381,0.0002604,mixed scale; window sensitivity
+g_a_logodds,citl_prob,SENSITIVITY window rounds 1-10 | within alpha=1.0,8,0.975016,3.82624e-05,0.97619,3.3144e-05,mixed scale; window sensitivity
+g_a_logodds,citl_prob,SENSITIVITY window rounds 11-20 | all_24_cells,24,0.92428,1.13559e-10,0.945217,3.56327e-12,mixed scale; window sensitivity
+g_a_logodds,citl_prob,SENSITIVITY window rounds 11-20 | within alpha=0.2,8,0.860524,0.00609347,0.833333,0.0101755,mixed scale; window sensitivity
+g_a_logodds,citl_prob,SENSITIVITY window rounds 11-20 | within alpha=0.5,8,0.927674,0.000895289,0.952381,0.0002604,mixed scale; window sensitivity
+g_a_logodds,citl_prob,SENSITIVITY window rounds 11-20 | within alpha=1.0,8,0.98005,1.95538e-05,0.952381,0.0002604,mixed scale; window sensitivity
+g_a_logodds,citl_prob,SENSITIVITY window round 20 only | all_24_cells,24,0.935281,2.12714e-11,0.955652,3.66097e-13,mixed scale; window sensitivity
+g_a_logodds,citl_prob,SENSITIVITY window round 20 only | within alpha=0.2,8,0.867244,0.00528234,0.714286,0.0465282,mixed scale; window sensitivity
+g_a_logodds,citl_prob,SENSITIVITY window round 20 only | within alpha=0.5,8,0.948756,0.00032361,0.97619,3.3144e-05,mixed scale; window sensitivity
+g_a_logodds,citl_prob,SENSITIVITY window round 20 only | within alpha=1.0,8,0.981244,1.62641e-05,0.952381,0.0002604,mixed scale; window sensitivity
+g_a_logodds,citl_prob,SENSITIVITY window rounds 1-20 | all_24_cells,24,0.929086,5.64714e-11,0.949565,1.46442e-12,mixed scale; window sensitivity
+g_a_logodds,citl_prob,SENSITIVITY window rounds 1-20 | within alpha=0.2,8,0.865811,0.00544907,0.857143,0.00653002,mixed scale; window sensitivity
+g_a_logodds,citl_prob,SENSITIVITY window rounds 1-20 | within alpha=0.5,8,0.939064,0.000540144,0.952381,0.0002604,mixed scale; window sensitivity
+g_a_logodds,citl_prob,SENSITIVITY window rounds 1-20 | within alpha=1.0,8,0.978154,2.56412e-05,0.97619,3.3144e-05,mixed scale; window sensitivity

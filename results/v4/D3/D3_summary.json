@@ -1,0 +1,784 @@
+{
+  "script": "analyze_D3_subgroups.py",
+  "script_sha256": "aae8f83cdbcda6f3de61ae7fd7416e1b61961b17ca69a8f4f2c39692047aa26b",
+  "run_at": "2026-11-28 21:59:01 IST",
+  "dry_run": false,
+  "protocol_sha256": "5f7321ff58c621e50840b33ba5a273943ee5c307f93dc1e27c14626d97665e7e",
+  "checks_passed": 129,
+  "checks": [
+    [
+      "PASS",
+      "analyze_D3_subgroups.py unchanged since the v4 freeze (aae8f83cdbcd)"
+    ],
+    [
+      "PASS",
+      "core_v4.py and recalibrators.py unchanged since the v4 freeze"
+    ],
+    [
+      "PASS",
+      "protocol_v4.1_FINAL.md matches the v4 freeze record"
+    ],
+    [
+      "PASS",
+      "clarification_log_v4.md matches the v4 freeze record"
+    ],
+    [
+      "PASS",
+      "check_proposition.py matches the v4 freeze record and protocol Section 3"
+    ],
+    [
+      "PASS",
+      "freeze record is a real record, as this mode requires"
+    ],
+    [
+      "PASS",
+      "v3 run_log: 60 runs complete, exit 0, scripts and inputs unchanged; mode agrees"
+    ],
+    [
+      "PASS",
+      "data and E files equal the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "EVAL half re-derived (rng 20251014) equals protocol-v1 ev_idx"
+    ],
+    [
+      "PASS",
+      "a0.2 s302: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s302: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s312: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s312: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s322: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s322: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s332: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s332: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s342: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s342: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s352: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s352: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s362: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s362: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s372: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s372: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s382: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s382: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s392: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s392: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s402: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s402: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s412: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s412: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s422: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s422: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s432: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s432: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s442: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s442: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s452: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s452: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s462: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s462: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s472: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s472: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s482: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s482: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s492: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s492: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s302: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s302: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s312: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s312: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s322: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s322: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s332: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s332: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s342: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s342: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s352: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s352: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s362: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s362: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s372: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s372: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s382: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s382: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s392: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s392: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s402: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s402: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s412: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s412: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s422: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s422: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s432: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s432: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s442: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s442: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s452: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s452: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s462: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s462: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s472: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s472: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s482: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s482: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s492: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s492: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s302: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s302: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s312: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s312: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s322: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s322: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s332: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s332: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s342: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s342: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s352: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s352: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s362: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s362: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s372: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s372: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s382: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s382: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s392: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s392: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s402: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s402: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s412: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s412: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s422: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s422: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s432: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s432: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s442: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s442: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s452: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s452: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s462: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s462: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s472: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s472: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s482: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s482: logits align with the hold-out, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s492: v3 hold-out equals the v3 pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s492: logits align with the hold-out, E and EVAL"
+    ]
+  ],
+  "rules": {
+    "age5": [
+      [
+        18,
+        36
+      ],
+      [
+        37,
+        52
+      ],
+      [
+        53,
+        64
+      ],
+      [
+        65,
+        74
+      ],
+      [
+        75,
+        80
+      ]
+    ],
+    "age3": [
+      [
+        18,
+        44
+      ],
+      [
+        45,
+        64
+      ],
+      [
+        65,
+        80
+      ]
+    ],
+    "bmi_median": 27.37,
+    "income3": [
+      [
+        1,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        8,
+        11
+      ]
+    ],
+    "bmi_rows_at_imputed_value": 22732,
+    "bmi_median_equals_imputed_value": true,
+    "income_imputed_code": 7,
+    "authors_clarifications": "clarification_log_v4.md entries 1-3"
+  },
+  "group_labels": {
+    "sex": {
+      "1": "male",
+      "2": "female"
+    },
+    "age3": {
+      "0": "18-44",
+      "1": "45-64",
+      "2": "65-80+"
+    },
+    "age5": {
+      "0": "18-36",
+      "1": "37-52",
+      "2": "53-64",
+      "3": "65-74",
+      "4": "75-80+"
+    },
+    "income3": {
+      "0": "<$50k (codes 1-6)",
+      "1": "$50-75k (code 7) or missing",
+      "2": ">=$75k (codes 8-11)"
+    }
+  },
+  "decoder": {
+    "age_mean": 55.68076587829525,
+    "age_scale": 18.434842272231787,
+    "bmi_mean": 28.296567852629735,
+    "bmi_scale": 6.185687719504841,
+    "bmi_imputed_value": 27.37,
+    "income_imputed_code": 7,
+    "age_column": 0,
+    "bmi_column": 1,
+    "sex_columns": [
+      4,
+      5
+    ],
+    "income_columns": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "income_codes": [
+      1,
+      10,
+      11,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "subgroup_sizes": {
+    "EVAL": {
+      "sex=1": {
+        "n": 8080,
+        "prevalence": 0.15235148514851485
+      },
+      "sex=2": {
+        "n": 9048,
+        "prevalence": 0.15041998231653403
+      },
+      "age3=0": {
+        "n": 5014,
+        "prevalence": 0.038691663342640605
+      },
+      "age3=1": {
+        "n": 5224,
+        "prevalence": 0.16500765696784073
+      },
+      "age3=2": {
+        "n": 6890,
+        "prevalence": 0.22293178519593615
+      },
+      "income3=0": {
+        "n": 5288,
+        "prevalence": 0.2100983358547655
+      },
+      "income3=1": {
+        "n": 5593,
+        "prevalence": 0.15108170927945647
+      },
+      "income3=2": {
+        "n": 6247,
+        "prevalence": 0.10180886825676325
+      }
+    },
+    "E": {
+      "sex=1": {
+        "n": 198499,
+        "prevalence": 0.14854482894120374
+      },
+      "sex=2": {
+        "n": 219993,
+        "prevalence": 0.13773165509811675
+      },
+      "age3=0": {
+        "n": 124825,
+        "prevalence": 0.03457640696975766
+      },
+      "age3=1": {
+        "n": 134463,
+        "prevalence": 0.15545540408885716
+      },
+      "age3=2": {
+        "n": 159204,
+        "prevalence": 0.2171239416095073
+      },
+      "income3=0": {
+        "n": 130597,
+        "prevalence": 0.19552516520287602
+      },
+      "income3=1": {
+        "n": 139422,
+        "prevalence": 0.14337048672375952
+      },
+      "income3=2": {
+        "n": 148473,
+        "prevalence": 0.0960578691075145
+      }
+    }
+  },
+  "n_failed_global_fits": {
+    "FIR": 0,
+    "MMT": 0
+  },
+  "n_failed_intercept_fits": 0,
+  "v3_logit_files_sha256": {
+    "a0.2 s302": "be9c3246b855930dba3a18022d92adf51323ded8abe94e3c06c1b83ee1288a41",
+    "a0.2 s312": "81d299082476a17876b61c63674f9367f729ceb5f817f45bfdda1f18615de26f",
+    "a0.2 s322": "9db412c45e2e9d4f696ce6aa3b3077d9227cc653416484e0ad3443ca8b8d54b5",
+    "a0.2 s332": "aa2c234fe473844114eae58138492f9181823d700dbcf2020098fed359d1dffb",
+    "a0.2 s342": "1662cc6333cdc01aad3c18513b730bc36de71b55fd88a286ecfaf6fbfd049025",
+    "a0.2 s352": "8e9439b78932bd8d0339028d56785e99f365dfbad410322bfc838f2cf5253741",
+    "a0.2 s362": "9365c0409a1879ebd053b1c958e66cd38f8af8025eeec512e69ee46f7a09ca74",
+    "a0.2 s372": "60cf71a28224c6aa155be96500a181a93e0e1ec78b580edf1103e78f8375c691",
+    "a0.2 s382": "b733feefc9f6773876d8e8ebdc3c03eac2ff348a6f4871713e62cd914fcc873d",
+    "a0.2 s392": "81bb817827e521b8a041412ca35c1f3df45aa53fa461ff15ba7e18e70ff43318",
+    "a0.2 s402": "70b99297f02c0641af6652a343f4ce6f4fbf405a18ae35b5d300302e234b7f69",
+    "a0.2 s412": "e65d417a9138b5dbb689a2d2bdc79f30c70696bacfc4620044d7f89fd1696c98",
+    "a0.2 s422": "55a2f94ff8debbca2c744d26d7f56bd6a4c2a35291a288df5ad4b48193f83f61",
+    "a0.2 s432": "b3c8899ae0b26914befe67c0f144feaa8ce32d4012fecde225e49b6709bbdfa8",
+    "a0.2 s442": "2ce9618334ddb62e98b14c5cf88d99055e7c79726fdb0dfb210dfc88c0cccaf5",
+    "a0.2 s452": "a842804cab898c5d71691b7347ebea0a7805e1953ae22ebbaf5f9bbbc0a1cfda",
+    "a0.2 s462": "133b33d877e3625fe3491d8ef8289e1a07ac956e9b83a425d0130f4b4b79e95e",
+    "a0.2 s472": "33dc030a585ef10dceb2acf6de8b3c7cf8779404d040df71c5c8128205b6f891",
+    "a0.2 s482": "95594542ca9eadd51f371f5610521b7bc20038cdf206cf4b8f5d314ee75c70b5",
+    "a0.2 s492": "9dd10c2644b949ee9478b8addd8fa61bcfe3c47e93c2f14a8a9f23e99f4d60a3",
+    "a0.5 s302": "b32f7222618c2583d81b9af3505ff50e8725e622a5eeb71a7833086ec1c72b02",
+    "a0.5 s312": "1947623d988f9cbdf36a3636076f121d14936b8292ffbb5e375fb2df51a15f6f",
+    "a0.5 s322": "cb5697d0cc35582c5ff5397d1c35a16ebfc43394ce16f6087bd9c30c90f1d0d4",
+    "a0.5 s332": "a5c9c19253821323d4b39a864e013d14e3cc10fdda7af930b359244209ed8759",
+    "a0.5 s342": "8e2baea175eeefbe0e9913412abe2898062edfaa3ced7d073917e284cb5d1b4c",
+    "a0.5 s352": "f4db1620225465e683709bcb09fe39d5e5652ff4ac8309a6a3ef5c60633a6a59",
+    "a0.5 s362": "9e5b8c0b836a193a77f728c569f5d4a0a32ec567a185f2196aa4facd62af6a09",
+    "a0.5 s372": "6f64114b2bd7b23a1076f445628d0d328051c022cfe7ffb1d599ad00af7f9dc2",
+    "a0.5 s382": "3e9f7a88091a8bcef88a4124b267ab6ad910bd9fd3ed6bae937a922d42b2bd17",
+    "a0.5 s392": "00e0000f1ed2e105146c1d8073e9b1decdb3ffaa83e58f68bf0e61e30d6c2cf5",
+    "a0.5 s402": "30a992b23ddc5d76eaabf27b706414daefdd5b9e6b3dd2d651a5eacca174c284",
+    "a0.5 s412": "e147cf6c5754337930c52922428af5dde410c6e89f37fc34d972d3a928db55c9",
+    "a0.5 s422": "5c69f86e7acec4ccbc0acd3e41a902a95bf482b419eb062b8bd222aec58d85a9",
+    "a0.5 s432": "07e102f3d04e220861c2da745bef23de627079b1d72a662c8ad6682a19c2a973",
+    "a0.5 s442": "09ada65a88725c2a340cf65c9d85ef2ae40ac241898c9e57c1cc45dfe07d6754",
+    "a0.5 s452": "43543387cbdc9bf4814447dd9879ec6137be9999a3abe82e4ff66971b54a03a7",
+    "a0.5 s462": "51750bc175565b5d2221a46dd28d90091252352ef1cdf46c1e2e4336dbcb824b",
+    "a0.5 s472": "2a1341ac7c4991c997c9039bd46cc8a9735782e270eb083074442af05b34dd8d",
+    "a0.5 s482": "74213024fe2cc42bacfde7ca61fb0b4bd77a1fc03d357aa8f76d723805e72714",
+    "a0.5 s492": "4076d23eb313bac73353154033b48c275a6a1db1bb35869ac788a63f06cdb10d",
+    "a1 s302": "e6b1c0c90d13ab8f751d5e18dbea60927bf584f88d99675a9603461c7341bac6",
+    "a1 s312": "572b6b6a5ca8d70a929fe0446691223d102f8542ecfe7d7b9a9d432586ac54bc",
+    "a1 s322": "1776d343a36d1ba60507205f1fc2d4cfb376a431d7fc1524b8ed1034f70c010d",
+    "a1 s332": "02e178500a551b8fe57a67e92c1bed874382cb0375dd87ac0ee54ccc97eb2de0",
+    "a1 s342": "4b489d2eaac175ddd9a4afdedb0c51e9856a062025d900565627bf8adda03e15",
+    "a1 s352": "0026e21a90dbd3bafb311484167fe6a019f67f71fe9df506c0b843d38ec28fcb",
+    "a1 s362": "1fec6b1f9127c8b7c08a82b578008489bb147c5c061a5266d8501c436695c516",
+    "a1 s372": "6ce5425e8d7fd9d793ac55c362944b84421fb99d66ffc2957f9213a93d9c3cf3",
+    "a1 s382": "650592d37b0f501306ee9fb1d4beba4f296f672f42a922ebd7c53cb4c33d849f",
+    "a1 s392": "96cf1d45d4d419fc07d2d2df3b6b4343594c01f4fe8d63b61cad2297a90850ad",
+    "a1 s402": "7754abadbc80c3a32b92de9569c7b105e3a0cc955d03c1c3e9c0cc8caa7cec97",
+    "a1 s412": "e6358a1b48f1c4dfcd0ef6c62ac152b80af896614331fa373faa1a387964b372",
+    "a1 s422": "bcd24c59837eecfdffdc28d861257e4312d5178732a62b2ed3c8b1fb9516dd47",
+    "a1 s432": "985c903d8ac45878c53c10c3db3957f529a14d02922e107d749411272bfb7487",
+    "a1 s442": "739685163a25c0d6a9f4370f62d6fb96c080730a369562af222a3fbf8ee8fd93",
+    "a1 s452": "30a43d6c80e9c89acf06d44cd44203cf107a5e6e6246e543e52dbfb8a9782273",
+    "a1 s462": "c02be5f0de675d98c5683bc4fe27679707871e05eb54092171c92efb6107f71b",
+    "a1 s472": "7c5e77263595e5949d8b5c3a183bb5492a2efd922c6acf847ed0bbea48779342",
+    "a1 s482": "d3f305168c618101b0165dc01694f72cc4b499e74509dd946dac58430c620ece",
+    "a1 s492": "5cb56d6b6866f3fe099a9bce1e86b5fe293cc94873ac7ca8a1143f1cc4b43bc8"
+  },
+  "note": "descriptive only; global shifts applied unchanged within subgroups; no test"
+}

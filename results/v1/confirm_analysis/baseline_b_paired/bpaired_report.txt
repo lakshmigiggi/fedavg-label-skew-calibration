@@ -1,0 +1,107 @@
+BASELINE B, PAIRED ANALYSIS (outage minus matched no-outage control), confirmatory study. Read-only; inputs are saved scores only.
+Unit = seed, n = 8 (92 102 112 122 132 142 152 162); alphas 0.2, 0.5, 1. Exact sign-flip p has minimum 0.0078 for n = 8.
+Clients are SIMULATED survey clients (BRFSS), not hospitals. Validation data only (FIT/EVAL halves of the pooled validation set); test split not opened.
+Round 40 is the primary baseline round (the only scored round inside the outage window 21-40), fixed in protocol v1.
+Share removed = 1 - |D_H(v)|/|D_H(raw)|, D_H = outage - control. Outage-arm-only shares are labelled as such and are NOT the paired share.
+Share results are DESCRIPTIVE (protocol sec. 5 and 11); no p-values are shown for them in this report.
+B1_full uses the known all-client prior (training counts); B2_em uses a count-free, label-free EM prior (Saerens et al. 2002); B1_fit uses FIT labels and is descriptive only.
+em_converged == 1 was required on every row. Holm = across the five post-outage rounds within contrast/variant/metric (exploratory).
+The "pooled" block (per-seed mean over alphas of D_H only; no shares) is a supplementary ADDITION, not the sec. 5 primary outcome. No decision threshold is applied. No novelty claim is made (literature gate G4 NOT PASSED).
+Settings: n_boot=10000 boot_seed=20261017 min_denom=0.001 tol_cross=1e-09 tol_pair=1e-09
+
+===== alpha 0.2 =====
+[A] Round 40, D_H (outage - control), CITL
+  raw         mean -0.03118  t95 [-0.04237, -0.01999]  boot95 [-0.04086, -0.02295]  pos/neg 0/8 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  existing_o  mean +0.03266  t95 [+0.01468, +0.05063]  boot95 [+0.01886, +0.04644]  pos/neg 8/0 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  existing_g  mean -0.00254  t95 [-0.00382, -0.00126]  boot95 [-0.00354, -0.00159]  pos/neg 0/8 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  B1_full     mean +0.00708  t95 [+0.00391, +0.01026]  boot95 [+0.00457, +0.00939]  pos/neg 8/0 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  B1_fit      mean +0.00708  t95 [+0.00391, +0.01026]  boot95 [+0.00457, +0.00939]  pos/neg 8/0 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  B2_em       mean +0.03699  t95 [+0.02123, +0.05275]  boot95 [+0.02453, +0.04849]  pos/neg 8/0 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+[B] Round 40, PAIRED share of the CITL offset removed (primary; DESCRIPTIVE per protocol sec. 5; no p-values shown)
+  B1_full     mean +0.763  t95 [+0.663, +0.862]  boot95 [+0.690, +0.842]  n 8  (PRIMARY round; descriptive (protocol sec. 5); seeds excluded (|D_H raw| < 0.001): none)
+  B2_em       mean -0.260  t95 [-0.768, +0.249]  boot95 [-0.630, +0.161]  n 8  (PRIMARY round; descriptive (protocol sec. 5); seeds excluded (|D_H raw| < 0.001): none)
+  existing_o  mean -0.092  t95 [-0.657, +0.474]  boot95 [-0.518, +0.359]  n 8  (PRIMARY round; descriptive (protocol sec. 5); seeds excluded (|D_H raw| < 0.001): none)
+  existing_g  mean +0.917  t95 [+0.884, +0.951]  boot95 [+0.892, +0.943]  n 8  (PRIMARY round; descriptive (protocol sec. 5); seeds excluded (|D_H raw| < 0.001): none)
+[C] Secondary rounds, PAIRED share (mean over seeds; n in brackets; descriptive)
+  B1_full     R40 +0.763 [8]   R41 +0.523 [3]   R45 +0.711 [5]   R50 +0.787 [7]   R60 +0.768 [4]
+  B2_em       R40 -0.260 [8]   R41 -1.008 [3]   R45 -0.123 [5]   R50 +0.060 [7]   R60 -0.127 [4]
+[D] Round 40, OUTAGE-ARM-ONLY share (NOT the paired share; descriptive)
+  B1_full     mean +0.933  n 8  (outage-arm-only, descriptive; seeds excluded (|CITL raw outage| < 0.001): none)
+  B2_em       mean +0.684  n 8  (outage-arm-only, descriptive; seeds excluded (|CITL raw outage| < 0.001): none)
+
+===== alpha 0.5 =====
+[A] Round 40, D_H (outage - control), CITL
+  raw         mean -0.03080  t95 [-0.04378, -0.01783]  boot95 [-0.04197, -0.02259]  pos/neg 0/8 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  existing_o  mean +0.01360  t95 [+0.00154, +0.02566]  boot95 [+0.00433, +0.02287]  pos/neg 7/1 of 8  sign-flip p 0.0391  Holm(post rounds) 0.1953
+  existing_g  mean -0.00131  t95 [-0.00214, -0.00047]  boot95 [-0.00197, -0.00066]  pos/neg 0/8 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  B1_full     mean +0.00363  t95 [+0.00123, +0.00603]  boot95 [+0.00180, +0.00545]  pos/neg 7/1 of 8  sign-flip p 0.0234  Holm(post rounds) 0.1172
+  B1_fit      mean +0.00363  t95 [+0.00123, +0.00603]  boot95 [+0.00180, +0.00545]  pos/neg 7/1 of 8  sign-flip p 0.0234  Holm(post rounds) 0.1172
+  B2_em       mean +0.02101  t95 [+0.00832, +0.03370]  boot95 [+0.01142, +0.03060]  pos/neg 8/0 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+[B] Round 40, PAIRED share of the CITL offset removed (primary; DESCRIPTIVE per protocol sec. 5; no p-values shown)
+  B1_full     mean +0.853  t95 [+0.766, +0.940]  boot95 [+0.786, +0.921]  n 8  (PRIMARY round; descriptive (protocol sec. 5); seeds excluded (|D_H raw| < 0.001): none)
+  B2_em       mean +0.173  t95 [-0.311, +0.656]  boot95 [-0.195, +0.553]  n 8  (PRIMARY round; descriptive (protocol sec. 5); seeds excluded (|D_H raw| < 0.001): none)
+  existing_o  mean +0.399  t95 [+0.063, +0.735]  boot95 [+0.134, +0.652]  n 8  (PRIMARY round; descriptive (protocol sec. 5); seeds excluded (|D_H raw| < 0.001): none)
+  existing_g  mean +0.960  t95 [+0.937, +0.982]  boot95 [+0.942, +0.976]  n 8  (PRIMARY round; descriptive (protocol sec. 5); seeds excluded (|D_H raw| < 0.001): none)
+[C] Secondary rounds, PAIRED share (mean over seeds; n in brackets; descriptive)
+  B1_full     R40 +0.853 [8]   R41 +0.852 [2]   R45 nan [1]   R50 +0.912 [6]   R60 +0.800 [6]
+  B2_em       R40 +0.173 [8]   R41 +0.243 [2]   R45 nan [1]   R50 +0.231 [6]   R60 +0.194 [6]
+[D] Round 40, OUTAGE-ARM-ONLY share (NOT the paired share; descriptive)
+  B1_full     mean +0.932  n 8  (outage-arm-only, descriptive; seeds excluded (|CITL raw outage| < 0.001): none)
+  B2_em       mean +0.691  n 8  (outage-arm-only, descriptive; seeds excluded (|CITL raw outage| < 0.001): none)
+
+===== alpha 1 =====
+[A] Round 40, D_H (outage - control), CITL
+  raw         mean -0.03836  t95 [-0.04939, -0.02733]  boot95 [-0.04697, -0.03032]  pos/neg 0/8 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  existing_o  mean +0.02357  t95 [+0.01185, +0.03530]  boot95 [+0.01477, +0.03269]  pos/neg 8/0 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  existing_g  mean -0.00110  t95 [-0.00167, -0.00052]  boot95 [-0.00154, -0.00066]  pos/neg 0/8 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  B1_full     mean +0.00435  t95 [+0.00212, +0.00658]  boot95 [+0.00268, +0.00608]  pos/neg 8/0 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  B1_fit      mean +0.00435  t95 [+0.00212, +0.00658]  boot95 [+0.00268, +0.00608]  pos/neg 8/0 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+  B2_em       mean +0.02397  t95 [+0.01196, +0.03598]  boot95 [+0.01494, +0.03316]  pos/neg 8/0 of 8  sign-flip p 0.0078  Holm(post rounds) 0.0391
+[B] Round 40, PAIRED share of the CITL offset removed (primary; DESCRIPTIVE per protocol sec. 5; no p-values shown)
+  B1_full     mean +0.876  t95 [+0.812, +0.941]  boot95 [+0.826, +0.925]  n 8  (PRIMARY round; descriptive (protocol sec. 5); seeds excluded (|D_H raw| < 0.001): none)
+  B2_em       mean +0.313  t95 [-0.036, +0.663]  boot95 [+0.044, +0.580]  n 8  (PRIMARY round; descriptive (protocol sec. 5); seeds excluded (|D_H raw| < 0.001): none)
+  existing_o  mean +0.331  t95 [-0.009, +0.670]  boot95 [+0.067, +0.588]  n 8  (PRIMARY round; descriptive (protocol sec. 5); seeds excluded (|D_H raw| < 0.001): none)
+  existing_g  mean +0.972  t95 [+0.959, +0.985]  boot95 [+0.962, +0.983]  n 8  (PRIMARY round; descriptive (protocol sec. 5); seeds excluded (|D_H raw| < 0.001): none)
+[C] Secondary rounds, PAIRED share (mean over seeds; n in brackets; descriptive)
+  B1_full     R40 +0.876 [8]   R41 +0.839 [3]   R45 +0.792 [2]   R50 +0.800 [2]   R60 +0.780 [5]
+  B2_em       R40 +0.313 [8]   R41 +0.497 [3]   R45 -0.152 [2]   R50 +0.196 [2]   R60 +0.104 [5]
+[D] Round 40, OUTAGE-ARM-ONLY share (NOT the paired share; descriptive)
+  B1_full     mean +0.963  n 8  (outage-arm-only, descriptive; seeds excluded (|CITL raw outage| < 0.001): none)
+  B2_em       mean +0.836  n 8  (outage-arm-only, descriptive; seeds excluded (|CITL raw outage| < 0.001): none)
+
+===== pooled over alphas: SUPPLEMENTARY ADDITION, D_H only, not the sec. 5 primary outcome; no p-values shown =====
+[A] Round 40, per-seed mean over alphas of D_H (outage - control), CITL
+  raw         mean -0.03345  t95 [-0.03767, -0.02923]  boot95 [-0.03666, -0.03018]  pos/neg 0/8 of 8
+  existing_o  mean +0.02328  t95 [+0.01725, +0.02930]  boot95 [+0.01870, +0.02796]  pos/neg 8/0 of 8
+  existing_g  mean -0.00165  t95 [-0.00204, -0.00126]  boot95 [-0.00196, -0.00136]  pos/neg 0/8 of 8
+  B1_full     mean +0.00502  t95 [+0.00399, +0.00605]  boot95 [+0.00420, +0.00577]  pos/neg 8/0 of 8
+  B1_fit      mean +0.00502  t95 [+0.00399, +0.00605]  boot95 [+0.00420, +0.00577]  pos/neg 8/0 of 8
+  B2_em       mean +0.02732  t95 [+0.02153, +0.03312]  boot95 [+0.02288, +0.03181]  pos/neg 8/0 of 8
+
+DEVIATIONS / ADDITIONS / UNRESOLVED (audit trail; frozen protocol v1 sha256 666859fe19b9a2e8b60a3f8449fdad9e3837bebf4b96495249c1f9ebd4e3bdf1)
+Legend: PROTOCOL = stated in the frozen protocol; CHOICE = implementation choice the protocol does not state; ADDITION = computed or checked beyond the protocol; UNRESOLVED = the protocol is silent and no rule has been decided.
+
+PROTOCOL (implemented as written)
+- sec. 7: share removed = paired share 1 - |D_H(v)|/|D_H(raw)|, D_H = outage minus control, per alpha, for B1_full and B2_em; primary round 40; rounds 41, 45, 50, 60 secondary; round 20 is a pairing check; outage-arm-only shares are labelled as such.
+- sec. 8.3: analyze_baseline_a_paired.py is imported unchanged under a SHA-256 check; its statistics, Holm and bootstrap code are used as they are.
+- sec. 5 and 11: baseline comparisons are descriptive and no significance claim is made from these results. G-C4: deviations are listed here.
+
+CHOICES AND ADDITIONS (not stated in the protocol)
+A1 [CHOICE] Minimum denominator: a seed is excluded from a share when |D_H(raw)| < 0.001 (outage-arm-only share: |CITL raw| < 0.001). The value and rule are those of the frozen Baseline A paired script (default --min-denom 0.001); the protocol states none. The value was not tuned. Earlier Baseline A paired outputs (raw D_H, read during review) showed round-40 |D_H raw| between 0.012 and 0.066 with no seed below 0.001, and 1 to 7 of 8 seeds below 0.001 per alpha at rounds 41-60, so secondary-round shares can be undefined or ill-conditioned; n and the excluded seeds are shown for every share. This run recomputes all values from the Baseline B files.
+A2 [ADDITION] Extra blocking checks (a failure stops the run and writes nothing; none removes observations): em_converged == 1 on every row (the researcher's instruction, not a protocol statement); em_iters positive integer; pi_full equals the protocol value 0.1513030857838742 (1e-12); constant pi_FIT/pi_EVAL; EM fields identical across the six variant rows; delta = logit(prior) - logit(pi_s_hat); citl = mean_pred - pi_EVAL; Baseline B existing_o/existing_g equal Baseline A; pi_FIT/pi_EVAL equal between Baseline A and B; each Baseline B call's own checks file has no FAIL line; outage present set at round 40 equals the Appendix A complement; round-20 pairing at 1e-9 (Baseline A used 1e-12; Baseline B includes a forward pass).
+A3 [ADDITION] Pooled block: alpha = pooled holds D_H rows only, the per-seed mean over alphas of D_H at a checkpoint round. It is supplementary, is not the sec. 5 primary outcome (D averaged over rounds 21-40), and its p-values and Holm values are exploratory, not confirmatory. Pooled share rows were removed on review because they would introduce an estimand the protocol does not define (see U2).
+A4 [ADDITION] Optional --paired-a: round-40 D_H (raw, existing_o, existing_g; CITL) and existing_o/existing_g shares are compared with the frozen Baseline A paired outputs (1e-9).
+A5 [ADDITION] Without --appendix-a (allowed only with --allow-nonconfirmatory-seeds) the present-set check is size-only; confirmatory runs require Appendix A.
+Also added, outside A1-A5: share rows for existing_o/existing_g (cross-check support), D_H rows for B1_fit (descriptive, no share), outage-arm-only shares for B1_full/B2_em, secondary-round shares, and Holm across the five post-outage rounds (the frozen script's rule, exploratory; the protocol's Holm is across alphas for the primary outcome). p-value and Holm columns in the CSV for share rows are computed by the frozen code and are not reported as evidence.
+
+UNRESOLVED (the protocol is silent; no decision has been made here)
+U1 The value of the minimum denominator (A1). It is carried over from Baseline A. Changing it after seeing results would be tuning.
+U2 How per-seed shares are summarised, and whether or how shares are combined across alphas. This script follows the frozen Baseline A paired precedent (per-seed ratio, then mean over seeds, per alpha). The alternative 1 - |mean D_H(v)|/|mean D_H(raw)| and any cross-alpha share are not computed.
+U3 What to do if em_converged != 1 anywhere. No population rule exists; the script fails closed (no analysis, nothing written). No fallback is implied.
+
+LIMITATIONS
+- n = 8 seeds per alpha; the bootstrap over seeds tends to be too narrow for small n; read the t-interval alongside it.
+- one scored round inside the outage window; secondary rounds and Holm adjustments are exploratory.
+- B1_full and B2_em are logit-shift corrections around the model's implicit prior (mean forward-pass probability on present clients); they leave the calibration slope unchanged.
+- the share is unstable when |D_H(raw)| is small; seeds below min_denom are excluded and listed in the note column; a share with n < 2 has no interval or p-value.
+- validation data only; results apply to these runs, simulated clients and this label-skew construction.

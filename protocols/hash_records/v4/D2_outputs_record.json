@@ -1,0 +1,20 @@
+{
+ "written_IST": "2026-11-28 21:44:10 IST",
+ "block": "D2",
+ "dry_run": false,
+ "analysis_script": "analyze_D2.py",
+ "analysis_script_sha256": "e4ace91d1307b9aafe43a371a2871f0a533b74fbaae1ed500b95ebbe3b7063d0",
+ "analysis_run_at_IST": "2026-11-28 21:44:08 IST",
+ "freeze_record_sha256": "3787ebc23459a3c5b8b8eef27c83a8e0b1cddb2a74985c4aee86ad2016c96968",
+ "prelaunch_record_sha256": "fe30dc7ba4bdb00de3b19d63459053aa83187a97fe2838fc546c0038d76f5146",
+ "outputs_sha256": {
+  "analysis/D2_fits_per_round.csv": "50144c2e2b4296443feafabbcc642d55f50f57525ebd6dd1b926df6b18937d7f",
+  "analysis/D2_H7_H8_and_decision.json": "0e86b63d3c298cb5b9d7e6ccf6ae40fa35e196e5ad65cb9d6c6504e0caed5563",
+  "analysis/D2_per_client_offsets.csv": "be4f115ce0fe6a80036bb61b9ddd290cd65ef3415a7fbb913164d1eff28aaed6",
+  "analysis/D2_per_round.csv": "432134284dfdcb557c49c86dd47ddff25c9e42d750ddb9b7a31369085f461124",
+  "analysis/D2_per_run.csv": "f62ac1f15560df1206f29ec0f11002d5c8a202921f6e9d81443d6cddff92d1c3",
+  "analysis/D2_results.csv": "10f8fc3109562b0e595b00f1cfb3df0b79c78bd3b2fadd5d30959a64857518ba",
+  "run_log.json": "37712d979d529a74d981fbc326cf9f93617f9a331d861fe446f6702f1389a402",
+  "analyze_D2_console.log": "0d22f2a42d6007efc2c2384b3ccb95a2d29ab094964b2862073d10ddd5acc1d0"
+ }
+}

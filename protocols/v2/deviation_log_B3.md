@@ -1,0 +1,22 @@
+# Block B3 — deviation and clarification log
+
+Protocol v2.1 (`cbm_v10/protocol_v2.md`, SHA-256 `4e3b5049…5065341`, frozen 2026-11-25 19:58:32 IST) is not edited. Clarifications of details the protocol leaves unspecified, and any deviations, are logged here.
+
+All entries below were written on 2026-11-26, before any B3 script was hashed, before the natural-partition file was created, and before any B3 output existed. Decisions were made by the authors.
+
+## Deviation
+
+| # | Protocol point | Deviation | Reason | Results affected |
+|---|---|---|---|---|
+| D1 | Section 4 B3; Section 3 ("partition files are hashed before any training run") | No natural-partition **file** was frozen with the protocol. Only its counts were recorded before the freeze (`cbm_v10/v2_prefreeze_facts.md` §3, from a read-only script). The file is therefore created after the freeze by `B3/make_B3_partition.py`, which applies the Appendix A FIPS → division mapping to `state_train` (reading only `y_train` and `state_train`) and **refuses to write** unless every recorded fact is reproduced exactly: 3,728 excluded rows (747 positive; Guam 66: 1,245 / 237; Puerto Rico 72: 2,483 / 510; no other excluded code), N = 236,049, the nine per-division n_k and positives, g_a(All) = −0.0090505918, m(S_out) = −1.8164673437, Δm = −0.0769514197 (to 1e-9), and the three highest-prevalence divisions = 6, 7, 5. The mapping is deterministic, uses training labels and state codes only, and involves no seed or outcome. The file and its SHA-256 are recorded before any B3 training run. | The protocol defines the partition completely (Appendix A) but no file existed. | None expected: the partition is a deterministic function of the frozen mapping, verified against the pre-freeze counts. |
+
+## Clarifications
+
+| # | Protocol point | Unspecified detail | Clarification |
+|---|---|---|---|
+| C1 | Excluded rows (territories, unlisted codes) | Whether exclusion also applies to evaluation sets | Excluded from **training only**. EVAL (v1 EVAL half, 17,128 rows) and E (all 418,492 records, as Section 3 defines it) are unchanged. |
+| C2 | Client order and outage mechanics | Client ids; how FedAvg handles absent clients; return | Client id k − 1 = Census division k (k = 1…9). Training is the B2 code unchanged (E = 3 local epochs, 60 rounds, Adam lr 0.001 re-created per client per round, batch 128, unweighted BCE, mix_seed(seed, round, client) streams, global seeding before the MLP is built). **Outage arm:** divisions 5 South Atlantic, 6 East South Central and 7 West South Central (ids 4, 5, 6) do not train in rounds 21–40; FedAvg averages the six present clients with weights n_k / N_present (v1 behaviour); all nine clients train from round 41. **Control:** all nine every round. Control and outage share each seed, so their rounds 1–20 must be bit-identical; the analysis gates on this. |
+| C3 | H3: "the outage-window paired D on E is < 0 (sign-flip test)" | Window and success rule | D(r) = C_outage(r) − C_control(r) on E; per-seed value = mean over rounds **21–40**; H3 met = mean < 0 **and** exact sign-flip p ≤ 0.05. p is unadjusted and labelled "pending Holm" (Holm across H1a, H1b, H3, H4 once B4 exists). |
+| C4 | P1 (descriptive) | Operationalisation | Control offset, per-seed mean over rounds 1–60, on EVAL and on E. P1 holds on a set if the mean is < 0 **and** \|mean\| ≤ 0.01. Reported with t-interval and sign counts. |
+| C5 | P2 (descriptive) | Operationalisation | Outage-window D (rounds 21–40) on E (and on EVAL): predicted negative, magnitude about π_All(1 − π_All)·\|Δm\| (computed from training counts), and \|mean\| ≤ 0.0335. Reported: mean, t-interval, ratio \|mean\| / prediction, and whether negative and ≤ 0.0335. |
+| C6 | Other descriptives | Content | D for rounds 1–20 (must be 0), 41–60 and 1–60, on E and EVAL; per-arm offsets and AUROC for rounds 1–20, 21–40, 41–60, 1–60 on E and EVAL; **LA** with δ = −g_a(All) = +0.00905 (from training counts of all nine divisions) applied to both arms: LA offsets by window and \|C_LA\| − \|C_raw\| by window; **δ_req** per run and set on the mean logits of rounds 1–20 (bisection on [−5, 5] to \|error\| < 1e-8; E target = E's own prevalence), reported **without** the ratio because \|δ_j\| < 0.02; the counts-only quantities g_a(All), g_a(S_out), m(All), m(S_out), Δm, logit π_All, logit π_S_out, Δlogit(π), π_All, π_S_out, reported next to the observed offsets. |

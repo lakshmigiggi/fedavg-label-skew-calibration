@@ -1,0 +1,14 @@
+{
+  "python": "3.13.14",
+  "numpy": "2.5.2",
+  "matplotlib": "3.11.1",
+  "scipy": "1.18.1",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "started_utc": "2026-10-31T06:53:56.274841+00:00",
+  "finished_utc": "2026-10-31T06:55:16.968560+00:00",
+  "scripts_sha256": {
+    "g1a_lib.py": "446d08b7713a02966364cc72e19065c5ddb7ebaa3e8999eaa7d1842eb8cbe8e4",
+    "test_g1a_synthetic.py": "d9b01fcfe80bebdd5dda1985e7d3aaad30a126bfb963980be078e5fa65a162d5",
+    "run_g1a.py": "0cf3253ae5ca9dabd07a6088060cf5d5545bc43b50458f6bd506e8dd532a5150"
+  }
+}

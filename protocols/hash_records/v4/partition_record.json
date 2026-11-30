@@ -1,0 +1,2777 @@
+{
+ "protocol": "v4",
+ "block": "D2",
+ "dry_run": false,
+ "written_IST": "2026-11-28 20:32:09 IST",
+ "script": "make_v4_covariate_partition.py",
+ "script_sha256": "b7ad39c562084035ea11d495775c51dafd48aec90c57a7d9bf4fdc4301e750d9",
+ "protocol_sha256": "5f7321ff58c621e50840b33ba5a273943ee5c307f93dc1e27c14626d97665e7e",
+ "data_file": "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_validation\\brfss_processed.npz",
+ "data_sha256": "188cb127d2eab5328a354d2f287cb048595773f066fe4e99546548ed7bb4e341",
+ "preprocessor_sha256": "13ee15ea9194bb4f88f78a0609c69334d25932cfceb85e797aec951c60b6599a",
+ "metadata_sha256": "a1ac8a857249470c28320e432600cf327be8c88555500f6af5a298b17765c4c8",
+ "clarification_log_sha256": "b48836befe9ff6632ac928ab9454c645631d92809a7e2190b1fd44f74dac5f57",
+ "reads": "X_train (age, BMI decoded) and y_train (hold-out stratification and the counts below) only",
+ "decoder": {
+  "age_mean": 55.68076587829525,
+  "age_scale": 18.434842272231787,
+  "bmi_mean": 28.296567852629735,
+  "bmi_scale": 6.185687719504841,
+  "bmi_imputed_value": 27.37,
+  "income_imputed_code": 7,
+  "age_column": 0,
+  "bmi_column": 1,
+  "sex_columns": [
+   4,
+   5
+  ],
+  "income_columns": [
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37
+  ],
+  "income_codes": [
+   1,
+   10,
+   11,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "rules": {
+  "age5": [
+   [
+    18,
+    36
+   ],
+   [
+    37,
+    52
+   ],
+   [
+    53,
+    64
+   ],
+   [
+    65,
+    74
+   ],
+   [
+    75,
+    80
+   ]
+  ],
+  "age3": [
+   [
+    18,
+    44
+   ],
+   [
+    45,
+    64
+   ],
+   [
+    65,
+    80
+   ]
+  ],
+  "bmi_median": 27.37,
+  "income3": [
+   [
+    1,
+    6
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    8,
+    11
+   ]
+  ],
+  "bmi_rows_at_imputed_value": 22732,
+  "bmi_median_equals_imputed_value": true,
+  "income_imputed_code": 7,
+  "authors_clarifications": "clarification_log_v4.md entries 1-3"
+ },
+ "client_definition": "client = 2 * age5 + bmi2 (age5 group 0..4; bmi2 0 = below median, 1 = at or above)",
+ "holdout_rule": {
+  "domain": 3000090,
+  "code": 40,
+  "fractions": {
+   "cal": 0.1,
+   "cal5": 0.05,
+   "cal1": 0.01
+  },
+  "rounding": "floor(x + 0.5) per client and class",
+  "key": "SeedSequence([domain, code, seed])",
+  "per_seed": true
+ },
+ "partition_file": "covariate_partition.npz",
+ "partition_sha256": "3bb6e4593a784b88ab63757a9f180cf7c15a6e7673b966a15a4a39fb82f1b20f",
+ "clients": [
+  {
+   "client": 0,
+   "age5_range": [
+    18,
+    36
+   ],
+   "bmi2": 0,
+   "n": 24282,
+   "pos": 292,
+   "prevalence": 0.012025368585783708
+  },
+  {
+   "client": 1,
+   "age5_range": [
+    18,
+    36
+   ],
+   "bmi2": 1,
+   "n": 23213,
+   "pos": 789,
+   "prevalence": 0.03398957480722009
+  },
+  {
+   "client": 2,
+   "age5_range": [
+    37,
+    52
+   ],
+   "bmi2": 0,
+   "n": 19353,
+   "pos": 863,
+   "prevalence": 0.04459256962744794
+  },
+  {
+   "client": 3,
+   "age5_range": [
+    37,
+    52
+   ],
+   "bmi2": 1,
+   "n": 29564,
+   "pos": 3649,
+   "prevalence": 0.12342714111757543
+  },
+  {
+   "client": 4,
+   "age5_range": [
+    53,
+    64
+   ],
+   "bmi2": 0,
+   "n": 18606,
+   "pos": 2054,
+   "prevalence": 0.11039449639901107
+  },
+  {
+   "client": 5,
+   "age5_range": [
+    53,
+    64
+   ],
+   "bmi2": 1,
+   "n": 29172,
+   "pos": 7035,
+   "prevalence": 0.24115590292060882
+  },
+  {
+   "client": 6,
+   "age5_range": [
+    65,
+    74
+   ],
+   "bmi2": 0,
+   "n": 21783,
+   "pos": 3144,
+   "prevalence": 0.14433273653766698
+  },
+  {
+   "client": 7,
+   "age5_range": [
+    65,
+    74
+   ],
+   "bmi2": 1,
+   "n": 27714,
+   "pos": 8169,
+   "prevalence": 0.29476077072959517
+  },
+  {
+   "client": 8,
+   "age5_range": [
+    75,
+    80
+   ],
+   "bmi2": 0,
+   "n": 24811,
+   "pos": 4130,
+   "prevalence": 0.16645842569827898
+  },
+  {
+   "client": 9,
+   "age5_range": [
+    75,
+    80
+   ],
+   "bmi2": 1,
+   "n": 21279,
+   "pos": 6154,
+   "prevalence": 0.2892053197988627
+  }
+ ],
+ "whole_clients": {
+  "g_a_All": -0.34554224386112575,
+  "tau": 1.101717426878621,
+  "delta_LA": 0.34554224386112575,
+  "pi_All": 0.1513030857838742
+ },
+ "seeds": {
+  "502": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    502
+   ],
+   "holdout_file": "holdout/holdout_seed502.npz",
+   "holdout_sha256": "e105ff6d49c984f9d9fe94d3adc2e13e016c8cb81f65c0d725c4899ee6f8fb1b",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "512": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    512
+   ],
+   "holdout_file": "holdout/holdout_seed512.npz",
+   "holdout_sha256": "b89b0afbfe22c0abba4426b2a78389e54f1260bf93d780cb8d11825689499a3a",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "522": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    522
+   ],
+   "holdout_file": "holdout/holdout_seed522.npz",
+   "holdout_sha256": "3dd76627aa6228a1784bff2ba597e38e1632088a0a3ce15ead1c3c01ef42ca85",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "532": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    532
+   ],
+   "holdout_file": "holdout/holdout_seed532.npz",
+   "holdout_sha256": "f7afb536bc1da8a23d3b3a70dc74e478f1f2a1485671c6385395fe1b8452c93d",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "542": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    542
+   ],
+   "holdout_file": "holdout/holdout_seed542.npz",
+   "holdout_sha256": "060575011ed4b19ce65c724d1b8817368c92775eaca0d217a4c2ac463e3cc0cc",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "552": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    552
+   ],
+   "holdout_file": "holdout/holdout_seed552.npz",
+   "holdout_sha256": "8b93557348f4f0f847070d1b224da7a3459d58e61d089005babba9208dcc1795",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "562": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    562
+   ],
+   "holdout_file": "holdout/holdout_seed562.npz",
+   "holdout_sha256": "7a9b049b631a717c668c43c31aa51ce5edbedc88c1e3b7184d7ecbab115ab4b0",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "572": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    572
+   ],
+   "holdout_file": "holdout/holdout_seed572.npz",
+   "holdout_sha256": "deffe02b126d5c91c371ae07e7ceb4c5b79836a513a7d659b030520e1d5b2a9b",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "582": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    582
+   ],
+   "holdout_file": "holdout/holdout_seed582.npz",
+   "holdout_sha256": "72fad830a727e2a99a30e84efa49ac2f87742ee7caaa8fcf7d380283100d30c1",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "592": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    592
+   ],
+   "holdout_file": "holdout/holdout_seed592.npz",
+   "holdout_sha256": "859ac216aa0f81f103ee9da977c88c2e0338f7e070529013492cdd71e19ef0fc",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "602": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    602
+   ],
+   "holdout_file": "holdout/holdout_seed602.npz",
+   "holdout_sha256": "3dc6ae8999f4ed56be2b0a44cac2ddc140ee2f2381e019c38e962a98d353f01f",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "612": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    612
+   ],
+   "holdout_file": "holdout/holdout_seed612.npz",
+   "holdout_sha256": "cb384acf19d24e140ee4ac15fb1236e7507a6ad956e7d4585871de4ba0e68eb2",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "622": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    622
+   ],
+   "holdout_file": "holdout/holdout_seed622.npz",
+   "holdout_sha256": "e0950db634a13fcf9585bcb6a635d5b086c24414d8ac242e4958e49ba68b00bb",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "632": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    632
+   ],
+   "holdout_file": "holdout/holdout_seed632.npz",
+   "holdout_sha256": "7e66302d10abe11b30968933b71d88731b5e8e59b8b7ca66194a2ee79a579014",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "642": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    642
+   ],
+   "holdout_file": "holdout/holdout_seed642.npz",
+   "holdout_sha256": "8862132aaf4bfd528a3d264528dca0b903b9043a4fe1b619c2979f4b3c008fc6",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "652": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    652
+   ],
+   "holdout_file": "holdout/holdout_seed652.npz",
+   "holdout_sha256": "f33db813b1fb1edb1c134cb9c2207e6911005ca26a3622181af7234f75f8912d",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "662": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    662
+   ],
+   "holdout_file": "holdout/holdout_seed662.npz",
+   "holdout_sha256": "f1998f13f712218feaabbe47421cffa02843ec8f0d168edde6d6b71c7c6c3405",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "672": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    672
+   ],
+   "holdout_file": "holdout/holdout_seed672.npz",
+   "holdout_sha256": "1e4fdb75572975bfa4a9686c0f4e2d7590a1ecba1874d055923da2e51f8ab9ae",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "682": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    682
+   ],
+   "holdout_file": "holdout/holdout_seed682.npz",
+   "holdout_sha256": "b4fd535f65824a16e2945427767ddad79b6b06923c6a0130b6245843ee51fa86",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  },
+  "692": {
+   "holdout_seed_key": [
+    3000090,
+    40,
+    692
+   ],
+   "holdout_file": "holdout/holdout_seed692.npz",
+   "holdout_sha256": "44f126026a42934edb778e3362b112f4018d353bbdb806c7e3d8b1879e24c18b",
+   "clients": [
+    {
+     "client": 0,
+     "train_n": 21854,
+     "cal_n": 2428,
+     "cal5_n": 1215,
+     "cal1_n": 243,
+     "train_pos": 263,
+     "cal_pos": 29,
+     "cal5_pos": 15,
+     "cal1_pos": 3
+    },
+    {
+     "client": 1,
+     "train_n": 20892,
+     "cal_n": 2321,
+     "cal5_n": 1160,
+     "cal1_n": 232,
+     "train_pos": 710,
+     "cal_pos": 79,
+     "cal5_pos": 39,
+     "cal1_pos": 8
+    },
+    {
+     "client": 2,
+     "train_n": 17418,
+     "cal_n": 1935,
+     "cal5_n": 968,
+     "cal1_n": 194,
+     "train_pos": 777,
+     "cal_pos": 86,
+     "cal5_pos": 43,
+     "cal1_pos": 9
+    },
+    {
+     "client": 3,
+     "train_n": 26607,
+     "cal_n": 2957,
+     "cal5_n": 1478,
+     "cal1_n": 295,
+     "train_pos": 3284,
+     "cal_pos": 365,
+     "cal5_pos": 182,
+     "cal1_pos": 36
+    },
+    {
+     "client": 4,
+     "train_n": 16746,
+     "cal_n": 1860,
+     "cal5_n": 931,
+     "cal1_n": 187,
+     "train_pos": 1849,
+     "cal_pos": 205,
+     "cal5_pos": 103,
+     "cal1_pos": 21
+    },
+    {
+     "client": 5,
+     "train_n": 26254,
+     "cal_n": 2918,
+     "cal5_n": 1459,
+     "cal1_n": 291,
+     "train_pos": 6331,
+     "cal_pos": 704,
+     "cal5_pos": 352,
+     "cal1_pos": 70
+    },
+    {
+     "client": 6,
+     "train_n": 19605,
+     "cal_n": 2178,
+     "cal5_n": 1089,
+     "cal1_n": 217,
+     "train_pos": 2830,
+     "cal_pos": 314,
+     "cal5_pos": 157,
+     "cal1_pos": 31
+    },
+    {
+     "client": 7,
+     "train_n": 24942,
+     "cal_n": 2772,
+     "cal5_n": 1385,
+     "cal1_n": 277,
+     "train_pos": 7352,
+     "cal_pos": 817,
+     "cal5_pos": 408,
+     "cal1_pos": 82
+    },
+    {
+     "client": 8,
+     "train_n": 22330,
+     "cal_n": 2481,
+     "cal5_n": 1241,
+     "cal1_n": 248,
+     "train_pos": 3717,
+     "cal_pos": 413,
+     "cal5_pos": 207,
+     "cal1_pos": 41
+    },
+    {
+     "client": 9,
+     "train_n": 19151,
+     "cal_n": 2128,
+     "cal5_n": 1064,
+     "cal1_n": 213,
+     "train_pos": 5539,
+     "cal_pos": 615,
+     "cal5_pos": 308,
+     "cal1_pos": 62
+    }
+   ],
+   "g_a_All": -0.3454649899627993,
+   "tau": 1.1015536272689277,
+   "delta_LA": 0.3454649899627993,
+   "pi_All": 0.1513074666703738
+  }
+ },
+ "checks": [
+  [
+   "PASS",
+   "make_v4_covariate_partition.py unchanged since the v4 freeze (b7ad39c56208)"
+  ],
+  [
+   "PASS",
+   "core_v4.py and recalibrators.py unchanged since the v4 freeze"
+  ],
+  [
+   "PASS",
+   "protocol_v4.1_FINAL.md matches the v4 freeze record"
+  ],
+  [
+   "PASS",
+   "clarification_log_v4.md matches the v4 freeze record"
+  ],
+  [
+   "PASS",
+   "check_proposition.py matches the v4 freeze record and protocol Section 3"
+  ],
+  [
+   "PASS",
+   "freeze record is a real record, as this mode requires"
+  ],
+  [
+   "PASS",
+   "ten covariate clients cover the training split (239,777 rows), none empty"
+  ]
+ ]
+}

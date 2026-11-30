@@ -1,0 +1,49 @@
+PASS  arm=outage seed=132  config test_data_loaded is False 
+PASS  arm=outage seed=132  data sha256 equals the run config 
+PASS  arm=outage seed=132  partition sha256 equals the run config 
+PASS  arm=outage seed=132  seed matches 132
+PASS  arm=outage seed=132  count_drift_sigma is 0 (pi_full not perturbed) 
+PASS  arm=outage seed=132  client sizes equal the run config 
+PASS  arm=outage seed=132  client positive rates equal the run config 
+PASS  arm=outage seed=132  labels_and_split has no test keys ['ev_idx', 'fit_idx', 'heldout', 'y_val']
+PASS  arm=outage seed=132  FIT and EVAL halves are disjoint 
+PASS  arm=outage seed=132  saved EVAL/FIT shapes match the split 
+PASS  arm=outage seed=132  round 20 in saved arrays 
+PASS  arm=outage seed=132  round 20 n_available equals present set size 
+PASS  arm=outage seed=132  round 40 in saved arrays 
+PASS  arm=outage seed=132  round 40 n_available equals present set size 
+PASS  arm=outage seed=132  round 41 in saved arrays 
+PASS  arm=outage seed=132  round 41 n_available equals present set size 
+PASS  arm=outage seed=132  round 45 in saved arrays 
+PASS  arm=outage seed=132  round 45 n_available equals present set size 
+PASS  arm=outage seed=132  round 50 in saved arrays 
+PASS  arm=outage seed=132  round 50 n_available equals present set size 
+PASS  arm=outage seed=132  round 60 in saved arrays 
+PASS  arm=outage seed=132  round 60 n_available equals present set size 
+PASS  arm=control seed=132  config test_data_loaded is False 
+PASS  arm=control seed=132  data sha256 equals the run config 
+PASS  arm=control seed=132  partition sha256 equals the run config 
+PASS  arm=control seed=132  seed matches 132
+PASS  arm=control seed=132  count_drift_sigma is 0 (pi_full not perturbed) 
+PASS  arm=control seed=132  client sizes equal the run config 
+PASS  arm=control seed=132  client positive rates equal the run config 
+PASS  arm=control seed=132  labels_and_split has no test keys ['ev_idx', 'fit_idx', 'heldout', 'y_val']
+PASS  arm=control seed=132  FIT and EVAL halves are disjoint 
+PASS  arm=control seed=132  saved EVAL/FIT shapes match the split 
+PASS  arm=control seed=132  round 20 in saved arrays 
+PASS  arm=control seed=132  round 20 n_available equals present set size 
+PASS  arm=control seed=132  round 40 in saved arrays 
+PASS  arm=control seed=132  round 40 n_available equals present set size 
+PASS  arm=control seed=132  round 41 in saved arrays 
+PASS  arm=control seed=132  round 41 n_available equals present set size 
+PASS  arm=control seed=132  round 45 in saved arrays 
+PASS  arm=control seed=132  round 45 n_available equals present set size 
+PASS  arm=control seed=132  round 50 in saved arrays 
+PASS  arm=control seed=132  round 50 n_available equals present set size 
+PASS  arm=control seed=132  round 60 in saved arrays 
+PASS  arm=control seed=132  round 60 n_available equals present set size 
+
+script_sha256 3cfe580a429b87a85cb57ad2b1a379d772d558277f57da4fdd13aefa5fe183f1
+data_sha256 188cb127d2eab5328a354d2f287cb048595773f066fe4e99546548ed7bb4e341
+partition_sha256 b493ef916d91a91c571aa312f154c62b3f9dd2d76f572385476c566bbb7cd213
+rounds scored (only these): [20, 40, 41, 45, 50, 60]

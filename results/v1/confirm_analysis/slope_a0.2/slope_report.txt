@@ -1,0 +1,3 @@
+Calibration slope / intercept-at-slope-1, alpha 0.2, arms ['control', 'outage'], seeds [92, 102, 112, 122, 132, 142, 152, 162].
+1056 rows (0 with a non-ok status; they are kept as NaN, never imputed).
+Descriptive only: standard errors condition on the model and the fixed FIT/EVAL split and treat EVAL rows as independent; they do not capture seed, partition, initialisation or split variance. Pure logit-shift corrections leave the slope unchanged; only raw and TS are scored here.

@@ -1,0 +1,515 @@
+PASS  alphas equal the frozen confirmatory set ['0.2', '0.5', '1']
+PASS  seeds equal the frozen confirmatory set (92..162) [92, 102, 112, 122, 132, 142, 152, 162]
+PASS  --appendix-a supplied (required in confirmatory mode) 
+PASS  seeds are unique 
+PASS  --baseline-a given for every alpha and no other ['0.2', '0.5', '1']
+PASS  --paired-a, if given, covers every alpha and no other ['0.2', '0.5', '1']
+PASS  Appendix A covers every alpha x seed analysed, 4 absent clients each []
+PASS  [a0.2 seed 92] all 19 expected columns present []
+PASS  [a0.2 seed 92] every row parses and no duplicate key []
+PASS  [a0.2 seed 92] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 92, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a0.2 seed 92] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a0.2 seed 92] em_converged == 1 on every row (72 rows) []
+PASS  [a0.2 seed 92] em_iters is a positive integer on every row []
+PASS  [a0.2 seed 92] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a0.2 seed 92] pi_FIT identical in every row 
+PASS  [a0.2 seed 92] pi_EVAL identical in every row 
+PASS  [a0.2 seed 92] pi_full identical in every row 
+PASS  [a0.2 seed 92] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a0.2 seed 92] raw delta is exactly 0 []
+PASS  [a0.2 seed 92] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a0.2 seed 92] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a0.2 seed 92] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a0.2 seed 92] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a0.2 seed 92] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a0.2 seed 102] all 19 expected columns present []
+PASS  [a0.2 seed 102] every row parses and no duplicate key []
+PASS  [a0.2 seed 102] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 102, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a0.2 seed 102] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a0.2 seed 102] em_converged == 1 on every row (72 rows) []
+PASS  [a0.2 seed 102] em_iters is a positive integer on every row []
+PASS  [a0.2 seed 102] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a0.2 seed 102] pi_FIT identical in every row 
+PASS  [a0.2 seed 102] pi_EVAL identical in every row 
+PASS  [a0.2 seed 102] pi_full identical in every row 
+PASS  [a0.2 seed 102] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a0.2 seed 102] raw delta is exactly 0 []
+PASS  [a0.2 seed 102] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a0.2 seed 102] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a0.2 seed 102] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a0.2 seed 102] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a0.2 seed 102] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a0.2 seed 112] all 19 expected columns present []
+PASS  [a0.2 seed 112] every row parses and no duplicate key []
+PASS  [a0.2 seed 112] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 112, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a0.2 seed 112] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a0.2 seed 112] em_converged == 1 on every row (72 rows) []
+PASS  [a0.2 seed 112] em_iters is a positive integer on every row []
+PASS  [a0.2 seed 112] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a0.2 seed 112] pi_FIT identical in every row 
+PASS  [a0.2 seed 112] pi_EVAL identical in every row 
+PASS  [a0.2 seed 112] pi_full identical in every row 
+PASS  [a0.2 seed 112] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a0.2 seed 112] raw delta is exactly 0 []
+PASS  [a0.2 seed 112] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a0.2 seed 112] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a0.2 seed 112] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a0.2 seed 112] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a0.2 seed 112] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a0.2 seed 122] all 19 expected columns present []
+PASS  [a0.2 seed 122] every row parses and no duplicate key []
+PASS  [a0.2 seed 122] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 122, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a0.2 seed 122] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a0.2 seed 122] em_converged == 1 on every row (72 rows) []
+PASS  [a0.2 seed 122] em_iters is a positive integer on every row []
+PASS  [a0.2 seed 122] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a0.2 seed 122] pi_FIT identical in every row 
+PASS  [a0.2 seed 122] pi_EVAL identical in every row 
+PASS  [a0.2 seed 122] pi_full identical in every row 
+PASS  [a0.2 seed 122] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a0.2 seed 122] raw delta is exactly 0 []
+PASS  [a0.2 seed 122] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a0.2 seed 122] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a0.2 seed 122] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a0.2 seed 122] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a0.2 seed 122] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a0.2 seed 132] all 19 expected columns present []
+PASS  [a0.2 seed 132] every row parses and no duplicate key []
+PASS  [a0.2 seed 132] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 132, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a0.2 seed 132] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a0.2 seed 132] em_converged == 1 on every row (72 rows) []
+PASS  [a0.2 seed 132] em_iters is a positive integer on every row []
+PASS  [a0.2 seed 132] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a0.2 seed 132] pi_FIT identical in every row 
+PASS  [a0.2 seed 132] pi_EVAL identical in every row 
+PASS  [a0.2 seed 132] pi_full identical in every row 
+PASS  [a0.2 seed 132] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a0.2 seed 132] raw delta is exactly 0 []
+PASS  [a0.2 seed 132] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a0.2 seed 132] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a0.2 seed 132] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a0.2 seed 132] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a0.2 seed 132] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a0.2 seed 142] all 19 expected columns present []
+PASS  [a0.2 seed 142] every row parses and no duplicate key []
+PASS  [a0.2 seed 142] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 142, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a0.2 seed 142] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a0.2 seed 142] em_converged == 1 on every row (72 rows) []
+PASS  [a0.2 seed 142] em_iters is a positive integer on every row []
+PASS  [a0.2 seed 142] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a0.2 seed 142] pi_FIT identical in every row 
+PASS  [a0.2 seed 142] pi_EVAL identical in every row 
+PASS  [a0.2 seed 142] pi_full identical in every row 
+PASS  [a0.2 seed 142] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a0.2 seed 142] raw delta is exactly 0 []
+PASS  [a0.2 seed 142] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a0.2 seed 142] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a0.2 seed 142] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a0.2 seed 142] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a0.2 seed 142] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a0.2 seed 152] all 19 expected columns present []
+PASS  [a0.2 seed 152] every row parses and no duplicate key []
+PASS  [a0.2 seed 152] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 152, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a0.2 seed 152] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a0.2 seed 152] em_converged == 1 on every row (72 rows) []
+PASS  [a0.2 seed 152] em_iters is a positive integer on every row []
+PASS  [a0.2 seed 152] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a0.2 seed 152] pi_FIT identical in every row 
+PASS  [a0.2 seed 152] pi_EVAL identical in every row 
+PASS  [a0.2 seed 152] pi_full identical in every row 
+PASS  [a0.2 seed 152] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a0.2 seed 152] raw delta is exactly 0 []
+PASS  [a0.2 seed 152] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a0.2 seed 152] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a0.2 seed 152] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a0.2 seed 152] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a0.2 seed 152] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a0.2 seed 162] all 19 expected columns present []
+PASS  [a0.2 seed 162] every row parses and no duplicate key []
+PASS  [a0.2 seed 162] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 162, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a0.2 seed 162] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a0.2 seed 162] em_converged == 1 on every row (72 rows) []
+PASS  [a0.2 seed 162] em_iters is a positive integer on every row []
+PASS  [a0.2 seed 162] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a0.2 seed 162] pi_FIT identical in every row 
+PASS  [a0.2 seed 162] pi_EVAL identical in every row 
+PASS  [a0.2 seed 162] pi_full identical in every row 
+PASS  [a0.2 seed 162] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a0.2 seed 162] raw delta is exactly 0 []
+PASS  [a0.2 seed 162] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a0.2 seed 162] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a0.2 seed 162] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a0.2 seed 162] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a0.2 seed 162] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a0.2] Baseline A file loads and passes the frozen validator (arms ['outage', 'control']) ['outage', 'control']
+PASS  [a0.2] Baseline B raw rows equal Baseline A raw rows: citl, ece, brier, mean_pred, 384 comparisons (tol 1e-09) []
+PASS  [a0.2] ADDITION: Baseline B existing_o/existing_g rows equal Baseline A existing_o/existing_g rows: citl, ece, 384 comparisons (tol 1e-09) []
+PASS  [a0.2] pi_FIT and pi_EVAL equal between Baseline A and Baseline B (tol 1e-12) A [0.15129043559500174] [0.15133115366651098] B [0.15129043559500174] [0.15133115366651098]
+PASS  [a0.5 seed 92] all 19 expected columns present []
+PASS  [a0.5 seed 92] every row parses and no duplicate key []
+PASS  [a0.5 seed 92] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 92, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a0.5 seed 92] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a0.5 seed 92] em_converged == 1 on every row (72 rows) []
+PASS  [a0.5 seed 92] em_iters is a positive integer on every row []
+PASS  [a0.5 seed 92] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a0.5 seed 92] pi_FIT identical in every row 
+PASS  [a0.5 seed 92] pi_EVAL identical in every row 
+PASS  [a0.5 seed 92] pi_full identical in every row 
+PASS  [a0.5 seed 92] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a0.5 seed 92] raw delta is exactly 0 []
+PASS  [a0.5 seed 92] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a0.5 seed 92] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a0.5 seed 92] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a0.5 seed 92] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a0.5 seed 92] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a0.5 seed 102] all 19 expected columns present []
+PASS  [a0.5 seed 102] every row parses and no duplicate key []
+PASS  [a0.5 seed 102] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 102, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a0.5 seed 102] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a0.5 seed 102] em_converged == 1 on every row (72 rows) []
+PASS  [a0.5 seed 102] em_iters is a positive integer on every row []
+PASS  [a0.5 seed 102] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a0.5 seed 102] pi_FIT identical in every row 
+PASS  [a0.5 seed 102] pi_EVAL identical in every row 
+PASS  [a0.5 seed 102] pi_full identical in every row 
+PASS  [a0.5 seed 102] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a0.5 seed 102] raw delta is exactly 0 []
+PASS  [a0.5 seed 102] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a0.5 seed 102] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a0.5 seed 102] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a0.5 seed 102] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a0.5 seed 102] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a0.5 seed 112] all 19 expected columns present []
+PASS  [a0.5 seed 112] every row parses and no duplicate key []
+PASS  [a0.5 seed 112] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 112, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a0.5 seed 112] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a0.5 seed 112] em_converged == 1 on every row (72 rows) []
+PASS  [a0.5 seed 112] em_iters is a positive integer on every row []
+PASS  [a0.5 seed 112] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a0.5 seed 112] pi_FIT identical in every row 
+PASS  [a0.5 seed 112] pi_EVAL identical in every row 
+PASS  [a0.5 seed 112] pi_full identical in every row 
+PASS  [a0.5 seed 112] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a0.5 seed 112] raw delta is exactly 0 []
+PASS  [a0.5 seed 112] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a0.5 seed 112] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a0.5 seed 112] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a0.5 seed 112] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a0.5 seed 112] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a0.5 seed 122] all 19 expected columns present []
+PASS  [a0.5 seed 122] every row parses and no duplicate key []
+PASS  [a0.5 seed 122] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 122, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a0.5 seed 122] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a0.5 seed 122] em_converged == 1 on every row (72 rows) []
+PASS  [a0.5 seed 122] em_iters is a positive integer on every row []
+PASS  [a0.5 seed 122] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a0.5 seed 122] pi_FIT identical in every row 
+PASS  [a0.5 seed 122] pi_EVAL identical in every row 
+PASS  [a0.5 seed 122] pi_full identical in every row 
+PASS  [a0.5 seed 122] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a0.5 seed 122] raw delta is exactly 0 []
+PASS  [a0.5 seed 122] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a0.5 seed 122] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a0.5 seed 122] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a0.5 seed 122] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a0.5 seed 122] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a0.5 seed 132] all 19 expected columns present []
+PASS  [a0.5 seed 132] every row parses and no duplicate key []
+PASS  [a0.5 seed 132] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 132, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a0.5 seed 132] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a0.5 seed 132] em_converged == 1 on every row (72 rows) []
+PASS  [a0.5 seed 132] em_iters is a positive integer on every row []
+PASS  [a0.5 seed 132] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a0.5 seed 132] pi_FIT identical in every row 
+PASS  [a0.5 seed 132] pi_EVAL identical in every row 
+PASS  [a0.5 seed 132] pi_full identical in every row 
+PASS  [a0.5 seed 132] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a0.5 seed 132] raw delta is exactly 0 []
+PASS  [a0.5 seed 132] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a0.5 seed 132] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a0.5 seed 132] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a0.5 seed 132] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a0.5 seed 132] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a0.5 seed 142] all 19 expected columns present []
+PASS  [a0.5 seed 142] every row parses and no duplicate key []
+PASS  [a0.5 seed 142] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 142, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a0.5 seed 142] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a0.5 seed 142] em_converged == 1 on every row (72 rows) []
+PASS  [a0.5 seed 142] em_iters is a positive integer on every row []
+PASS  [a0.5 seed 142] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a0.5 seed 142] pi_FIT identical in every row 
+PASS  [a0.5 seed 142] pi_EVAL identical in every row 
+PASS  [a0.5 seed 142] pi_full identical in every row 
+PASS  [a0.5 seed 142] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a0.5 seed 142] raw delta is exactly 0 []
+PASS  [a0.5 seed 142] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a0.5 seed 142] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a0.5 seed 142] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a0.5 seed 142] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a0.5 seed 142] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a0.5 seed 152] all 19 expected columns present []
+PASS  [a0.5 seed 152] every row parses and no duplicate key []
+PASS  [a0.5 seed 152] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 152, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a0.5 seed 152] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a0.5 seed 152] em_converged == 1 on every row (72 rows) []
+PASS  [a0.5 seed 152] em_iters is a positive integer on every row []
+PASS  [a0.5 seed 152] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a0.5 seed 152] pi_FIT identical in every row 
+PASS  [a0.5 seed 152] pi_EVAL identical in every row 
+PASS  [a0.5 seed 152] pi_full identical in every row 
+PASS  [a0.5 seed 152] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a0.5 seed 152] raw delta is exactly 0 []
+PASS  [a0.5 seed 152] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a0.5 seed 152] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a0.5 seed 152] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a0.5 seed 152] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a0.5 seed 152] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a0.5 seed 162] all 19 expected columns present []
+PASS  [a0.5 seed 162] every row parses and no duplicate key []
+PASS  [a0.5 seed 162] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 162, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a0.5 seed 162] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a0.5 seed 162] em_converged == 1 on every row (72 rows) []
+PASS  [a0.5 seed 162] em_iters is a positive integer on every row []
+PASS  [a0.5 seed 162] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a0.5 seed 162] pi_FIT identical in every row 
+PASS  [a0.5 seed 162] pi_EVAL identical in every row 
+PASS  [a0.5 seed 162] pi_full identical in every row 
+PASS  [a0.5 seed 162] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a0.5 seed 162] raw delta is exactly 0 []
+PASS  [a0.5 seed 162] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a0.5 seed 162] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a0.5 seed 162] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a0.5 seed 162] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a0.5 seed 162] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a0.5] Baseline A file loads and passes the frozen validator (arms ['outage', 'control']) ['outage', 'control']
+PASS  [a0.5] Baseline B raw rows equal Baseline A raw rows: citl, ece, brier, mean_pred, 384 comparisons (tol 1e-09) []
+PASS  [a0.5] ADDITION: Baseline B existing_o/existing_g rows equal Baseline A existing_o/existing_g rows: citl, ece, 384 comparisons (tol 1e-09) []
+PASS  [a0.5] pi_FIT and pi_EVAL equal between Baseline A and Baseline B (tol 1e-12) A [0.15129043559500174] [0.15133115366651098] B [0.15129043559500174] [0.15133115366651098]
+PASS  [a1 seed 92] all 19 expected columns present []
+PASS  [a1 seed 92] every row parses and no duplicate key []
+PASS  [a1 seed 92] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 92, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a1 seed 92] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a1 seed 92] em_converged == 1 on every row (72 rows) []
+PASS  [a1 seed 92] em_iters is a positive integer on every row []
+PASS  [a1 seed 92] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a1 seed 92] pi_FIT identical in every row 
+PASS  [a1 seed 92] pi_EVAL identical in every row 
+PASS  [a1 seed 92] pi_full identical in every row 
+PASS  [a1 seed 92] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a1 seed 92] raw delta is exactly 0 []
+PASS  [a1 seed 92] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a1 seed 92] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a1 seed 92] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a1 seed 92] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a1 seed 92] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a1 seed 102] all 19 expected columns present []
+PASS  [a1 seed 102] every row parses and no duplicate key []
+PASS  [a1 seed 102] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 102, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a1 seed 102] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a1 seed 102] em_converged == 1 on every row (72 rows) []
+PASS  [a1 seed 102] em_iters is a positive integer on every row []
+PASS  [a1 seed 102] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a1 seed 102] pi_FIT identical in every row 
+PASS  [a1 seed 102] pi_EVAL identical in every row 
+PASS  [a1 seed 102] pi_full identical in every row 
+PASS  [a1 seed 102] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a1 seed 102] raw delta is exactly 0 []
+PASS  [a1 seed 102] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a1 seed 102] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a1 seed 102] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a1 seed 102] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a1 seed 102] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a1 seed 112] all 19 expected columns present []
+PASS  [a1 seed 112] every row parses and no duplicate key []
+PASS  [a1 seed 112] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 112, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a1 seed 112] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a1 seed 112] em_converged == 1 on every row (72 rows) []
+PASS  [a1 seed 112] em_iters is a positive integer on every row []
+PASS  [a1 seed 112] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a1 seed 112] pi_FIT identical in every row 
+PASS  [a1 seed 112] pi_EVAL identical in every row 
+PASS  [a1 seed 112] pi_full identical in every row 
+PASS  [a1 seed 112] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a1 seed 112] raw delta is exactly 0 []
+PASS  [a1 seed 112] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a1 seed 112] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a1 seed 112] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a1 seed 112] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a1 seed 112] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a1 seed 122] all 19 expected columns present []
+PASS  [a1 seed 122] every row parses and no duplicate key []
+PASS  [a1 seed 122] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 122, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a1 seed 122] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a1 seed 122] em_converged == 1 on every row (72 rows) []
+PASS  [a1 seed 122] em_iters is a positive integer on every row []
+PASS  [a1 seed 122] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a1 seed 122] pi_FIT identical in every row 
+PASS  [a1 seed 122] pi_EVAL identical in every row 
+PASS  [a1 seed 122] pi_full identical in every row 
+PASS  [a1 seed 122] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a1 seed 122] raw delta is exactly 0 []
+PASS  [a1 seed 122] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a1 seed 122] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a1 seed 122] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a1 seed 122] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a1 seed 122] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a1 seed 132] all 19 expected columns present []
+PASS  [a1 seed 132] every row parses and no duplicate key []
+PASS  [a1 seed 132] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 132, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a1 seed 132] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a1 seed 132] em_converged == 1 on every row (72 rows) []
+PASS  [a1 seed 132] em_iters is a positive integer on every row []
+PASS  [a1 seed 132] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a1 seed 132] pi_FIT identical in every row 
+PASS  [a1 seed 132] pi_EVAL identical in every row 
+PASS  [a1 seed 132] pi_full identical in every row 
+PASS  [a1 seed 132] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a1 seed 132] raw delta is exactly 0 []
+PASS  [a1 seed 132] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a1 seed 132] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a1 seed 132] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a1 seed 132] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a1 seed 132] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a1 seed 142] all 19 expected columns present []
+PASS  [a1 seed 142] every row parses and no duplicate key []
+PASS  [a1 seed 142] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 142, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a1 seed 142] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a1 seed 142] em_converged == 1 on every row (72 rows) []
+PASS  [a1 seed 142] em_iters is a positive integer on every row []
+PASS  [a1 seed 142] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a1 seed 142] pi_FIT identical in every row 
+PASS  [a1 seed 142] pi_EVAL identical in every row 
+PASS  [a1 seed 142] pi_full identical in every row 
+PASS  [a1 seed 142] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a1 seed 142] raw delta is exactly 0 []
+PASS  [a1 seed 142] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a1 seed 142] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a1 seed 142] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a1 seed 142] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a1 seed 142] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a1 seed 152] all 19 expected columns present []
+PASS  [a1 seed 152] every row parses and no duplicate key []
+PASS  [a1 seed 152] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 152, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a1 seed 152] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a1 seed 152] em_converged == 1 on every row (72 rows) []
+PASS  [a1 seed 152] em_iters is a positive integer on every row []
+PASS  [a1 seed 152] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a1 seed 152] pi_FIT identical in every row 
+PASS  [a1 seed 152] pi_EVAL identical in every row 
+PASS  [a1 seed 152] pi_full identical in every row 
+PASS  [a1 seed 152] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a1 seed 152] raw delta is exactly 0 []
+PASS  [a1 seed 152] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a1 seed 152] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a1 seed 152] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a1 seed 152] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a1 seed 152] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a1 seed 162] all 19 expected columns present []
+PASS  [a1 seed 162] every row parses and no duplicate key []
+PASS  [a1 seed 162] exactly the 72-row grid (2 arms x 6 rounds x 6 variants), seed 162, no extra or missing row, no placebo rows 72 missing [] extra []
+PASS  [a1 seed 162] numeric fields finite (existing_o/g may lack delta, brier, mean_pred) []
+PASS  [a1 seed 162] em_converged == 1 on every row (72 rows) []
+PASS  [a1 seed 162] em_iters is a positive integer on every row []
+PASS  [a1 seed 162] priors, EM fields and present set identical across the 6 variant rows of each arm/round []
+PASS  [a1 seed 162] pi_FIT identical in every row 
+PASS  [a1 seed 162] pi_EVAL identical in every row 
+PASS  [a1 seed 162] pi_full identical in every row 
+PASS  [a1 seed 162] pi_full equals the frozen protocol value 0.1513030857838742 (|diff| <= 1e-12) [0.1513030857838742]
+PASS  [a1 seed 162] raw delta is exactly 0 []
+PASS  [a1 seed 162] delta of B1_full/B1_fit/B2_em equals logit(prior) - logit(pi_s_hat) from the same row (tol 1e-09) []
+PASS  [a1 seed 162] citl = mean_pred - pi_EVAL on every scored row (tol 1e-09) []
+PASS  [a1 seed 162] present sets: control full; outage full except round 40 = complement of the Appendix A absent set []
+PASS  [a1 seed 162] round 20: outage equals matched control in every variant (tol 1e-09) []
+PASS  [a1 seed 162] its baseline_b_checks.txt has PASS lines and no FAIL line PASS 44 FAIL 0
+PASS  [a1] Baseline A file loads and passes the frozen validator (arms ['outage', 'control']) ['outage', 'control']
+PASS  [a1] Baseline B raw rows equal Baseline A raw rows: citl, ece, brier, mean_pred, 384 comparisons (tol 1e-09) []
+PASS  [a1] ADDITION: Baseline B existing_o/existing_g rows equal Baseline A existing_o/existing_g rows: citl, ece, 384 comparisons (tol 1e-09) []
+PASS  [a1] pi_FIT and pi_EVAL equal between Baseline A and Baseline B (tol 1e-12) A [0.15129043559500174] [0.15133115366651098] B [0.15129043559500174] [0.15133115366651098]
+PASS  [a0.2] recomputed round-40 D_H (raw, existing_o, existing_g; CITL) and existing_o/g shares equal the frozen Baseline A paired output, 40 per-seed comparisons (tol 1e-09) []
+PASS  [a0.5] recomputed round-40 D_H (raw, existing_o, existing_g; CITL) and existing_o/g shares equal the frozen Baseline A paired output, 40 per-seed comparisons (tol 1e-09) []
+PASS  [a1] recomputed round-40 D_H (raw, existing_o, existing_g; CITL) and existing_o/g shares equal the frozen Baseline A paired output, 40 per-seed comparisons (tol 1e-09) []
+
+script_sha256 3765620998169ff111090f06ebe2067326d32a5b95f348081765ea5070b32e93
+frozen_module analyze_baseline_a_paired.py sha256 7e9bcf5d8a41920990623461048f51f135eecef7a663bb599c8d9d8d37109651
+settings n_boot=10000 boot_seed=20261017 min_denom=0.001 tol_cross=1e-09 tol_pair=1e-09
+alphas ['0.2', '0.5', '1']
+seeds [92, 102, 112, 122, 132, 142, 152, 162]
+
+DEVIATIONS / ADDITIONS / UNRESOLVED (audit trail; frozen protocol v1 sha256 666859fe19b9a2e8b60a3f8449fdad9e3837bebf4b96495249c1f9ebd4e3bdf1)
+Legend: PROTOCOL = stated in the frozen protocol; CHOICE = implementation choice the protocol does not state; ADDITION = computed or checked beyond the protocol; UNRESOLVED = the protocol is silent and no rule has been decided.
+
+PROTOCOL (implemented as written)
+- sec. 7: share removed = paired share 1 - |D_H(v)|/|D_H(raw)|, D_H = outage minus control, per alpha, for B1_full and B2_em; primary round 40; rounds 41, 45, 50, 60 secondary; round 20 is a pairing check; outage-arm-only shares are labelled as such.
+- sec. 8.3: analyze_baseline_a_paired.py is imported unchanged under a SHA-256 check; its statistics, Holm and bootstrap code are used as they are.
+- sec. 5 and 11: baseline comparisons are descriptive and no significance claim is made from these results. G-C4: deviations are listed here.
+
+CHOICES AND ADDITIONS (not stated in the protocol)
+A1 [CHOICE] Minimum denominator: a seed is excluded from a share when |D_H(raw)| < 0.001 (outage-arm-only share: |CITL raw| < 0.001). The value and rule are those of the frozen Baseline A paired script (default --min-denom 0.001); the protocol states none. The value was not tuned. Earlier Baseline A paired outputs (raw D_H, read during review) showed round-40 |D_H raw| between 0.012 and 0.066 with no seed below 0.001, and 1 to 7 of 8 seeds below 0.001 per alpha at rounds 41-60, so secondary-round shares can be undefined or ill-conditioned; n and the excluded seeds are shown for every share. This run recomputes all values from the Baseline B files.
+A2 [ADDITION] Extra blocking checks (a failure stops the run and writes nothing; none removes observations): em_converged == 1 on every row (the researcher's instruction, not a protocol statement); em_iters positive integer; pi_full equals the protocol value 0.1513030857838742 (1e-12); constant pi_FIT/pi_EVAL; EM fields identical across the six variant rows; delta = logit(prior) - logit(pi_s_hat); citl = mean_pred - pi_EVAL; Baseline B existing_o/existing_g equal Baseline A; pi_FIT/pi_EVAL equal between Baseline A and B; each Baseline B call's own checks file has no FAIL line; outage present set at round 40 equals the Appendix A complement; round-20 pairing at 1e-9 (Baseline A used 1e-12; Baseline B includes a forward pass).
+A3 [ADDITION] Pooled block: alpha = pooled holds D_H rows only, the per-seed mean over alphas of D_H at a checkpoint round. It is supplementary, is not the sec. 5 primary outcome (D averaged over rounds 21-40), and its p-values and Holm values are exploratory, not confirmatory. Pooled share rows were removed on review because they would introduce an estimand the protocol does not define (see U2).
+A4 [ADDITION] Optional --paired-a: round-40 D_H (raw, existing_o, existing_g; CITL) and existing_o/existing_g shares are compared with the frozen Baseline A paired outputs (1e-9).
+A5 [ADDITION] Without --appendix-a (allowed only with --allow-nonconfirmatory-seeds) the present-set check is size-only; confirmatory runs require Appendix A.
+Also added, outside A1-A5: share rows for existing_o/existing_g (cross-check support), D_H rows for B1_fit (descriptive, no share), outage-arm-only shares for B1_full/B2_em, secondary-round shares, and Holm across the five post-outage rounds (the frozen script's rule, exploratory; the protocol's Holm is across alphas for the primary outcome). p-value and Holm columns in the CSV for share rows are computed by the frozen code and are not reported as evidence.
+
+UNRESOLVED (the protocol is silent; no decision has been made here)
+U1 The value of the minimum denominator (A1). It is carried over from Baseline A. Changing it after seeing results would be tuning.
+U2 How per-seed shares are summarised, and whether or how shares are combined across alphas. This script follows the frozen Baseline A paired precedent (per-seed ratio, then mean over seeds, per alpha). The alternative 1 - |mean D_H(v)|/|mean D_H(raw)| and any cross-alpha share are not computed.
+U3 What to do if em_converged != 1 anywhere. No population rule exists; the script fails closed (no analysis, nothing written). No fallback is implied.
+
+files read (sha256):
+  7e9bcf5d8a41920990623461048f51f135eecef7a663bb599c8d9d8d37109651  F:\Research_work2\9oct_conference_paper\scaffold_Quorumfedavg_fl_healthcare\phase2_baseline_validation\brfss_2025\analyze_baseline_a_paired.py
+  be81f734fbcc55683532ee8e0dece61c29d4f9b22a7c7bba39fa12550515c64d  appendix_a_expected_partitions_2026-10-17.csv
+  fb64400cac25c2ac3a27b1677c8d66905cce345271e12d4763c0463f9f9d17f0  results_alpha\confirm_analysis\baseline_b_a0.2_seed92\baseline_b_scores.csv
+  60f9b61d577be209e3f0df5cbe581594028e6dc1247144f3ebd43c9586229cde  results_alpha\confirm_analysis\baseline_b_a0.2_seed92\baseline_b_checks.txt
+  8b4d74592cc89467df84e5d8a08cf9b9b9c62a198d1fae055c967d3fab95d65a  results_alpha\confirm_analysis\baseline_b_a0.2_seed102\baseline_b_scores.csv
+  b2a9c25e44635b22d0157169aed13182a42c1c049231d129efcb3adf2d6bbdec  results_alpha\confirm_analysis\baseline_b_a0.2_seed102\baseline_b_checks.txt
+  1026110a03338ac7efbd159421b62dba869a0dc88b65d96939e9f110b9946598  results_alpha\confirm_analysis\baseline_b_a0.2_seed112\baseline_b_scores.csv
+  963aa2367049499aafed44eb4e177c6a71e8bffdd9e637509fba555e0e74015b  results_alpha\confirm_analysis\baseline_b_a0.2_seed112\baseline_b_checks.txt
+  5c799fbb9e6da78f6b76f7c3042208206d34d61b3ff8f6541eb3c60b817a20b2  results_alpha\confirm_analysis\baseline_b_a0.2_seed122\baseline_b_scores.csv
+  cf39e8cff6a673826d423bfb1f642595161d629cc2753d75403b370b83478562  results_alpha\confirm_analysis\baseline_b_a0.2_seed122\baseline_b_checks.txt
+  4ae6ec0db02f884d67df817719b309b9ee84d6c2afbb0fcc801f4494c85ef546  results_alpha\confirm_analysis\baseline_b_a0.2_seed132\baseline_b_scores.csv
+  e35273e5481c664b8d77bc07386d232e4574f1fe76f3793ed21fbf356036b8ee  results_alpha\confirm_analysis\baseline_b_a0.2_seed132\baseline_b_checks.txt
+  ba638658b8e410d883e4c0e442efbae4d7e38c2e2b065625edb8b497b2bb3580  results_alpha\confirm_analysis\baseline_b_a0.2_seed142\baseline_b_scores.csv
+  935a7538db78f48a12c0aba23ef7cf966d1eda0591c615ffb6022a2ece9c4296  results_alpha\confirm_analysis\baseline_b_a0.2_seed142\baseline_b_checks.txt
+  b966a4d9b22384f117bc6a019c91a8c3200dcec18654151c4254c215028dcfb9  results_alpha\confirm_analysis\baseline_b_a0.2_seed152\baseline_b_scores.csv
+  30d7192db2e51f849c10bf30a5a9c4dc3c2d09028fc1c84230c3bdebf6dadd1d  results_alpha\confirm_analysis\baseline_b_a0.2_seed152\baseline_b_checks.txt
+  6fac5d07200903a9c2b0e2d765d198ca7303c5740020ad720436728f9119c35e  results_alpha\confirm_analysis\baseline_b_a0.2_seed162\baseline_b_scores.csv
+  b235efaa85d3f5bfc1e09756934fc0e38a10b389372848fc599dc7c0beecaaca  results_alpha\confirm_analysis\baseline_b_a0.2_seed162\baseline_b_checks.txt
+  a0c1be6172f66c92dbe80d3d2a9205d9a8a4682e9653c4f7bc83d9afd93d4d17  results_alpha\confirm_analysis\baseline_a_a0.2\baseline_a_scores.csv
+  2373b78ab33b8a8aaae6b8dff15dac0dd1948899142c8d281ed934f899234179  results_alpha\confirm_analysis\baseline_b_a0.5_seed92\baseline_b_scores.csv
+  4b3fef183f3b2314bb2d9d770ab45753a494b8d52da2b7516ad964230147610e  results_alpha\confirm_analysis\baseline_b_a0.5_seed92\baseline_b_checks.txt
+  acaf1721a6b39da5b058d3582849b911b88048947dd8876b20e6800d2b67df41  results_alpha\confirm_analysis\baseline_b_a0.5_seed102\baseline_b_scores.csv
+  d1a10cfd1702624dc647a581fd1790a2ad72c53f0d3be2738af16c92654b57f7  results_alpha\confirm_analysis\baseline_b_a0.5_seed102\baseline_b_checks.txt
+  437e4ee2b6bfc6a5d7eed17e0dade235cf23c4dd2fef6b512f62a531b4d51b6d  results_alpha\confirm_analysis\baseline_b_a0.5_seed112\baseline_b_scores.csv
+  4069d929971aa361b71bc5493776224da4f58d35ec85696b12f33c7fc29d2b2b  results_alpha\confirm_analysis\baseline_b_a0.5_seed112\baseline_b_checks.txt
+  48449a5e1c818c28bbf85acf0592bc6a3a85e8a2761eac5c3a7b4e36689168d3  results_alpha\confirm_analysis\baseline_b_a0.5_seed122\baseline_b_scores.csv
+  9e2ac02bfe982fc43e27909ddc3c82842d78e14d9b401e0cd2e82cf007d65318  results_alpha\confirm_analysis\baseline_b_a0.5_seed122\baseline_b_checks.txt
+  0e3bb44892e47ec2469c8dce81495068676a0df5ac62686efca7a7f973b73937  results_alpha\confirm_analysis\baseline_b_a0.5_seed132\baseline_b_scores.csv
+  2a45299777b92f8ff2b790a3811cb120704ff7d9ea38b9b7cc05b9450c24e149  results_alpha\confirm_analysis\baseline_b_a0.5_seed132\baseline_b_checks.txt
+  9d369feaafe334cf28b45852951ac80d1b6d07d4c578445c9d01dfc65de9b958  results_alpha\confirm_analysis\baseline_b_a0.5_seed142\baseline_b_scores.csv
+  34a8c9a14811edd905770693bdba74075b35d718f4b53f3cebd77c5021d82fd9  results_alpha\confirm_analysis\baseline_b_a0.5_seed142\baseline_b_checks.txt
+  ed94e9c1b746f94ddfa4b946416d6e3688e01027d04763085e284ec861fad8f5  results_alpha\confirm_analysis\baseline_b_a0.5_seed152\baseline_b_scores.csv
+  abcdb41c1df80817cced75fec3aa6fcf1bcf9fbc13cd488c55e68079c3404d28  results_alpha\confirm_analysis\baseline_b_a0.5_seed152\baseline_b_checks.txt
+  088ca9404601a03ff725db1963da3656f79efb3f93278c326a0170338a196d94  results_alpha\confirm_analysis\baseline_b_a0.5_seed162\baseline_b_scores.csv
+  dd339a644dc65f552d942ed6507be6906be2f1069dd48fb7a7bbe129b87bf5b1  results_alpha\confirm_analysis\baseline_b_a0.5_seed162\baseline_b_checks.txt
+  604ed5e39694e71074492500cd5437a60ba62c11b2e0cbc06bb8ce17e1173419  results_alpha\confirm_analysis\baseline_a_a0.5\baseline_a_scores.csv
+  3adc6ff28365e890f3bff018ba27785e56fb3d14102805d16c02c7876cb2627b  results_alpha\confirm_analysis\baseline_b_a1_seed92\baseline_b_scores.csv
+  1fa10f40969e53c6d62f4a2f385ab5932a6d7a400b2aba30af7aa871b5c72979  results_alpha\confirm_analysis\baseline_b_a1_seed92\baseline_b_checks.txt
+  5d7cbef6cc3a64f0f71b1e4b777af6ea6105bcd6ec68c703ffc15bbf3e464b6c  results_alpha\confirm_analysis\baseline_b_a1_seed102\baseline_b_scores.csv
+  700004601d4003050f08f61028184d22cb64c9bf787b0a12cb5e8fcf7d94596b  results_alpha\confirm_analysis\baseline_b_a1_seed102\baseline_b_checks.txt
+  d4b46f8d547e25eb50341e973d9839bc71f2fe9d635745a2151f2469d3dffb07  results_alpha\confirm_analysis\baseline_b_a1_seed112\baseline_b_scores.csv
+  6b7a1981b58680810358c6cd973e6eaa35e78805bf44660c4c5883f79374fc4d  results_alpha\confirm_analysis\baseline_b_a1_seed112\baseline_b_checks.txt
+  68eebb71418ed68089251b366b3b05e8fc74825d6ff92328d81b44773f711787  results_alpha\confirm_analysis\baseline_b_a1_seed122\baseline_b_scores.csv
+  47a03ccd46171ba60ad000c22cdf59db47adb66db583cf235e83037f9c450922  results_alpha\confirm_analysis\baseline_b_a1_seed122\baseline_b_checks.txt
+  3f2f56274da45c928eb383499325c1ed9683c5d6e9a7f651afbe40cfb88566ed  results_alpha\confirm_analysis\baseline_b_a1_seed132\baseline_b_scores.csv
+  b409fd4b6e68afe003a01514b30faaee5d01211febf3a90771c69f16ae1633c0  results_alpha\confirm_analysis\baseline_b_a1_seed132\baseline_b_checks.txt
+  43ca7054097aa75cd35d7af29b3c20675afe4c0892d281b7ad655758b6bdfc55  results_alpha\confirm_analysis\baseline_b_a1_seed142\baseline_b_scores.csv
+  63e62eb1e220a2aee6db59b508b8d2f6004405a4bb7c685d650b174ad7ad7bec  results_alpha\confirm_analysis\baseline_b_a1_seed142\baseline_b_checks.txt
+  d3b62b6467870d89bab47d27c6de4477abb7452d16e037660c762056905f6557  results_alpha\confirm_analysis\baseline_b_a1_seed152\baseline_b_scores.csv
+  f84134b1c28167773c3dae68baf00e7499770c06c7a4ee437f1227fcfff43143  results_alpha\confirm_analysis\baseline_b_a1_seed152\baseline_b_checks.txt
+  f2e757e3d3884352810648115f041cb8ef107f344d7ddca407ea38f7e0bb2f7f  results_alpha\confirm_analysis\baseline_b_a1_seed162\baseline_b_scores.csv
+  89eff9454f27f359fa5470f07d412e6a7ba08e7a3593a4c593e62981393e8073  results_alpha\confirm_analysis\baseline_b_a1_seed162\baseline_b_checks.txt
+  ebf9653a237861a37f38822761911397d67701faf84bd9647dc142f67f138818  results_alpha\confirm_analysis\baseline_a_a1\baseline_a_scores.csv
+  e0c57b15a40153010171f51dff025b090f67f77773f81289829b901b2108835c  results_alpha\confirm_analysis\paired_a0.2\paired_effects_a0.2.csv
+  53c828d44228a07d580ff693ed42731232c3ed0f99506113ea853923f1d21f09  results_alpha\confirm_analysis\paired_a0.5\paired_effects_a0.5.csv
+  b6f3ef1dfd16b7078ca9bc69f93d07d4fbf7bd64fce37565af3916186a17ec33  results_alpha\confirm_analysis\paired_a1\paired_effects_a1.csv

@@ -1,0 +1,598 @@
+PASS  seeds are exactly the frozen confirmatory list [92, 102, 112, 122, 132, 142, 152, 162]
+PASS  alphas are exactly ['0.2', '0.5', '1']
+PASS  seeds unique, at least 2
+PASS  a0.2 seed 92: 60 history rows in both arms
+PASS  a0.2 seed 92: rounds are 1..60 in both arms
+PASS  a0.2 seed 92: y_val and ev_idx identical across arms
+PASS  a0.2 seed 92: labels binary
+PASS  a0.2 seed 92: client_sizes and client_positive_rate present, same length
+PASS  a0.2 seed 92: outage availability = top-4 prevalence absent [0, 1, 4, 9] in rounds 21-40, all 10 present otherwise
+PASS  a0.2 seed 92: control availability = all 10 clients in every round
+PASS  a0.2 seed 92: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a0.2 seed 92: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a0.2 seed 92: config pi_full 0.1513030837 within 1e-6 of frozen 0.1513030857838742
+PASS  a0.2 seed 92: outage config args as frozen 
+PASS  a0.2 seed 92: outage test_data_loaded False and data_sha256 as frozen
+PASS  a0.2 seed 92: control config args as frozen 
+PASS  a0.2 seed 92: control test_data_loaded False and data_sha256 as frozen
+PASS  a0.2 seed 92: outage has a schedule file, control has none
+PASS  a0.2 seed 92: same partition file hash in both arms
+PASS  a0.2 seed 92: outage labels_and_split.npz hash as frozen
+PASS  a0.2 seed 92: control labels_and_split.npz hash as frozen
+PASS  a0.2 seed 102: 60 history rows in both arms
+PASS  a0.2 seed 102: rounds are 1..60 in both arms
+PASS  a0.2 seed 102: y_val and ev_idx identical across arms
+PASS  a0.2 seed 102: labels binary
+PASS  a0.2 seed 102: client_sizes and client_positive_rate present, same length
+PASS  a0.2 seed 102: outage availability = top-4 prevalence absent [4, 5, 6, 7] in rounds 21-40, all 10 present otherwise
+PASS  a0.2 seed 102: control availability = all 10 clients in every round
+PASS  a0.2 seed 102: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a0.2 seed 102: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a0.2 seed 102: config pi_full 0.1513030830 within 1e-6 of frozen 0.1513030857838742
+PASS  a0.2 seed 102: outage config args as frozen 
+PASS  a0.2 seed 102: outage test_data_loaded False and data_sha256 as frozen
+PASS  a0.2 seed 102: control config args as frozen 
+PASS  a0.2 seed 102: control test_data_loaded False and data_sha256 as frozen
+PASS  a0.2 seed 102: outage has a schedule file, control has none
+PASS  a0.2 seed 102: same partition file hash in both arms
+PASS  a0.2 seed 102: outage labels_and_split.npz hash as frozen
+PASS  a0.2 seed 102: control labels_and_split.npz hash as frozen
+PASS  a0.2 seed 112: 60 history rows in both arms
+PASS  a0.2 seed 112: rounds are 1..60 in both arms
+PASS  a0.2 seed 112: y_val and ev_idx identical across arms
+PASS  a0.2 seed 112: labels binary
+PASS  a0.2 seed 112: client_sizes and client_positive_rate present, same length
+PASS  a0.2 seed 112: outage availability = top-4 prevalence absent [3, 5, 8, 9] in rounds 21-40, all 10 present otherwise
+PASS  a0.2 seed 112: control availability = all 10 clients in every round
+PASS  a0.2 seed 112: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a0.2 seed 112: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a0.2 seed 112: config pi_full 0.1513030847 within 1e-6 of frozen 0.1513030857838742
+PASS  a0.2 seed 112: outage config args as frozen 
+PASS  a0.2 seed 112: outage test_data_loaded False and data_sha256 as frozen
+PASS  a0.2 seed 112: control config args as frozen 
+PASS  a0.2 seed 112: control test_data_loaded False and data_sha256 as frozen
+PASS  a0.2 seed 112: outage has a schedule file, control has none
+PASS  a0.2 seed 112: same partition file hash in both arms
+PASS  a0.2 seed 112: outage labels_and_split.npz hash as frozen
+PASS  a0.2 seed 112: control labels_and_split.npz hash as frozen
+PASS  a0.2 seed 122: 60 history rows in both arms
+PASS  a0.2 seed 122: rounds are 1..60 in both arms
+PASS  a0.2 seed 122: y_val and ev_idx identical across arms
+PASS  a0.2 seed 122: labels binary
+PASS  a0.2 seed 122: client_sizes and client_positive_rate present, same length
+PASS  a0.2 seed 122: outage availability = top-4 prevalence absent [2, 3, 7, 9] in rounds 21-40, all 10 present otherwise
+PASS  a0.2 seed 122: control availability = all 10 clients in every round
+PASS  a0.2 seed 122: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a0.2 seed 122: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a0.2 seed 122: config pi_full 0.1513030871 within 1e-6 of frozen 0.1513030857838742
+PASS  a0.2 seed 122: outage config args as frozen 
+PASS  a0.2 seed 122: outage test_data_loaded False and data_sha256 as frozen
+PASS  a0.2 seed 122: control config args as frozen 
+PASS  a0.2 seed 122: control test_data_loaded False and data_sha256 as frozen
+PASS  a0.2 seed 122: outage has a schedule file, control has none
+PASS  a0.2 seed 122: same partition file hash in both arms
+PASS  a0.2 seed 122: outage labels_and_split.npz hash as frozen
+PASS  a0.2 seed 122: control labels_and_split.npz hash as frozen
+PASS  a0.2 seed 132: 60 history rows in both arms
+PASS  a0.2 seed 132: rounds are 1..60 in both arms
+PASS  a0.2 seed 132: y_val and ev_idx identical across arms
+PASS  a0.2 seed 132: labels binary
+PASS  a0.2 seed 132: client_sizes and client_positive_rate present, same length
+PASS  a0.2 seed 132: outage availability = top-4 prevalence absent [0, 5, 8, 9] in rounds 21-40, all 10 present otherwise
+PASS  a0.2 seed 132: control availability = all 10 clients in every round
+PASS  a0.2 seed 132: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a0.2 seed 132: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a0.2 seed 132: config pi_full 0.1513030868 within 1e-6 of frozen 0.1513030857838742
+PASS  a0.2 seed 132: outage config args as frozen 
+PASS  a0.2 seed 132: outage test_data_loaded False and data_sha256 as frozen
+PASS  a0.2 seed 132: control config args as frozen 
+PASS  a0.2 seed 132: control test_data_loaded False and data_sha256 as frozen
+PASS  a0.2 seed 132: outage has a schedule file, control has none
+PASS  a0.2 seed 132: same partition file hash in both arms
+PASS  a0.2 seed 132: outage labels_and_split.npz hash as frozen
+PASS  a0.2 seed 132: control labels_and_split.npz hash as frozen
+PASS  a0.2 seed 142: 60 history rows in both arms
+PASS  a0.2 seed 142: rounds are 1..60 in both arms
+PASS  a0.2 seed 142: y_val and ev_idx identical across arms
+PASS  a0.2 seed 142: labels binary
+PASS  a0.2 seed 142: client_sizes and client_positive_rate present, same length
+PASS  a0.2 seed 142: outage availability = top-4 prevalence absent [6, 7, 8, 9] in rounds 21-40, all 10 present otherwise
+PASS  a0.2 seed 142: control availability = all 10 clients in every round
+PASS  a0.2 seed 142: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a0.2 seed 142: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a0.2 seed 142: config pi_full 0.1513030882 within 1e-6 of frozen 0.1513030857838742
+PASS  a0.2 seed 142: outage config args as frozen 
+PASS  a0.2 seed 142: outage test_data_loaded False and data_sha256 as frozen
+PASS  a0.2 seed 142: control config args as frozen 
+PASS  a0.2 seed 142: control test_data_loaded False and data_sha256 as frozen
+PASS  a0.2 seed 142: outage has a schedule file, control has none
+PASS  a0.2 seed 142: same partition file hash in both arms
+PASS  a0.2 seed 142: outage labels_and_split.npz hash as frozen
+PASS  a0.2 seed 142: control labels_and_split.npz hash as frozen
+PASS  a0.2 seed 152: 60 history rows in both arms
+PASS  a0.2 seed 152: rounds are 1..60 in both arms
+PASS  a0.2 seed 152: y_val and ev_idx identical across arms
+PASS  a0.2 seed 152: labels binary
+PASS  a0.2 seed 152: client_sizes and client_positive_rate present, same length
+PASS  a0.2 seed 152: outage availability = top-4 prevalence absent [0, 3, 4, 9] in rounds 21-40, all 10 present otherwise
+PASS  a0.2 seed 152: control availability = all 10 clients in every round
+PASS  a0.2 seed 152: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a0.2 seed 152: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a0.2 seed 152: config pi_full 0.1513030879 within 1e-6 of frozen 0.1513030857838742
+PASS  a0.2 seed 152: outage config args as frozen 
+PASS  a0.2 seed 152: outage test_data_loaded False and data_sha256 as frozen
+PASS  a0.2 seed 152: control config args as frozen 
+PASS  a0.2 seed 152: control test_data_loaded False and data_sha256 as frozen
+PASS  a0.2 seed 152: outage has a schedule file, control has none
+PASS  a0.2 seed 152: same partition file hash in both arms
+PASS  a0.2 seed 152: outage labels_and_split.npz hash as frozen
+PASS  a0.2 seed 152: control labels_and_split.npz hash as frozen
+PASS  a0.2 seed 162: 60 history rows in both arms
+PASS  a0.2 seed 162: rounds are 1..60 in both arms
+PASS  a0.2 seed 162: y_val and ev_idx identical across arms
+PASS  a0.2 seed 162: labels binary
+PASS  a0.2 seed 162: client_sizes and client_positive_rate present, same length
+PASS  a0.2 seed 162: outage availability = top-4 prevalence absent [0, 1, 4, 7] in rounds 21-40, all 10 present otherwise
+PASS  a0.2 seed 162: control availability = all 10 clients in every round
+PASS  a0.2 seed 162: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a0.2 seed 162: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a0.2 seed 162: config pi_full 0.1513030862 within 1e-6 of frozen 0.1513030857838742
+PASS  a0.2 seed 162: outage config args as frozen 
+PASS  a0.2 seed 162: outage test_data_loaded False and data_sha256 as frozen
+PASS  a0.2 seed 162: control config args as frozen 
+PASS  a0.2 seed 162: control test_data_loaded False and data_sha256 as frozen
+PASS  a0.2 seed 162: outage has a schedule file, control has none
+PASS  a0.2 seed 162: same partition file hash in both arms
+PASS  a0.2 seed 162: outage labels_and_split.npz hash as frozen
+PASS  a0.2 seed 162: control labels_and_split.npz hash as frozen
+PASS  a0.5 seed 92: 60 history rows in both arms
+PASS  a0.5 seed 92: rounds are 1..60 in both arms
+PASS  a0.5 seed 92: y_val and ev_idx identical across arms
+PASS  a0.5 seed 92: labels binary
+PASS  a0.5 seed 92: client_sizes and client_positive_rate present, same length
+PASS  a0.5 seed 92: outage availability = top-4 prevalence absent [0, 2, 3, 9] in rounds 21-40, all 10 present otherwise
+PASS  a0.5 seed 92: control availability = all 10 clients in every round
+PASS  a0.5 seed 92: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a0.5 seed 92: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a0.5 seed 92: config pi_full 0.1513030863 within 1e-6 of frozen 0.1513030857838742
+PASS  a0.5 seed 92: outage config args as frozen 
+PASS  a0.5 seed 92: outage test_data_loaded False and data_sha256 as frozen
+PASS  a0.5 seed 92: control config args as frozen 
+PASS  a0.5 seed 92: control test_data_loaded False and data_sha256 as frozen
+PASS  a0.5 seed 92: outage has a schedule file, control has none
+PASS  a0.5 seed 92: same partition file hash in both arms
+PASS  a0.5 seed 92: outage labels_and_split.npz hash as frozen
+PASS  a0.5 seed 92: control labels_and_split.npz hash as frozen
+PASS  a0.5 seed 102: 60 history rows in both arms
+PASS  a0.5 seed 102: rounds are 1..60 in both arms
+PASS  a0.5 seed 102: y_val and ev_idx identical across arms
+PASS  a0.5 seed 102: labels binary
+PASS  a0.5 seed 102: client_sizes and client_positive_rate present, same length
+PASS  a0.5 seed 102: outage availability = top-4 prevalence absent [0, 2, 5, 9] in rounds 21-40, all 10 present otherwise
+PASS  a0.5 seed 102: control availability = all 10 clients in every round
+PASS  a0.5 seed 102: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a0.5 seed 102: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a0.5 seed 102: config pi_full 0.1513030845 within 1e-6 of frozen 0.1513030857838742
+PASS  a0.5 seed 102: outage config args as frozen 
+PASS  a0.5 seed 102: outage test_data_loaded False and data_sha256 as frozen
+PASS  a0.5 seed 102: control config args as frozen 
+PASS  a0.5 seed 102: control test_data_loaded False and data_sha256 as frozen
+PASS  a0.5 seed 102: outage has a schedule file, control has none
+PASS  a0.5 seed 102: same partition file hash in both arms
+PASS  a0.5 seed 102: outage labels_and_split.npz hash as frozen
+PASS  a0.5 seed 102: control labels_and_split.npz hash as frozen
+PASS  a0.5 seed 112: 60 history rows in both arms
+PASS  a0.5 seed 112: rounds are 1..60 in both arms
+PASS  a0.5 seed 112: y_val and ev_idx identical across arms
+PASS  a0.5 seed 112: labels binary
+PASS  a0.5 seed 112: client_sizes and client_positive_rate present, same length
+PASS  a0.5 seed 112: outage availability = top-4 prevalence absent [0, 1, 3, 6] in rounds 21-40, all 10 present otherwise
+PASS  a0.5 seed 112: control availability = all 10 clients in every round
+PASS  a0.5 seed 112: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a0.5 seed 112: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a0.5 seed 112: config pi_full 0.1513030864 within 1e-6 of frozen 0.1513030857838742
+PASS  a0.5 seed 112: outage config args as frozen 
+PASS  a0.5 seed 112: outage test_data_loaded False and data_sha256 as frozen
+PASS  a0.5 seed 112: control config args as frozen 
+PASS  a0.5 seed 112: control test_data_loaded False and data_sha256 as frozen
+PASS  a0.5 seed 112: outage has a schedule file, control has none
+PASS  a0.5 seed 112: same partition file hash in both arms
+PASS  a0.5 seed 112: outage labels_and_split.npz hash as frozen
+PASS  a0.5 seed 112: control labels_and_split.npz hash as frozen
+PASS  a0.5 seed 122: 60 history rows in both arms
+PASS  a0.5 seed 122: rounds are 1..60 in both arms
+PASS  a0.5 seed 122: y_val and ev_idx identical across arms
+PASS  a0.5 seed 122: labels binary
+PASS  a0.5 seed 122: client_sizes and client_positive_rate present, same length
+PASS  a0.5 seed 122: outage availability = top-4 prevalence absent [1, 4, 5, 7] in rounds 21-40, all 10 present otherwise
+PASS  a0.5 seed 122: control availability = all 10 clients in every round
+PASS  a0.5 seed 122: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a0.5 seed 122: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a0.5 seed 122: config pi_full 0.1513030875 within 1e-6 of frozen 0.1513030857838742
+PASS  a0.5 seed 122: outage config args as frozen 
+PASS  a0.5 seed 122: outage test_data_loaded False and data_sha256 as frozen
+PASS  a0.5 seed 122: control config args as frozen 
+PASS  a0.5 seed 122: control test_data_loaded False and data_sha256 as frozen
+PASS  a0.5 seed 122: outage has a schedule file, control has none
+PASS  a0.5 seed 122: same partition file hash in both arms
+PASS  a0.5 seed 122: outage labels_and_split.npz hash as frozen
+PASS  a0.5 seed 122: control labels_and_split.npz hash as frozen
+PASS  a0.5 seed 132: 60 history rows in both arms
+PASS  a0.5 seed 132: rounds are 1..60 in both arms
+PASS  a0.5 seed 132: y_val and ev_idx identical across arms
+PASS  a0.5 seed 132: labels binary
+PASS  a0.5 seed 132: client_sizes and client_positive_rate present, same length
+PASS  a0.5 seed 132: outage availability = top-4 prevalence absent [2, 7, 8, 9] in rounds 21-40, all 10 present otherwise
+PASS  a0.5 seed 132: control availability = all 10 clients in every round
+PASS  a0.5 seed 132: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a0.5 seed 132: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a0.5 seed 132: config pi_full 0.1513030911 within 1e-6 of frozen 0.1513030857838742
+PASS  a0.5 seed 132: outage config args as frozen 
+PASS  a0.5 seed 132: outage test_data_loaded False and data_sha256 as frozen
+PASS  a0.5 seed 132: control config args as frozen 
+PASS  a0.5 seed 132: control test_data_loaded False and data_sha256 as frozen
+PASS  a0.5 seed 132: outage has a schedule file, control has none
+PASS  a0.5 seed 132: same partition file hash in both arms
+PASS  a0.5 seed 132: outage labels_and_split.npz hash as frozen
+PASS  a0.5 seed 132: control labels_and_split.npz hash as frozen
+PASS  a0.5 seed 142: 60 history rows in both arms
+PASS  a0.5 seed 142: rounds are 1..60 in both arms
+PASS  a0.5 seed 142: y_val and ev_idx identical across arms
+PASS  a0.5 seed 142: labels binary
+PASS  a0.5 seed 142: client_sizes and client_positive_rate present, same length
+PASS  a0.5 seed 142: outage availability = top-4 prevalence absent [2, 7, 8, 9] in rounds 21-40, all 10 present otherwise
+PASS  a0.5 seed 142: control availability = all 10 clients in every round
+PASS  a0.5 seed 142: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a0.5 seed 142: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a0.5 seed 142: config pi_full 0.1513030829 within 1e-6 of frozen 0.1513030857838742
+PASS  a0.5 seed 142: outage config args as frozen 
+PASS  a0.5 seed 142: outage test_data_loaded False and data_sha256 as frozen
+PASS  a0.5 seed 142: control config args as frozen 
+PASS  a0.5 seed 142: control test_data_loaded False and data_sha256 as frozen
+PASS  a0.5 seed 142: outage has a schedule file, control has none
+PASS  a0.5 seed 142: same partition file hash in both arms
+PASS  a0.5 seed 142: outage labels_and_split.npz hash as frozen
+PASS  a0.5 seed 142: control labels_and_split.npz hash as frozen
+PASS  a0.5 seed 152: 60 history rows in both arms
+PASS  a0.5 seed 152: rounds are 1..60 in both arms
+PASS  a0.5 seed 152: y_val and ev_idx identical across arms
+PASS  a0.5 seed 152: labels binary
+PASS  a0.5 seed 152: client_sizes and client_positive_rate present, same length
+PASS  a0.5 seed 152: outage availability = top-4 prevalence absent [0, 3, 7, 8] in rounds 21-40, all 10 present otherwise
+PASS  a0.5 seed 152: control availability = all 10 clients in every round
+PASS  a0.5 seed 152: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a0.5 seed 152: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a0.5 seed 152: config pi_full 0.1513030861 within 1e-6 of frozen 0.1513030857838742
+PASS  a0.5 seed 152: outage config args as frozen 
+PASS  a0.5 seed 152: outage test_data_loaded False and data_sha256 as frozen
+PASS  a0.5 seed 152: control config args as frozen 
+PASS  a0.5 seed 152: control test_data_loaded False and data_sha256 as frozen
+PASS  a0.5 seed 152: outage has a schedule file, control has none
+PASS  a0.5 seed 152: same partition file hash in both arms
+PASS  a0.5 seed 152: outage labels_and_split.npz hash as frozen
+PASS  a0.5 seed 152: control labels_and_split.npz hash as frozen
+PASS  a0.5 seed 162: 60 history rows in both arms
+PASS  a0.5 seed 162: rounds are 1..60 in both arms
+PASS  a0.5 seed 162: y_val and ev_idx identical across arms
+PASS  a0.5 seed 162: labels binary
+PASS  a0.5 seed 162: client_sizes and client_positive_rate present, same length
+PASS  a0.5 seed 162: outage availability = top-4 prevalence absent [3, 4, 5, 7] in rounds 21-40, all 10 present otherwise
+PASS  a0.5 seed 162: control availability = all 10 clients in every round
+PASS  a0.5 seed 162: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a0.5 seed 162: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a0.5 seed 162: config pi_full 0.1513030874 within 1e-6 of frozen 0.1513030857838742
+PASS  a0.5 seed 162: outage config args as frozen 
+PASS  a0.5 seed 162: outage test_data_loaded False and data_sha256 as frozen
+PASS  a0.5 seed 162: control config args as frozen 
+PASS  a0.5 seed 162: control test_data_loaded False and data_sha256 as frozen
+PASS  a0.5 seed 162: outage has a schedule file, control has none
+PASS  a0.5 seed 162: same partition file hash in both arms
+PASS  a0.5 seed 162: outage labels_and_split.npz hash as frozen
+PASS  a0.5 seed 162: control labels_and_split.npz hash as frozen
+PASS  a1 seed 92: 60 history rows in both arms
+PASS  a1 seed 92: rounds are 1..60 in both arms
+PASS  a1 seed 92: y_val and ev_idx identical across arms
+PASS  a1 seed 92: labels binary
+PASS  a1 seed 92: client_sizes and client_positive_rate present, same length
+PASS  a1 seed 92: outage availability = top-4 prevalence absent [1, 2, 6, 8] in rounds 21-40, all 10 present otherwise
+PASS  a1 seed 92: control availability = all 10 clients in every round
+PASS  a1 seed 92: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a1 seed 92: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a1 seed 92: config pi_full 0.1513030836 within 1e-6 of frozen 0.1513030857838742
+PASS  a1 seed 92: outage config args as frozen 
+PASS  a1 seed 92: outage test_data_loaded False and data_sha256 as frozen
+PASS  a1 seed 92: control config args as frozen 
+PASS  a1 seed 92: control test_data_loaded False and data_sha256 as frozen
+PASS  a1 seed 92: outage has a schedule file, control has none
+PASS  a1 seed 92: same partition file hash in both arms
+PASS  a1 seed 92: outage labels_and_split.npz hash as frozen
+PASS  a1 seed 92: control labels_and_split.npz hash as frozen
+PASS  a1 seed 102: 60 history rows in both arms
+PASS  a1 seed 102: rounds are 1..60 in both arms
+PASS  a1 seed 102: y_val and ev_idx identical across arms
+PASS  a1 seed 102: labels binary
+PASS  a1 seed 102: client_sizes and client_positive_rate present, same length
+PASS  a1 seed 102: outage availability = top-4 prevalence absent [0, 4, 5, 9] in rounds 21-40, all 10 present otherwise
+PASS  a1 seed 102: control availability = all 10 clients in every round
+PASS  a1 seed 102: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a1 seed 102: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a1 seed 102: config pi_full 0.1513030872 within 1e-6 of frozen 0.1513030857838742
+PASS  a1 seed 102: outage config args as frozen 
+PASS  a1 seed 102: outage test_data_loaded False and data_sha256 as frozen
+PASS  a1 seed 102: control config args as frozen 
+PASS  a1 seed 102: control test_data_loaded False and data_sha256 as frozen
+PASS  a1 seed 102: outage has a schedule file, control has none
+PASS  a1 seed 102: same partition file hash in both arms
+PASS  a1 seed 102: outage labels_and_split.npz hash as frozen
+PASS  a1 seed 102: control labels_and_split.npz hash as frozen
+PASS  a1 seed 112: 60 history rows in both arms
+PASS  a1 seed 112: rounds are 1..60 in both arms
+PASS  a1 seed 112: y_val and ev_idx identical across arms
+PASS  a1 seed 112: labels binary
+PASS  a1 seed 112: client_sizes and client_positive_rate present, same length
+PASS  a1 seed 112: outage availability = top-4 prevalence absent [0, 2, 7, 9] in rounds 21-40, all 10 present otherwise
+PASS  a1 seed 112: control availability = all 10 clients in every round
+PASS  a1 seed 112: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a1 seed 112: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a1 seed 112: config pi_full 0.1513030900 within 1e-6 of frozen 0.1513030857838742
+PASS  a1 seed 112: outage config args as frozen 
+PASS  a1 seed 112: outage test_data_loaded False and data_sha256 as frozen
+PASS  a1 seed 112: control config args as frozen 
+PASS  a1 seed 112: control test_data_loaded False and data_sha256 as frozen
+PASS  a1 seed 112: outage has a schedule file, control has none
+PASS  a1 seed 112: same partition file hash in both arms
+PASS  a1 seed 112: outage labels_and_split.npz hash as frozen
+PASS  a1 seed 112: control labels_and_split.npz hash as frozen
+PASS  a1 seed 122: 60 history rows in both arms
+PASS  a1 seed 122: rounds are 1..60 in both arms
+PASS  a1 seed 122: y_val and ev_idx identical across arms
+PASS  a1 seed 122: labels binary
+PASS  a1 seed 122: client_sizes and client_positive_rate present, same length
+PASS  a1 seed 122: outage availability = top-4 prevalence absent [1, 2, 3, 9] in rounds 21-40, all 10 present otherwise
+PASS  a1 seed 122: control availability = all 10 clients in every round
+PASS  a1 seed 122: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a1 seed 122: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a1 seed 122: config pi_full 0.1513030856 within 1e-6 of frozen 0.1513030857838742
+PASS  a1 seed 122: outage config args as frozen 
+PASS  a1 seed 122: outage test_data_loaded False and data_sha256 as frozen
+PASS  a1 seed 122: control config args as frozen 
+PASS  a1 seed 122: control test_data_loaded False and data_sha256 as frozen
+PASS  a1 seed 122: outage has a schedule file, control has none
+PASS  a1 seed 122: same partition file hash in both arms
+PASS  a1 seed 122: outage labels_and_split.npz hash as frozen
+PASS  a1 seed 122: control labels_and_split.npz hash as frozen
+PASS  a1 seed 132: 60 history rows in both arms
+PASS  a1 seed 132: rounds are 1..60 in both arms
+PASS  a1 seed 132: y_val and ev_idx identical across arms
+PASS  a1 seed 132: labels binary
+PASS  a1 seed 132: client_sizes and client_positive_rate present, same length
+PASS  a1 seed 132: outage availability = top-4 prevalence absent [0, 4, 5, 8] in rounds 21-40, all 10 present otherwise
+PASS  a1 seed 132: control availability = all 10 clients in every round
+PASS  a1 seed 132: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a1 seed 132: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a1 seed 132: config pi_full 0.1513030880 within 1e-6 of frozen 0.1513030857838742
+PASS  a1 seed 132: outage config args as frozen 
+PASS  a1 seed 132: outage test_data_loaded False and data_sha256 as frozen
+PASS  a1 seed 132: control config args as frozen 
+PASS  a1 seed 132: control test_data_loaded False and data_sha256 as frozen
+PASS  a1 seed 132: outage has a schedule file, control has none
+PASS  a1 seed 132: same partition file hash in both arms
+PASS  a1 seed 132: outage labels_and_split.npz hash as frozen
+PASS  a1 seed 132: control labels_and_split.npz hash as frozen
+PASS  a1 seed 142: 60 history rows in both arms
+PASS  a1 seed 142: rounds are 1..60 in both arms
+PASS  a1 seed 142: y_val and ev_idx identical across arms
+PASS  a1 seed 142: labels binary
+PASS  a1 seed 142: client_sizes and client_positive_rate present, same length
+PASS  a1 seed 142: outage availability = top-4 prevalence absent [0, 2, 4, 8] in rounds 21-40, all 10 present otherwise
+PASS  a1 seed 142: control availability = all 10 clients in every round
+PASS  a1 seed 142: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a1 seed 142: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a1 seed 142: config pi_full 0.1513030834 within 1e-6 of frozen 0.1513030857838742
+PASS  a1 seed 142: outage config args as frozen 
+PASS  a1 seed 142: outage test_data_loaded False and data_sha256 as frozen
+PASS  a1 seed 142: control config args as frozen 
+PASS  a1 seed 142: control test_data_loaded False and data_sha256 as frozen
+PASS  a1 seed 142: outage has a schedule file, control has none
+PASS  a1 seed 142: same partition file hash in both arms
+PASS  a1 seed 142: outage labels_and_split.npz hash as frozen
+PASS  a1 seed 142: control labels_and_split.npz hash as frozen
+PASS  a1 seed 152: 60 history rows in both arms
+PASS  a1 seed 152: rounds are 1..60 in both arms
+PASS  a1 seed 152: y_val and ev_idx identical across arms
+PASS  a1 seed 152: labels binary
+PASS  a1 seed 152: client_sizes and client_positive_rate present, same length
+PASS  a1 seed 152: outage availability = top-4 prevalence absent [0, 2, 8, 9] in rounds 21-40, all 10 present otherwise
+PASS  a1 seed 152: control availability = all 10 clients in every round
+PASS  a1 seed 152: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a1 seed 152: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a1 seed 152: config pi_full 0.1513030877 within 1e-6 of frozen 0.1513030857838742
+PASS  a1 seed 152: outage config args as frozen 
+PASS  a1 seed 152: outage test_data_loaded False and data_sha256 as frozen
+PASS  a1 seed 152: control config args as frozen 
+PASS  a1 seed 152: control test_data_loaded False and data_sha256 as frozen
+PASS  a1 seed 152: outage has a schedule file, control has none
+PASS  a1 seed 152: same partition file hash in both arms
+PASS  a1 seed 152: outage labels_and_split.npz hash as frozen
+PASS  a1 seed 152: control labels_and_split.npz hash as frozen
+PASS  a1 seed 162: 60 history rows in both arms
+PASS  a1 seed 162: rounds are 1..60 in both arms
+PASS  a1 seed 162: y_val and ev_idx identical across arms
+PASS  a1 seed 162: labels binary
+PASS  a1 seed 162: client_sizes and client_positive_rate present, same length
+PASS  a1 seed 162: outage availability = top-4 prevalence absent [0, 2, 6, 7] in rounds 21-40, all 10 present otherwise
+PASS  a1 seed 162: control availability = all 10 clients in every round
+PASS  a1 seed 162: citl/ece/brier finite in all rounds; recall/f1 finite in rounds 21-60
+PASS  a1 seed 162: rounds 1-20 identical across arms (all metrics, exact)
+PASS  a1 seed 162: config pi_full 0.1513030851 within 1e-6 of frozen 0.1513030857838742
+PASS  a1 seed 162: outage config args as frozen 
+PASS  a1 seed 162: outage test_data_loaded False and data_sha256 as frozen
+PASS  a1 seed 162: control config args as frozen 
+PASS  a1 seed 162: control test_data_loaded False and data_sha256 as frozen
+PASS  a1 seed 162: outage has a schedule file, control has none
+PASS  a1 seed 162: same partition file hash in both arms
+PASS  a1 seed 162: outage labels_and_split.npz hash as frozen
+PASS  a1 seed 162: control labels_and_split.npz hash as frozen
+PASS  python/torch/numpy identical in all configs [('3.13.14', '2.14.0+cpu', '2.5.2')]
+PASS  24 of 24 pairs loaded
+PASS  a0.2: history CITL equals Baseline A raw CITL over 96 rows (max abs diff 2.826e-09, tol 1e-06)
+PASS  a0.5: history CITL equals Baseline A raw CITL over 96 rows (max abs diff 2.826e-09, tol 1e-06)
+PASS  a1: history CITL equals Baseline A raw CITL over 96 rows (max abs diff 2.826e-09, tol 1e-06)
+PASS  a0.2: slope/intercept differences exactly 0 in rounds 1-20
+PASS  a0.5: slope/intercept differences exactly 0 in rounds 1-20
+PASS  a1: slope/intercept differences exactly 0 in rounds 1-20
+
+script_sha256 44a98ada0e70637dca9ec557f529c879932ff0f0b273293fcf4ef3d132c49e5b
+numpy 2.5.2
+settings boot=10000 boot_seed=20261018 rho=0.3889 const=-0.0311 equiv=0.003 relevance=0.01
+files read (sha256):
+  a0c1be6172f66c92dbe80d3d2a9205d9a8a4682e9653c4f7bc83d9afd93d4d17  phase2_baseline_validation\brfss_2025\results_alpha\confirm_analysis\baseline_a_a0.2\baseline_a_scores.csv
+  604ed5e39694e71074492500cd5437a60ba62c11b2e0cbc06bb8ce17e1173419  phase2_baseline_validation\brfss_2025\results_alpha\confirm_analysis\baseline_a_a0.5\baseline_a_scores.csv
+  ebf9653a237861a37f38822761911397d67701faf84bd9647dc142f67f138818  phase2_baseline_validation\brfss_2025\results_alpha\confirm_analysis\baseline_a_a1\baseline_a_scores.csv
+  5da46f4222bb66810e08dbd688170467e71e320e7d70c3cc1f59b16fd3335577  phase2_baseline_validation\brfss_2025\results_alpha\confirm_analysis\slope_a0.2\slope_scores.csv
+  7817d8ed6e78d74ea0269859e1cc2847fcb23879f518937c76125b2e430dc802  phase2_baseline_validation\brfss_2025\results_alpha\confirm_analysis\slope_a0.5\slope_scores.csv
+  398a1fd5c512cc1051d94a1bd99bf341cf1569f089e5568048aa140d2a0f7196  phase2_baseline_validation\brfss_2025\results_alpha\confirm_analysis\slope_a1\slope_scores.csv
+  0063fd164f72cf949ca5d29537ef8fbcea480db46abd9858ea34193b01359fa0  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_102\config.json
+  50806f6054e387ed7d23732d6b53278fcbaae7387b94d159fe50af27ff78dedf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_102\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_102\standard\labels_and_split.npz
+  ef99f2d364a91a74be3a1ce6d67a0247ae57cefa1224b7cdd1acd8f5ba74fe3e  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_112\config.json
+  84d90a0b008b638c8bc38fddbdff4b1e3945562420f339dcfefe9377199f3827  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_112\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_112\standard\labels_and_split.npz
+  97b279efc3c2abd06a2044d8cb57a2ed26dfb4d1fd35eb5c0d36c8b15ebb70bf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_122\config.json
+  71b9749e013210e8f27fb9ac6ca5824f7b4736242cf45f7d2a8ed9cc2a19014c  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_122\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_122\standard\labels_and_split.npz
+  df28ac80c22e2ca3fd3393da10b37b6009fbad10f4d1842d2882cfd1d9fbba36  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_132\config.json
+  94fa8a765f1f8fb9484e2cf96c0b41e1a47a3bac6465e57f34cefa6191095ce1  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_132\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_132\standard\labels_and_split.npz
+  337c6e339ff713a050a26491ab4186942e5aca6a7e5c357420d8a43a96cdf2e2  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_142\config.json
+  af72ffc19a8eacb9e5d545bcd427ed809f15ab8a408d3a780eb2e499d569333b  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_142\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_142\standard\labels_and_split.npz
+  464793b80ad736a45bca074e712687b0ba36740d94e6666ace71960172c3c1dc  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_152\config.json
+  9c26c71a967e9c91977866d9f396557611b88aec8543a6fbc503e74e3b6017f6  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_152\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_152\standard\labels_and_split.npz
+  ec7b68e043fd0938e762f7fab342980c6de98d6cc563d049907eba2fb18864d1  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_162\config.json
+  9763532e0561d067a2c0558cd13087545f643b3961a76583b66b1d1a2bc6573e  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_162\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_162\standard\labels_and_split.npz
+  e5758967a406bc0d38c132ecc009f66394f15da6f97c97662e7d82af620ce174  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_92\config.json
+  e7e31bfbe33002c9c0ce38a2fe2bb46f9dcae87137a0bd2be566b26277906f4e  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_92\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_92\standard\labels_and_split.npz
+  14cd2d29ebac86a4aeab68998d3eb8b172060229307fe06da73cfdc2ae2fb38b  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_102\config.json
+  a8e5764e50c5eba3aff183a71450d6cf28523df0bff92a39ddc33a985db57d40  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_102\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_102\standard\labels_and_split.npz
+  e607c20496206af93eead4ee5564c65c83c0c1b8a84ea2fadca7048157e613a8  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_112\config.json
+  7083c8fe7fe3da85fba89fc57cef33daadcee7e00684bbcec5d2615e923ffca4  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_112\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_112\standard\labels_and_split.npz
+  881402372f65d3b7c861733a22bf4d8d07f39da354bbf5a1ef0012ac55a6b305  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_122\config.json
+  365c8a84add0b1041c7012af17ce38ba3dc3f37bf6e5e6ded3d163845ca2dc38  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_122\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_122\standard\labels_and_split.npz
+  673059cf4a014279bd8c2583466ac3929148c43c1126070bba52f1ead63a624c  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_132\config.json
+  7101d3b9681b7ace89802276fdafe48a1fbc4484b85fac05d8094f16dac74bf5  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_132\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_132\standard\labels_and_split.npz
+  8f5053135e1e68ac9a341546a9d03dc1ddfa381b869603354ba6e500663773c1  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_142\config.json
+  eb5bf12b70543edd7b57cb3fab53744473d19887987e538b1c96da3ff8bc4d30  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_142\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_142\standard\labels_and_split.npz
+  e164425ab94e2e223cf001d23b4e9a3ed53db515115befd9c3134eb94aad740c  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_152\config.json
+  4e23fa83098459b8f2ae95a3107162df69b0a8ce78cbda508feda8de64ed1b45  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_152\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_152\standard\labels_and_split.npz
+  24e9c12e144bdee703636825a8482169810611ae29ff7b88b29ecc34fa48a825  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_162\config.json
+  e2a159539d0f3959a977bcfda067414f73023e7fe39064e7560384b3ebd0b3c8  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_162\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_162\standard\labels_and_split.npz
+  87bb7f19b0737fd8e0a6c135dfb22be56b44cb0cc8693ddcb0c587d3f321abaa  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_92\config.json
+  cad95ee71963fd43c3df5a64f40c6a7bde680db3a037b2306e70956ecdfce056  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_92\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.5\seed_92\standard\labels_and_split.npz
+  d41926e56be0d941ce4c614d86a5b1fe5dfdf553edf003a099f09d2dc873d39a  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_102\config.json
+  c1ba785be07197fef02bc50ba725a86ec9a5d064950dd77dcd7cd495755592f2  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_102\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_102\standard\labels_and_split.npz
+  830733a870917066d22e75eea184af78fb61cc6dec1548f7d0bddba298cf507c  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_112\config.json
+  568606d9eef314e8d368a0fb5b2230f79237f88b8c92e2e1bd6d4ad672455ad5  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_112\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_112\standard\labels_and_split.npz
+  4613ef1d467e4c411f4b24448585a8e3ae124b5948f2c9247ccc822eb1c75ef3  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_122\config.json
+  402e15c297b454ef9e4d745459453af0cc715b2d4a46ed2e32b1f3cf556a3af0  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_122\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_122\standard\labels_and_split.npz
+  ceee4a0b3ad6798c00d9d69f1edbf4e8f3849b77bb06d530204a45f3d57b6ed2  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_132\config.json
+  6921fd8ecd627a979a42ceef5f713107e6b93568a3ff4e0796467eba48615eac  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_132\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_132\standard\labels_and_split.npz
+  43d087b3005a3bb40e1cd3f05a1aea1f0bb40b8ca69374432194000b3f5333e0  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_142\config.json
+  e665069a9c1c992917a1bdd843fc435157fbb89ce8c731d0423b54f61704b0b8  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_142\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_142\standard\labels_and_split.npz
+  c5c2e210c0bdcab00fde0f3ff9176e44140960837ad1c09f23e94b1034f01ea6  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_152\config.json
+  c46c02a26cdbe1301259c24a7990ab293c2c62a355a7bad3045e17d2edcc28ed  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_152\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_152\standard\labels_and_split.npz
+  962b5728e96f2f38e9c8b431805066bfd86bb4946ef5b6b491852987b4eaa306  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_162\config.json
+  b15577834cd0dbfebfcdc7e7c02c8fec5acf083b7fbb0bac698ed7cf90cd3304  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_162\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_162\standard\labels_and_split.npz
+  ba36b8acad6d2cfb47758a799239fdea6ee5b8f1b22d18d020163f1335d23f46  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_92\config.json
+  f323d788b2bb5f0ee6d4a46350d6c82f893a4ffaa0299e8b9471812cc09ef042  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_92\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a1\seed_92\standard\labels_and_split.npz
+  3b935c90bf937bdfd24f488c44142f353e217d4ae99af9da0fcac9776672e762  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_102\config.json
+  db62bae130767863c1b1754a257d569caf95b59687035e6755440a3d3a722fd9  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_102\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_102\standard\labels_and_split.npz
+  da7b1637f1e6dbb7949a6bb820112a62b7bc2796f2cac71f27cce4ad10405b57  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_112\config.json
+  8c67b4cce7390061bd317f875f5c70c3d3ac5cbad8f19ebdae5977432eb941ca  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_112\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_112\standard\labels_and_split.npz
+  6e8ce6bf2765c48a0ee2b58925bcb43ea2d93cf91e22f561ec0bd69fc8807ac4  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_122\config.json
+  526ae97f9efeec727ef2e501a7ab465d5c29bf93fd878a66684357f10597e067  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_122\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_122\standard\labels_and_split.npz
+  11f118bc29811279f3e6535aa3506e023ed5466c910a2422220b5bd09ed19551  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_132\config.json
+  e493f12ea8483dbef3b181a575eb1ff907ebe822673c874a10ffc142192b9179  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_132\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_132\standard\labels_and_split.npz
+  01b2f9c659d896ffaf670b1f6e0b24e1f32adc431bb46cd3620519e9631014ea  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_142\config.json
+  5b90b40ddd0b921fa44820a9d9d95bd8a6f4d6688fa8f290efd8752d46b1ab45  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_142\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_142\standard\labels_and_split.npz
+  fc96d0eb44e331e772f4de769ec18a5906d8234a8505d43f7214449e0571a2c4  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_152\config.json
+  f996d65766c27291ae83916adafbc6f9c9f198c846df6ca59e58a22adecaaa93  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_152\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_152\standard\labels_and_split.npz
+  ea39c6e24273ff0a65540ef3a51f786029b8e36ab01efd3d95271b0fe6449055  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_162\config.json
+  c836f14f760ab54202350822472317f69b66aafa9d873f9748ce1c88c8ab3341  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_162\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_162\standard\labels_and_split.npz
+  c0d0573a7e6e52e087900a90d126ae5dc8203e3b6db0bc569eb1687fa856e8c3  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_92\config.json
+  b447f1497ae41aaaed7260731af2a662f2086b2b4bb69e0604c377e2cd6a825d  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_92\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_92\standard\labels_and_split.npz
+  dcd8422fd65ac8f93f62629a4b7dedd8f0df5fd8d271aa2ad78e0c5a349c2b22  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_102\config.json
+  2185cfd833797bf2913998341e6e4e03ccc7ef0227b9d66f0a9ab3fafeb5515f  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_102\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_102\standard\labels_and_split.npz
+  03e19b01d52516a84d417533b29d6b1458615fbf2365a7e072f02b1c53c30865  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_112\config.json
+  4065a51c8ba54a503feb10173e96c414d013038bbd1eb36fa128b8392df276d4  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_112\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_112\standard\labels_and_split.npz
+  26c040d9c5f8aec3b8e469d70269412d30cef8e536701908b28dcc56d2227646  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_122\config.json
+  71f844db05b704635d626fa1defd1b578e0d8d051f83fedb22704454f8a163ca  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_122\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_122\standard\labels_and_split.npz
+  8532733aaa08a299e747f054de65f2e81605f104f7c7a5ec3cff7c79e9cd0045  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_132\config.json
+  a96358d37c05d6dbaaa3d9bea950b4a51eb6bf31995d467be38933f8efa1afa4  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_132\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_132\standard\labels_and_split.npz
+  408dbdafc9f683dd78fc190e8f5fa14cb3499234172b7b209e1b3478d94679c4  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_142\config.json
+  1c5df2aff81860d5ada7eab016fac7491a32064d6dcaa95d7c77853bdf17da1c  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_142\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_142\standard\labels_and_split.npz
+  43c6a327a900ac8c7540b6f20d17a00a902d996e498442559534fd87c2e9713b  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_152\config.json
+  9882eca1827dcf135cd94b5d6c7d0eb3746ad071345fa11f90d0ddba809a071b  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_152\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_152\standard\labels_and_split.npz
+  aeb234fea9f0414e3c8069d98b5a3e552c72364bd7bf8b7f07ade9cdc7d075ec  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_162\config.json
+  da039b66acceb427c824f52bb4affd2503657a85370347c75f82d0a8d83fde9e  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_162\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_162\standard\labels_and_split.npz
+  c02885a9adfd55b623521c6c53d76fba5637095eed98c1b40f5b8f9842e6b90e  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_92\config.json
+  6f5641e129d73058d4bf0ade5e7dfb08d78a3687dd67f89e38b9a2da13e0d9e1  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_92\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.5\seed_92\standard\labels_and_split.npz
+  5e57838288bd29774e6b97f7ab734ca3e01d4fa6a9dc7a7d5de7dc26d834b319  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_102\config.json
+  c94c72b81a3ac14ff54b2a51740267f3342f5a62c559a2bc07d840f95dd2a3b7  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_102\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_102\standard\labels_and_split.npz
+  e751a1fb8d7a2dbeed71936afaf80aa6141a2bcd61eabcb5bd8fc64d35f418e4  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_112\config.json
+  7701f2bced23ef9168535ff19888c78c01bcf761db60c4b08838b38b583daf1d  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_112\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_112\standard\labels_and_split.npz
+  4d28b41154da894f049d223709970fc064ab4194ae7c85617b94eaee8e3254e0  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_122\config.json
+  d0799242df56a50d36dc2796740077d6a0ac65815265b8a645eb1b0c6432cec3  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_122\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_122\standard\labels_and_split.npz
+  67907d00197bc7eb406a25c3c3440b551992b0b0eb3880cf74c6509206ceaea8  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_132\config.json
+  ea7a17918635e2dedcd1ea1ee28db7a03e7ef3fe7a51058ff91309983011c4a2  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_132\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_132\standard\labels_and_split.npz
+  94b63117c8f7619cc075303f59baa5fb74b0375ddc626a0b6adb306aff2ad34c  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_142\config.json
+  0b07e2c43bc3d24399698943a5c40bf8e8830bafc18b76a8dfcab0083f5d4fda  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_142\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_142\standard\labels_and_split.npz
+  685f07e56a12bb614bd8599f0818c19817f6c24d12271e1c5e728b37916dbd23  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_152\config.json
+  15518746e193f4532531e532a7c3b3b86f7cc5aec84d5828fc6a1ff50097633e  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_152\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_152\standard\labels_and_split.npz
+  1c36119050bcd3e8edd9ebb41934c49a2825d13bcd9070a5e840b8a54fe1dfec  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_162\config.json
+  6d2f3ad60f06bcd2f687a0b79ee79cf22d7ee2d7585627359b9d53ee652615cf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_162\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_162\standard\labels_and_split.npz
+  e7a56e38b01a2e49ac8a9226eb08490eb7c7bcd1a81baaad9f0a1e54734b9049  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_92\config.json
+  642e9375a6f1bb1039d2a90ef18ca2670767536f99cf7e1228d80776656c46a4  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_92\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a1\seed_92\standard\labels_and_split.npz

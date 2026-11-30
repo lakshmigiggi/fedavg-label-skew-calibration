@@ -1,0 +1,996 @@
+{
+ "checks_total": 288,
+ "checks_failed": 0,
+ "checks": [
+  "PASS: alpha=0.2 seed=92: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=0.2 seed=92: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=0.2 seed=92: partition sha256 matches",
+  "PASS: alpha=0.2 seed=92: n_k == config client_sizes",
+  "PASS: alpha=0.2 seed=92: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=0.2 seed=92: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=0.2 seed=92: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=0.2 seed=92: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=0.2 seed=92: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 9.7e-17)",
+  "PASS: alpha=0.2 seed=92: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=0.2 seed=92: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=0.2 seed=92: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.064801 vs -0.064801)",
+  "PASS: alpha=0.2 seed=102: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=0.2 seed=102: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=0.2 seed=102: partition sha256 matches",
+  "PASS: alpha=0.2 seed=102: n_k == config client_sizes",
+  "PASS: alpha=0.2 seed=102: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=0.2 seed=102: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=0.2 seed=102: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=0.2 seed=102: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=0.2 seed=102: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 9.7e-17)",
+  "PASS: alpha=0.2 seed=102: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=0.2 seed=102: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=0.2 seed=102: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.094762 vs -0.094762)",
+  "PASS: alpha=0.2 seed=112: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=0.2 seed=112: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=0.2 seed=112: partition sha256 matches",
+  "PASS: alpha=0.2 seed=112: n_k == config client_sizes",
+  "PASS: alpha=0.2 seed=112: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=0.2 seed=112: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=0.2 seed=112: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=0.2 seed=112: logged pcj_delta == recomputed delta_j in every round (max diff 5.6e-17)",
+  "PASS: alpha=0.2 seed=112: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 9.0e-17)",
+  "PASS: alpha=0.2 seed=112: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=0.2 seed=112: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=0.2 seed=112: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.034190 vs -0.034190)",
+  "PASS: alpha=0.2 seed=122: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=0.2 seed=122: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=0.2 seed=122: partition sha256 matches",
+  "PASS: alpha=0.2 seed=122: n_k == config client_sizes",
+  "PASS: alpha=0.2 seed=122: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=0.2 seed=122: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=0.2 seed=122: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=0.2 seed=122: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=0.2 seed=122: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 8.3e-17)",
+  "PASS: alpha=0.2 seed=122: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=0.2 seed=122: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=0.2 seed=122: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.079134 vs -0.079134)",
+  "PASS: alpha=0.2 seed=132: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=0.2 seed=132: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=0.2 seed=132: partition sha256 matches",
+  "PASS: alpha=0.2 seed=132: n_k == config client_sizes",
+  "PASS: alpha=0.2 seed=132: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=0.2 seed=132: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=0.2 seed=132: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=0.2 seed=132: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=0.2 seed=132: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 6.9e-17)",
+  "PASS: alpha=0.2 seed=132: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=0.2 seed=132: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=0.2 seed=132: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.038731 vs -0.038731)",
+  "PASS: alpha=0.2 seed=142: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=0.2 seed=142: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=0.2 seed=142: partition sha256 matches",
+  "PASS: alpha=0.2 seed=142: n_k == config client_sizes",
+  "PASS: alpha=0.2 seed=142: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=0.2 seed=142: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=0.2 seed=142: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=0.2 seed=142: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=0.2 seed=142: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 8.3e-17)",
+  "PASS: alpha=0.2 seed=142: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=0.2 seed=142: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=0.2 seed=142: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.082664 vs -0.082664)",
+  "PASS: alpha=0.2 seed=152: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=0.2 seed=152: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=0.2 seed=152: partition sha256 matches",
+  "PASS: alpha=0.2 seed=152: n_k == config client_sizes",
+  "PASS: alpha=0.2 seed=152: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=0.2 seed=152: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=0.2 seed=152: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=0.2 seed=152: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=0.2 seed=152: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 8.3e-17)",
+  "PASS: alpha=0.2 seed=152: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=0.2 seed=152: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=0.2 seed=152: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.057690 vs -0.057690)",
+  "PASS: alpha=0.2 seed=162: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=0.2 seed=162: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=0.2 seed=162: partition sha256 matches",
+  "PASS: alpha=0.2 seed=162: n_k == config client_sizes",
+  "PASS: alpha=0.2 seed=162: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=0.2 seed=162: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=0.2 seed=162: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=0.2 seed=162: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=0.2 seed=162: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 9.7e-17)",
+  "PASS: alpha=0.2 seed=162: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=0.2 seed=162: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=0.2 seed=162: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.078596 vs -0.078596)",
+  "PASS: alpha=0.5 seed=92: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=0.5 seed=92: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=0.5 seed=92: partition sha256 matches",
+  "PASS: alpha=0.5 seed=92: n_k == config client_sizes",
+  "PASS: alpha=0.5 seed=92: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=0.5 seed=92: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=0.5 seed=92: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=0.5 seed=92: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=0.5 seed=92: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 9.7e-17)",
+  "PASS: alpha=0.5 seed=92: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=0.5 seed=92: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=0.5 seed=92: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.080989 vs -0.080989)",
+  "PASS: alpha=0.5 seed=102: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=0.5 seed=102: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=0.5 seed=102: partition sha256 matches",
+  "PASS: alpha=0.5 seed=102: n_k == config client_sizes",
+  "PASS: alpha=0.5 seed=102: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=0.5 seed=102: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=0.5 seed=102: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=0.5 seed=102: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=0.5 seed=102: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 9.0e-17)",
+  "PASS: alpha=0.5 seed=102: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=0.5 seed=102: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=0.5 seed=102: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.055458 vs -0.055458)",
+  "PASS: alpha=0.5 seed=112: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=0.5 seed=112: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=0.5 seed=112: partition sha256 matches",
+  "PASS: alpha=0.5 seed=112: n_k == config client_sizes",
+  "PASS: alpha=0.5 seed=112: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=0.5 seed=112: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=0.5 seed=112: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=0.5 seed=112: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=0.5 seed=112: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 9.0e-17)",
+  "PASS: alpha=0.5 seed=112: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=0.5 seed=112: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=0.5 seed=112: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.032609 vs -0.032609)",
+  "PASS: alpha=0.5 seed=122: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=0.5 seed=122: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=0.5 seed=122: partition sha256 matches",
+  "PASS: alpha=0.5 seed=122: n_k == config client_sizes",
+  "PASS: alpha=0.5 seed=122: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=0.5 seed=122: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=0.5 seed=122: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=0.5 seed=122: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=0.5 seed=122: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 9.4e-17)",
+  "PASS: alpha=0.5 seed=122: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=0.5 seed=122: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=0.5 seed=122: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.027050 vs -0.027050)",
+  "PASS: alpha=0.5 seed=132: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=0.5 seed=132: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=0.5 seed=132: partition sha256 matches",
+  "PASS: alpha=0.5 seed=132: n_k == config client_sizes",
+  "PASS: alpha=0.5 seed=132: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=0.5 seed=132: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=0.5 seed=132: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=0.5 seed=132: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=0.5 seed=132: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 6.9e-17)",
+  "PASS: alpha=0.5 seed=132: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=0.5 seed=132: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=0.5 seed=132: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.057026 vs -0.057026)",
+  "PASS: alpha=0.5 seed=142: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=0.5 seed=142: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=0.5 seed=142: partition sha256 matches",
+  "PASS: alpha=0.5 seed=142: n_k == config client_sizes",
+  "PASS: alpha=0.5 seed=142: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=0.5 seed=142: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=0.5 seed=142: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=0.5 seed=142: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=0.5 seed=142: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 9.0e-17)",
+  "PASS: alpha=0.5 seed=142: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=0.5 seed=142: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=0.5 seed=142: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.016274 vs -0.016274)",
+  "PASS: alpha=0.5 seed=152: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=0.5 seed=152: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=0.5 seed=152: partition sha256 matches",
+  "PASS: alpha=0.5 seed=152: n_k == config client_sizes",
+  "PASS: alpha=0.5 seed=152: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=0.5 seed=152: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=0.5 seed=152: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=0.5 seed=152: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=0.5 seed=152: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 8.7e-17)",
+  "PASS: alpha=0.5 seed=152: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=0.5 seed=152: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=0.5 seed=152: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.025856 vs -0.025856)",
+  "PASS: alpha=0.5 seed=162: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=0.5 seed=162: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=0.5 seed=162: partition sha256 matches",
+  "PASS: alpha=0.5 seed=162: n_k == config client_sizes",
+  "PASS: alpha=0.5 seed=162: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=0.5 seed=162: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=0.5 seed=162: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=0.5 seed=162: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=0.5 seed=162: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 9.7e-17)",
+  "PASS: alpha=0.5 seed=162: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=0.5 seed=162: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=0.5 seed=162: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.073019 vs -0.073019)",
+  "PASS: alpha=1.0 seed=92: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=1.0 seed=92: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=1.0 seed=92: partition sha256 matches",
+  "PASS: alpha=1.0 seed=92: n_k == config client_sizes",
+  "PASS: alpha=1.0 seed=92: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=1.0 seed=92: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=1.0 seed=92: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=1.0 seed=92: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=1.0 seed=92: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 9.7e-17)",
+  "PASS: alpha=1.0 seed=92: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=1.0 seed=92: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=1.0 seed=92: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.019811 vs -0.019811)",
+  "PASS: alpha=1.0 seed=102: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=1.0 seed=102: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=1.0 seed=102: partition sha256 matches",
+  "PASS: alpha=1.0 seed=102: n_k == config client_sizes",
+  "PASS: alpha=1.0 seed=102: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=1.0 seed=102: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=1.0 seed=102: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=1.0 seed=102: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=1.0 seed=102: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 9.9e-17)",
+  "PASS: alpha=1.0 seed=102: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=1.0 seed=102: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=1.0 seed=102: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.015517 vs -0.015517)",
+  "PASS: alpha=1.0 seed=112: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=1.0 seed=112: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=1.0 seed=112: partition sha256 matches",
+  "PASS: alpha=1.0 seed=112: n_k == config client_sizes",
+  "PASS: alpha=1.0 seed=112: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=1.0 seed=112: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=1.0 seed=112: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=1.0 seed=112: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=1.0 seed=112: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 9.7e-17)",
+  "PASS: alpha=1.0 seed=112: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=1.0 seed=112: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=1.0 seed=112: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.058960 vs -0.058960)",
+  "PASS: alpha=1.0 seed=122: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=1.0 seed=122: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=1.0 seed=122: partition sha256 matches",
+  "PASS: alpha=1.0 seed=122: n_k == config client_sizes",
+  "PASS: alpha=1.0 seed=122: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=1.0 seed=122: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=1.0 seed=122: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=1.0 seed=122: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=1.0 seed=122: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 8.3e-17)",
+  "PASS: alpha=1.0 seed=122: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=1.0 seed=122: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=1.0 seed=122: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.044659 vs -0.044659)",
+  "PASS: alpha=1.0 seed=132: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=1.0 seed=132: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=1.0 seed=132: partition sha256 matches",
+  "PASS: alpha=1.0 seed=132: n_k == config client_sizes",
+  "PASS: alpha=1.0 seed=132: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=1.0 seed=132: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=1.0 seed=132: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=1.0 seed=132: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=1.0 seed=132: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 9.4e-17)",
+  "PASS: alpha=1.0 seed=132: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=1.0 seed=132: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=1.0 seed=132: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.025687 vs -0.025687)",
+  "PASS: alpha=1.0 seed=142: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=1.0 seed=142: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=1.0 seed=142: partition sha256 matches",
+  "PASS: alpha=1.0 seed=142: n_k == config client_sizes",
+  "PASS: alpha=1.0 seed=142: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=1.0 seed=142: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=1.0 seed=142: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=1.0 seed=142: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=1.0 seed=142: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 9.2e-17)",
+  "PASS: alpha=1.0 seed=142: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=1.0 seed=142: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=1.0 seed=142: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.020034 vs -0.020034)",
+  "PASS: alpha=1.0 seed=152: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=1.0 seed=152: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=1.0 seed=152: partition sha256 matches",
+  "PASS: alpha=1.0 seed=152: n_k == config client_sizes",
+  "PASS: alpha=1.0 seed=152: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=1.0 seed=152: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=1.0 seed=152: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=1.0 seed=152: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=1.0 seed=152: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 9.0e-17)",
+  "PASS: alpha=1.0 seed=152: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=1.0 seed=152: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=1.0 seed=152: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.059743 vs -0.059743)",
+  "PASS: alpha=1.0 seed=162: config is v8 control, no schedule, s=1, no count drift, heldout EVAL",
+  "PASS: alpha=1.0 seed=162: data sha256 matches brfss_processed.npz",
+  "PASS: alpha=1.0 seed=162: partition sha256 matches",
+  "PASS: alpha=1.0 seed=162: n_k == config client_sizes",
+  "PASS: alpha=1.0 seed=162: p_k == config client_positive_rate (float32 tol 1e-6)",
+  "PASS: alpha=1.0 seed=162: n_k, p_k == client_round_stats.csv",
+  "PASS: alpha=1.0 seed=162: 20 pre-outage rounds, all 10 clients present in all 60 rounds",
+  "PASS: alpha=1.0 seed=162: logged pcj_delta == recomputed delta_j in every round (max diff 0.0e+00)",
+  "PASS: alpha=1.0 seed=162: recomputed per-round CITL == round_calibration.csv eval_citl (max diff 9.0e-17)",
+  "PASS: alpha=1.0 seed=162: recomputed j-corrected EVAL mean == logged pcj_mean_pred",
+  "PASS: alpha=1.0 seed=162: EVAL prevalence matches labels_and_split",
+  "PASS: alpha=1.0 seed=162: CITL rounds 1-20 reproduces GR12 abs_citl_control PRE (-0.045387 vs -0.045387)"
+ ],
+ "missing": [],
+ "agreement_logodds": {
+  "slope_delta_req_on_delta_j": 0.8444780754562637,
+  "intercept": 0.03670072637705235,
+  "r2": 0.8848086226023844,
+  "mean_ratio_delta_req_over_delta_j": 0.9087137906005305,
+  "n_cells_ratio_in_0.5_to_1.5": 24,
+  "n_cells_citl_after_j_closer_to_0": 24,
+  "n_cells_j_overcorrects_to_positive": 17,
+  "max_abs_lin_vs_exact_prob_transform": 0.04697977369380296
+ },
+ "inputs_sha256": [
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_validation\\brfss_processed.npz",
+   "188cb127d2eab5328a354d2f287cb048595773f066fe4e99546548ed7bb4e341"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\run_fedavg_control_v8.py",
+   "67b9250980fa9a9aebb0a9ebe72b283bde9685d9b6ff23252b88b7a1419a58e9"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\gr12_absolute_calibration_2026-11-01\\out\\absolute_citl_auroc_summary.csv",
+   "14578008a2b1c1cec752f27df0d04a080d7a99018ed6b9aa5f50f97ba84b3767"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_92\\config.json",
+   "e5758967a406bc0d38c132ecc009f66394f15da6f97c97662e7d82af620ce174"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_92\\standard\\history.csv",
+   "e7e31bfbe33002c9c0ce38a2fe2bb46f9dcae87137a0bd2be566b26277906f4e"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_92\\standard\\round_calibration.csv",
+   "a8c77eb914193c6a6a7fbf8c4277ea1d4aa00b015e3682eefd3545cc0be53de0"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_92\\standard\\client_round_stats.csv",
+   "08c21b4666f1e001e5916f5641d45a3c6f514c3a7d74e23324c40a8b2c2148a2"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_92\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_92\\standard\\round_probs.npz",
+   "52951f17e295ab5a038ccec67bf46bdd3f6fb0872ec8ee5e7afddf82f44a3afc"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a0.2\\brfss_client_partitions_seed92.npz",
+   "47b5af1e897c639f35ef3ed73c8092db4e2f8d1115f2a1e7a5400623977d01a5"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_102\\config.json",
+   "0063fd164f72cf949ca5d29537ef8fbcea480db46abd9858ea34193b01359fa0"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_102\\standard\\history.csv",
+   "50806f6054e387ed7d23732d6b53278fcbaae7387b94d159fe50af27ff78dedf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_102\\standard\\round_calibration.csv",
+   "f4fc1a5ae5ad88a65a320ccc91240217372e52780fc1c854ce9ceb789f78e116"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_102\\standard\\client_round_stats.csv",
+   "05afed9c3bd4257c68480dccafff96df1f72ae5c59fc18040b7bcb36b8aa9388"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_102\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_102\\standard\\round_probs.npz",
+   "557767f41d9a81761c78ca76b97943dc97415d3abe83d666c98aa3b9fa180185"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a0.2\\brfss_client_partitions_seed102.npz",
+   "1b1ddf3912ff8e2ab4347470417190e82a62dde67591256254f538d242d9e27d"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_112\\config.json",
+   "ef99f2d364a91a74be3a1ce6d67a0247ae57cefa1224b7cdd1acd8f5ba74fe3e"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_112\\standard\\history.csv",
+   "84d90a0b008b638c8bc38fddbdff4b1e3945562420f339dcfefe9377199f3827"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_112\\standard\\round_calibration.csv",
+   "4424b1759ba32eff17adb2fb137667e555314cf7504afda919a80654764eba02"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_112\\standard\\client_round_stats.csv",
+   "b798c1e95d43fcd0ca3dd561e349ead29069ef13cc74081c2180ac3b3e2e6ea3"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_112\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_112\\standard\\round_probs.npz",
+   "4e52a49852cc85b1658f33ba49a950592aef3b7fef447243e2c9c9176ae521d0"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a0.2\\brfss_client_partitions_seed112.npz",
+   "52883e7cbe0f74a2fb9e3a3a76b12ccbee16d6745ac1b7300c9aa8c66a9c841f"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_122\\config.json",
+   "97b279efc3c2abd06a2044d8cb57a2ed26dfb4d1fd35eb5c0d36c8b15ebb70bf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_122\\standard\\history.csv",
+   "71b9749e013210e8f27fb9ac6ca5824f7b4736242cf45f7d2a8ed9cc2a19014c"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_122\\standard\\round_calibration.csv",
+   "38d4e979133227e30226c4c6b21b64aaa877561de16370c58169cfc76ab20826"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_122\\standard\\client_round_stats.csv",
+   "fd187cc7364d1962ce077f284c0f5c88366011d07b9d9096eb1008b0db1cc0eb"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_122\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_122\\standard\\round_probs.npz",
+   "4e53bad9c8c0168c9ccb46d4d600d4d0b9d8ceb27890ea60d75d1af61703ad2a"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a0.2\\brfss_client_partitions_seed122.npz",
+   "9a03f29b18f656b3ecdef5b9c019e58ca271e78feb3e70813656690963245612"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_132\\config.json",
+   "df28ac80c22e2ca3fd3393da10b37b6009fbad10f4d1842d2882cfd1d9fbba36"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_132\\standard\\history.csv",
+   "94fa8a765f1f8fb9484e2cf96c0b41e1a47a3bac6465e57f34cefa6191095ce1"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_132\\standard\\round_calibration.csv",
+   "7ba7018a677db22d7661e6581e272edbb85d155fb89aded1c6dc22e6e02453f2"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_132\\standard\\client_round_stats.csv",
+   "3b76b70f912e0200eb0bd7ceb2aa5e3d49580d78919a7bfb1e5afcfddbd76376"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_132\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_132\\standard\\round_probs.npz",
+   "b999b83c284a16f0598c6cd9f80fa8685eb62ee53cd89a890059eb3a2c1308e2"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a0.2\\brfss_client_partitions_seed132.npz",
+   "083140f8572cf877edf000a49e2fb29fab0dbfe071e4b42db3cdc1562f05af44"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_142\\config.json",
+   "337c6e339ff713a050a26491ab4186942e5aca6a7e5c357420d8a43a96cdf2e2"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_142\\standard\\history.csv",
+   "af72ffc19a8eacb9e5d545bcd427ed809f15ab8a408d3a780eb2e499d569333b"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_142\\standard\\round_calibration.csv",
+   "e34af4a83014fd76dc6475ff6092b2f465a2dd06bf4e14eb50b1775e26e629b5"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_142\\standard\\client_round_stats.csv",
+   "f5e2e8ca683dd3fa93dbcc259768f665a7e07b029758e4126ca5b953149a17f2"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_142\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_142\\standard\\round_probs.npz",
+   "c0099cefe95570acb1f6a871d75b0abc24b0515897b5325fc9ec0f3c6416bcb5"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a0.2\\brfss_client_partitions_seed142.npz",
+   "63cba399905c0b3bc35c96cea03d5f5de2f6f315a715b8351669300afae72de3"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_152\\config.json",
+   "464793b80ad736a45bca074e712687b0ba36740d94e6666ace71960172c3c1dc"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_152\\standard\\history.csv",
+   "9c26c71a967e9c91977866d9f396557611b88aec8543a6fbc503e74e3b6017f6"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_152\\standard\\round_calibration.csv",
+   "4459194fccec81dbbab6683f0c3c12d56d3ef45e3488c779dfcf41a3e0aa0b87"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_152\\standard\\client_round_stats.csv",
+   "1a506945b7edbafd8d8eb6a7f3ce73464b868dd0717b7fa7b63dc80b8494e386"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_152\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_152\\standard\\round_probs.npz",
+   "0b3c80f1328655040c3b1bb8f4964e34ee781bf12b8d2d6b9edcf93703f3da0f"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a0.2\\brfss_client_partitions_seed152.npz",
+   "d58ea1c525b2847d1d3eeebc98c0081321682cd86ad488654ad0de85f50a4658"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_162\\config.json",
+   "ec7b68e043fd0938e762f7fab342980c6de98d6cc563d049907eba2fb18864d1"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_162\\standard\\history.csv",
+   "9763532e0561d067a2c0558cd13087545f643b3961a76583b66b1d1a2bc6573e"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_162\\standard\\round_calibration.csv",
+   "79cee1c622f667b582a46ecb1fa6d314977183124c28dcd44cc54b9a296c8dc4"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_162\\standard\\client_round_stats.csv",
+   "478c8f66f902faf8521069fd5555576e1306ab7de50b38ffdb3e215ffc11a057"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_162\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_162\\standard\\round_probs.npz",
+   "8e04d7cf4f54f2db4dd4c37671e8cbcd8a14ca76281cc287b6ee3fc683a6ab32"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a0.2\\brfss_client_partitions_seed162.npz",
+   "2c3e96e1f37ed928a9b3c8ec6fc106663d021fb41e3d25cbd4cd7c952c09c9dc"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_92\\config.json",
+   "87bb7f19b0737fd8e0a6c135dfb22be56b44cb0cc8693ddcb0c587d3f321abaa"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_92\\standard\\history.csv",
+   "cad95ee71963fd43c3df5a64f40c6a7bde680db3a037b2306e70956ecdfce056"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_92\\standard\\round_calibration.csv",
+   "95c821bc82f7833c1a66cf50d2a37562fd80aa6fbd6fb4f708fa243526ece501"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_92\\standard\\client_round_stats.csv",
+   "d404e44b46ceef898b1979a0163d73d61913cdc472e8f8bae0d6e051a1d13403"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_92\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_92\\standard\\round_probs.npz",
+   "5b700ca73768b56b79e390ea71b83d3baf81a45dd299d6ae344e7b1f77e8110a"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a0.5\\brfss_client_partitions_seed92.npz",
+   "ced039903dcec34f08bda58225df398a31c3bbf54ebbfecd70ae101835544cc4"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_102\\config.json",
+   "14cd2d29ebac86a4aeab68998d3eb8b172060229307fe06da73cfdc2ae2fb38b"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_102\\standard\\history.csv",
+   "a8e5764e50c5eba3aff183a71450d6cf28523df0bff92a39ddc33a985db57d40"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_102\\standard\\round_calibration.csv",
+   "d18535ef0091f40591a080d13344bc14e1caf7960b2a7f16cd11b803b21665ac"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_102\\standard\\client_round_stats.csv",
+   "db585f1541ec73cf95de8d9d06f8c8936a015ccf7ba28470c6793e4d851240e8"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_102\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_102\\standard\\round_probs.npz",
+   "97ba7d7717a259515145457a87dfa262384fa7929e48ce1ebd8d7f301124a3a1"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a0.5\\brfss_client_partitions_seed102.npz",
+   "2d31f7efa20f47a5a0a3e29d84838a3e7f48d8c7287e56837ba965cd041542a9"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_112\\config.json",
+   "e607c20496206af93eead4ee5564c65c83c0c1b8a84ea2fadca7048157e613a8"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_112\\standard\\history.csv",
+   "7083c8fe7fe3da85fba89fc57cef33daadcee7e00684bbcec5d2615e923ffca4"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_112\\standard\\round_calibration.csv",
+   "e7c6434611fcd822144fde6db8c2780f65a49b8d243becb37cb0ec4c513c02c8"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_112\\standard\\client_round_stats.csv",
+   "9bb6963a3be7e5b9e4cdf7aa990e63578c924f69c7f0800a6611d125be067f80"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_112\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_112\\standard\\round_probs.npz",
+   "ec2848ff65baaef8fffc993631023a171a1f7ddd439c16a6081f50148cc9a133"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a0.5\\brfss_client_partitions_seed112.npz",
+   "f4b000e649cac22357708a28e2a776414b9a703ad7830bc16e1f2882a2e3c898"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_122\\config.json",
+   "881402372f65d3b7c861733a22bf4d8d07f39da354bbf5a1ef0012ac55a6b305"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_122\\standard\\history.csv",
+   "365c8a84add0b1041c7012af17ce38ba3dc3f37bf6e5e6ded3d163845ca2dc38"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_122\\standard\\round_calibration.csv",
+   "eb57db57e1cc51f958fa6cbcdc2862c9c2cd3e3bd31ab61d531b51f05e3f8fff"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_122\\standard\\client_round_stats.csv",
+   "b778f3981663a5ee7c197b1ba7fbc901babb08e83dec50b07ebc29bf93472a1b"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_122\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_122\\standard\\round_probs.npz",
+   "3fcc9ecce57f9766b8226bb460d97faf19ee59c35f9d85c0ccda57337c5d94d4"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a0.5\\brfss_client_partitions_seed122.npz",
+   "2fe59cff725e067a292d919f00bb22de5d5ac0765fb2401c8fd7b015b9c42921"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_132\\config.json",
+   "673059cf4a014279bd8c2583466ac3929148c43c1126070bba52f1ead63a624c"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_132\\standard\\history.csv",
+   "7101d3b9681b7ace89802276fdafe48a1fbc4484b85fac05d8094f16dac74bf5"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_132\\standard\\round_calibration.csv",
+   "e0f000ec22d8fcd721d937208b7f8f328eff033df113b590181efa2a7adff9d6"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_132\\standard\\client_round_stats.csv",
+   "0b049c8fb7e860ef82015cfaf45b6d09ebc7fadd651d60be243dd8825da55f9f"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_132\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_132\\standard\\round_probs.npz",
+   "911d3a525b4bc2029f9f9695396a972eefc4046e91b01b4acd4e7d3b9fa99339"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a0.5\\brfss_client_partitions_seed132.npz",
+   "e95e803ab81ab74aafc7786721f6656fda60d992054e9cacf07c384fe08314ef"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_142\\config.json",
+   "8f5053135e1e68ac9a341546a9d03dc1ddfa381b869603354ba6e500663773c1"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_142\\standard\\history.csv",
+   "eb5bf12b70543edd7b57cb3fab53744473d19887987e538b1c96da3ff8bc4d30"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_142\\standard\\round_calibration.csv",
+   "6160f6a46e1117a62e76dc8f2846ac4941b40968b20211e134f2dfa58fed77d3"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_142\\standard\\client_round_stats.csv",
+   "6588ed4cf240d9160484a257d440a2558c916c08dbaba35bba7a8f72c143e5b0"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_142\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_142\\standard\\round_probs.npz",
+   "8511dd8bd340d44af050e33431bec90e4f45aa84f2f5008620efabdebb761942"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a0.5\\brfss_client_partitions_seed142.npz",
+   "c7b62edf71889e01c9600de70c1ac7bcbdbc8dd4824c5587590ae1361e848938"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_152\\config.json",
+   "e164425ab94e2e223cf001d23b4e9a3ed53db515115befd9c3134eb94aad740c"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_152\\standard\\history.csv",
+   "4e23fa83098459b8f2ae95a3107162df69b0a8ce78cbda508feda8de64ed1b45"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_152\\standard\\round_calibration.csv",
+   "a7d3ba5919b554331e6d0615c80b0c81ce5d8dcfba925618f9dd9bd5e363f2a1"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_152\\standard\\client_round_stats.csv",
+   "dad88bd4dda520df920064491133e5d7af0ef9281013f2de6f97a4ddd06b2866"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_152\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_152\\standard\\round_probs.npz",
+   "1dcc4e50ddba9183fbdbb4629305f9fc43d39a2d02da72d382edcb05613bb1cf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a0.5\\brfss_client_partitions_seed152.npz",
+   "856a58e9d0e36b6671d39f16d238e00d9aa0ec273bc1c363661a66249b2661eb"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_162\\config.json",
+   "24e9c12e144bdee703636825a8482169810611ae29ff7b88b29ecc34fa48a825"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_162\\standard\\history.csv",
+   "e2a159539d0f3959a977bcfda067414f73023e7fe39064e7560384b3ebd0b3c8"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_162\\standard\\round_calibration.csv",
+   "d2828728f4321d34238348e15275ef8ca8dce093dfc546332ae12240bebbc78f"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_162\\standard\\client_round_stats.csv",
+   "173bc55633c8fb76708857847779be6b6b33c707b4450e209b458adb016c3597"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_162\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_162\\standard\\round_probs.npz",
+   "3c25709488285a9ad3560d6f208454ce7c831b62c68f1b82b0c5e1dc93260d97"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a0.5\\brfss_client_partitions_seed162.npz",
+   "5e09be459c5b7020b88a4e281319d7a0bba93982a1fc16180181339a8f89d148"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_92\\config.json",
+   "ba36b8acad6d2cfb47758a799239fdea6ee5b8f1b22d18d020163f1335d23f46"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_92\\standard\\history.csv",
+   "f323d788b2bb5f0ee6d4a46350d6c82f893a4ffaa0299e8b9471812cc09ef042"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_92\\standard\\round_calibration.csv",
+   "ecf1ec089fa94b64d598b6b36c18192d6c970ce8d5e02d7961c8ce21c6e6054b"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_92\\standard\\client_round_stats.csv",
+   "78f72bee161313f73f1311cbf8088014d5a3cb70f720364234d86789318dbbf4"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_92\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_92\\standard\\round_probs.npz",
+   "0312a35af3380c47ce8520d605fddf9bc5f2f6034d5881fd2afc87074f74c1e4"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a1\\brfss_client_partitions_seed92.npz",
+   "0a0573fd1bb725b8213fc4de25a77c43eee5b9f41d6c8856857137a6225761ec"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_102\\config.json",
+   "d41926e56be0d941ce4c614d86a5b1fe5dfdf553edf003a099f09d2dc873d39a"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_102\\standard\\history.csv",
+   "c1ba785be07197fef02bc50ba725a86ec9a5d064950dd77dcd7cd495755592f2"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_102\\standard\\round_calibration.csv",
+   "dedae54e06dd6a56e02bd63c45bcb1e463587b6d9269753084a34d7904226ef9"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_102\\standard\\client_round_stats.csv",
+   "e63da32f9ea5ba1b61d1a149d8b68dc3cc3232ce63100216b0cd27408381a2bf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_102\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_102\\standard\\round_probs.npz",
+   "42871d7abf5857b30bfecb0b8887b3eff9939532560364928fd30fffc408f7ac"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a1\\brfss_client_partitions_seed102.npz",
+   "3dc7a6be5a273aa325940cf7f93bc64718dd8e560dd11780e7f63226810214c4"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_112\\config.json",
+   "830733a870917066d22e75eea184af78fb61cc6dec1548f7d0bddba298cf507c"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_112\\standard\\history.csv",
+   "568606d9eef314e8d368a0fb5b2230f79237f88b8c92e2e1bd6d4ad672455ad5"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_112\\standard\\round_calibration.csv",
+   "7b0ca9127a1ca90662c641cce4e2928c5ba46ac51b7516e3ec7a7c5f9ea0c942"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_112\\standard\\client_round_stats.csv",
+   "73e4407c719c1df56b6effc2a5685a349012d6f11b8189ea1bbfef2df3b740d1"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_112\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_112\\standard\\round_probs.npz",
+   "b93e46386fbc98c69f1853c392b151efbba6148ba276a05a3e2536bf222aa4cb"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a1\\brfss_client_partitions_seed112.npz",
+   "9e293c35f0b0776394160641961c020cb5ce1f26528968dc7bffd4c1138eec06"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_122\\config.json",
+   "4613ef1d467e4c411f4b24448585a8e3ae124b5948f2c9247ccc822eb1c75ef3"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_122\\standard\\history.csv",
+   "402e15c297b454ef9e4d745459453af0cc715b2d4a46ed2e32b1f3cf556a3af0"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_122\\standard\\round_calibration.csv",
+   "ad27ac0f964f4152cb67c0d822ca1eb115de951d35c936769a4bb4978c960bd9"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_122\\standard\\client_round_stats.csv",
+   "143b7561e9608397caed2f0e2876e6e49d97433a7bcc3e19c5140cfda7921cac"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_122\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_122\\standard\\round_probs.npz",
+   "9934842faff89e7a7827701a80b88665bcb484a0e95afaa80dce5abf8a16b5ba"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a1\\brfss_client_partitions_seed122.npz",
+   "831f82f9e14c38e2bdd9d2db687994bf1f0d013e21412141abc4fa3651a99632"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_132\\config.json",
+   "ceee4a0b3ad6798c00d9d69f1edbf4e8f3849b77bb06d530204a45f3d57b6ed2"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_132\\standard\\history.csv",
+   "6921fd8ecd627a979a42ceef5f713107e6b93568a3ff4e0796467eba48615eac"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_132\\standard\\round_calibration.csv",
+   "84dafaa6fc3c1b798f6cf96d7e3606cf8b9608104963460ede36addfb24664ec"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_132\\standard\\client_round_stats.csv",
+   "a822c344d10db1cabcb3896f91c0696b3c187c0cf27f790a00bc5e2623c8839d"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_132\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_132\\standard\\round_probs.npz",
+   "2e21cf84cfb3148644b55b0363e70150877c3da1b0746c495d9e336f6e061e29"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a1\\brfss_client_partitions_seed132.npz",
+   "b493ef916d91a91c571aa312f154c62b3f9dd2d76f572385476c566bbb7cd213"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_142\\config.json",
+   "43d087b3005a3bb40e1cd3f05a1aea1f0bb40b8ca69374432194000b3f5333e0"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_142\\standard\\history.csv",
+   "e665069a9c1c992917a1bdd843fc435157fbb89ce8c731d0423b54f61704b0b8"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_142\\standard\\round_calibration.csv",
+   "53b4067a000b271d89aefc9391a239b670829ed3f4ca5ac2ddf797cd91de5201"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_142\\standard\\client_round_stats.csv",
+   "2a2a41b6dd1ed8f2852f79deb41237dfe052fb3775d21cc7b4b9c103fd9ad025"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_142\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_142\\standard\\round_probs.npz",
+   "c1f0af693df8cf00c6ddaf4ad07bf49d172a0fc97e69ec74d28e67e3cba0beba"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a1\\brfss_client_partitions_seed142.npz",
+   "aeddcabc9ad1e7ac9aa6626eb7957eb5fe92f0ee7e61ef8c27594367007107fd"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_152\\config.json",
+   "c5c2e210c0bdcab00fde0f3ff9176e44140960837ad1c09f23e94b1034f01ea6"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_152\\standard\\history.csv",
+   "c46c02a26cdbe1301259c24a7990ab293c2c62a355a7bad3045e17d2edcc28ed"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_152\\standard\\round_calibration.csv",
+   "66bec5d4bd2ba4eb27fe2da3b3878b959a4452544d86133f91e4160960d47cdd"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_152\\standard\\client_round_stats.csv",
+   "d8890b7dd6e72b5adce377b5f4472afc9367238189455431ae2bd7fd964fc750"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_152\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_152\\standard\\round_probs.npz",
+   "3725960b58b4f48301a6c08fbea1f85e46d4c66b4c2e75e22802e7ace2fe4a0b"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a1\\brfss_client_partitions_seed152.npz",
+   "033e45525c1e92b96ac89119db0af6d9c3578b52410ea5eceb9986e28c23c1bb"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_162\\config.json",
+   "962b5728e96f2f38e9c8b431805066bfd86bb4946ef5b6b491852987b4eaa306"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_162\\standard\\history.csv",
+   "b15577834cd0dbfebfcdc7e7c02c8fec5acf083b7fbb0bac698ed7cf90cd3304"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_162\\standard\\round_calibration.csv",
+   "84a31c1b92b4a90acd313601dc1e059e0305f10827e9c778825721833a7fa341"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_162\\standard\\client_round_stats.csv",
+   "e83483bd6ce44aa282ba1fde60ead8d522c690551ac9cdcee00ab90679a41e70"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_162\\standard\\labels_and_split.npz",
+   "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_162\\standard\\round_probs.npz",
+   "a2ac4d2f271bc4660f6ac87a6ad01497f3cf2823c94b202426a29b4e573e96d0"
+  ],
+  [
+   "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_alpha_confirm\\a1\\brfss_client_partitions_seed162.npz",
+   "2c8c7a44f21ac24aa06188c77024d4bfc999bfe8de8ef343a9b90ac092aec17c"
+  ]
+ ],
+ "python_numpy_scipy_pandas": [
+  "2.5.2",
+  "scipy.stats",
+  "3.0.5"
+ ]
+}

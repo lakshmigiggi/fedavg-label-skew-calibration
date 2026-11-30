@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "fedavg-label-skew-calibration: code, protocols and summary results"
+version: "1.0.0"
+type: software
+license: MIT
+authors:
+  - family-names: "Lakshmi"
+    given-names: "Vucha"
+  - family-names: "Chandra"
+    given-names: "Sathish"
+preferred-citation:
+  type: article
+  title: "Federated averaging under label skew under-predicts risk: a counts-based diagnostic in simulated federations"
+  authors:
+    - family-names: "Lakshmi"
+      given-names: "Vucha"
+    - family-names: "Chandra"
+      given-names: "Sathish"
+  year: 2026
+  # journal: "<journal>"
+  # doi: "<doi>"

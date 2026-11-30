@@ -1,0 +1,580 @@
+{
+  "script": "analyze_D2.py",
+  "script_sha256": "e4ace91d1307b9aafe43a371a2871f0a533b74fbaae1ed500b95ebbe3b7063d0",
+  "core_sha256": "d6627dbcd6f2e57b37f5a350231bf5f8a7079675dd8a8ebe81673c85585b8de8",
+  "recalibrators_sha256": "d21f21ff5882214a9969b7808cb4efb2c1767f5c446ccbbed1552d6b1c06063d",
+  "run_at": "2026-11-28 21:44:08 IST",
+  "protocol_file": "protocol_v4.1_FINAL.md",
+  "protocol_sha256": "5f7321ff58c621e50840b33ba5a273943ee5c307f93dc1e27c14626d97665e7e",
+  "dry_run": false,
+  "checks_passed": 114,
+  "checks": [
+    [
+      "PASS",
+      "analyze_D2.py unchanged since the v4 freeze (e4ace91d1307)"
+    ],
+    [
+      "PASS",
+      "core_v4.py and recalibrators.py unchanged since the v4 freeze"
+    ],
+    [
+      "PASS",
+      "protocol_v4.1_FINAL.md matches the v4 freeze record"
+    ],
+    [
+      "PASS",
+      "clarification_log_v4.md matches the v4 freeze record"
+    ],
+    [
+      "PASS",
+      "check_proposition.py matches the v4 freeze record and protocol Section 3"
+    ],
+    [
+      "PASS",
+      "freeze record is a real record, as this mode requires"
+    ],
+    [
+      "PASS",
+      "pre-launch record: same analysis script, protocol and mode"
+    ],
+    [
+      "PASS",
+      "run_log: 20 runs, every seed once"
+    ],
+    [
+      "PASS",
+      "run_log: all 20 runs exit code 0"
+    ],
+    [
+      "PASS",
+      "run_log: training script and inputs unchanged before/after every run and across the batch"
+    ],
+    [
+      "PASS",
+      "run_log: train and driver hashes = pre-launch"
+    ],
+    [
+      "PASS",
+      "run_log: no smoke test; batch inputs = pre-launch; mode agrees"
+    ],
+    [
+      "PASS",
+      "EVAL half re-derived (rng 20251014) equals protocol-v1 ev_idx"
+    ],
+    [
+      "PASS",
+      "decoder parameters equal the partition record"
+    ],
+    [
+      "PASS",
+      "seed 502: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 502: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 502: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 502: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 502: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 512: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 512: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 512: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 512: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 512: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 522: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 522: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 522: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 522: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 522: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 532: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 532: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 532: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 532: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 532: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 542: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 542: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 542: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 542: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 542: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 552: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 552: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 552: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 552: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 552: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 562: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 562: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 562: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 562: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 562: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 572: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 572: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 572: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 572: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 572: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 582: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 582: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 582: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 582: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 582: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 592: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 592: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 592: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 592: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 592: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 602: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 602: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 602: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 602: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 602: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 612: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 612: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 612: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 612: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 612: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 622: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 622: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 622: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 622: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 622: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 632: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 632: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 632: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 632: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 632: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 642: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 642: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 642: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 642: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 642: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 652: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 652: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 652: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 652: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 652: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 662: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 662: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 662: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 662: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 662: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 672: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 672: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 672: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 672: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 672: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 682: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 682: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 682: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 682: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 682: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "seed 692: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "seed 692: script, data, E, model, partition and hold-out hashes equal the records"
+    ],
+    [
+      "PASS",
+      "seed 692: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "seed 692: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "seed 692: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ]
+  ],
+  "H7_primary_EVAL": {
+    "n": 20,
+    "n_excluded": 0,
+    "mean": 0.02189339169178979,
+    "sd": 0.003912658023927858,
+    "t_lo": 0.020062211369554286,
+    "t_hi": 0.023724572014025294,
+    "n_neg": 0,
+    "n_pos": 20,
+    "min": 0.013171336942655548,
+    "max": 0.027801770175178986,
+    "signflip_p": 1.9073486328125e-06,
+    "unadjusted_criteria": {
+      "mean_gt_0": true,
+      "t_lo_gt_0": true
+    }
+  },
+  "H8_primary_EVAL": {
+    "evaluable": true,
+    "n_failed_MMT_fits": 0,
+    "n_runs_with_failed_MMT": 0,
+    "n": 20,
+    "n_excluded": 0,
+    "mean": 0.029375936535639236,
+    "sd": 0.0022137717172323987,
+    "t_lo": 0.028339859479651626,
+    "t_hi": 0.030412013591626846,
+    "n_neg": 0,
+    "n_pos": 20,
+    "min": 0.024685579055165253,
+    "max": 0.03290582601728015,
+    "signflip_p": 1.9073486328125e-06,
+    "unadjusted_criteria": {
+      "mean_gt_0": true,
+      "t_lo_gt_0": true
+    }
+  },
+  "sensitivity_E": {
+    "H7": {
+      "n": 20,
+      "n_excluded": 0,
+      "mean": 0.033141624939913086,
+      "sd": 0.0031201562751420986,
+      "t_lo": 0.03168134685314994,
+      "t_hi": 0.034601903026676234,
+      "n_neg": 0,
+      "n_pos": 20,
+      "min": 0.025111929042711516,
+      "max": 0.03712786225331458,
+      "signflip_p": 1.9073486328125e-06,
+      "unadjusted_criteria": {
+        "mean_gt_0": true,
+        "t_lo_gt_0": true
+      }
+    },
+    "H8": {
+      "evaluable": true,
+      "n_failed_MMT_fits": 0,
+      "n_runs_with_failed_MMT": 0,
+      "n": 20,
+      "n_excluded": 0,
+      "mean": 0.029787276380930566,
+      "sd": 0.0019890569794881485,
+      "t_lo": 0.028856369059521624,
+      "t_hi": 0.03071818370233951,
+      "n_neg": 0,
+      "n_pos": 20,
+      "min": 0.02524279820274174,
+      "max": 0.03277341817299039,
+      "signflip_p": 1.9073486328125e-06,
+      "unadjusted_criteria": {
+        "mean_gt_0": true,
+        "t_lo_gt_0": true
+      }
+    }
+  },
+  "note": "p values are unadjusted; success requires Holm-adjusted p <= 0.05 (holm_v4.py).",
+  "failed_fits": {
+    "rule": "v4 Section 5 / v3.1: MMT failure in any run -> H8 not evaluable (not met; p = 1 in Holm); descriptives exclude failed fits (count reported); no re-fitting",
+    "n_failed_round_fits_by_method": {
+      "FIR": 0,
+      "FPS": 0,
+      "FTS": 0,
+      "MMT": 0,
+      "FIR-5": 0,
+      "FIR-1": 0
+    },
+    "n_runs_with_a_failed_fit_by_method": {
+      "FIR": 0,
+      "FPS": 0,
+      "FTS": 0,
+      "MMT": 0,
+      "FIR-5": 0,
+      "FIR-1": 0
+    }
+  },
+  "partition_whole_clients": {
+    "g_a_All": -0.34554224386112575,
+    "tau": 1.101717426878621,
+    "delta_LA": 0.34554224386112575,
+    "pi_All": 0.1513030857838742
+  },
+  "correlations": {
+    "delta_req vs delta_LA, EVAL (20 runs)": -1.5930742866335008e-16,
+    "delta_req vs delta_LA, E (20 runs)": 0.0
+  },
+  "prevalence": {
+    "training_2025_all_rows": 0.1513030857838742,
+    "EVAL": 0.15133115366651098,
+    "E": 0.14286055647419785
+  }
+}

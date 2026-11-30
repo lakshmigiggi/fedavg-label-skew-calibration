@@ -1,0 +1,68 @@
+CONFIRMATORY PRIMARY ANALYSIS (protocol v1 s.4-5, law check). Read-only; test split and checkpoints never opened.
+MODE: CONFIRMATORY (frozen seed list and provenance checks applied)
+alphas ['0.2', '0.5', '1']; seeds [92, 102, 112, 122, 132, 142, 152, 162]; bootstrap 10000 (seed 20261018, per-row streams); exact sign-flip n=8 min p=0.0078.
+D = outage - control of signed CITL (pcr_mean_pred - EVAL prevalence); window means OUT 21-40, ER 41-50, LR 51-60.
+Confirmatory claims are limited to the primary outcome and the law check; every other row is descriptive. Flags are not significance claims.
+
+[1] PRIMARY: seed-level average over alphas, CITL, rounds 21-40
+  seed_avg   OUT mean -0.03349 SD 0.00511 t95 [-0.03776, -0.02922] boot95 [-0.03672, -0.03015] neg/pos 8/0 of 8 sign-flip p 0.0078 Holm(alpha) nan
+  per seed 92:-0.032344281056234984;102:-0.028039209929730705;112:-0.03996843652587453;122:-0.026368429461092035;132:-0.037926225057287634;142:-0.03798288691378577;152:-0.029677792131829014;162:-0.03558708467734554
+  relevance flag (|mean| >= 0.01 and interval excludes 0): bootstrap True, t True
+
+[2] CITL by alpha and window (Holm across alphas within each window)
+  alpha=0.2  OUT mean -0.03107 SD 0.01339 t95 [-0.04227, -0.01988] boot95 [-0.04045, -0.02302] neg/pos 8/0 of 8 sign-flip p 0.0078 Holm(alpha) 0.0234
+  alpha=0.5  OUT mean -0.03095 SD 0.01546 t95 [-0.04387, -0.01802] boot95 [-0.04199, -0.02280] neg/pos 8/0 of 8 sign-flip p 0.0078 Holm(alpha) 0.0234
+  alpha=1    OUT mean -0.03844 SD 0.01301 t95 [-0.04932, -0.02756] boot95 [-0.04675, -0.03039] neg/pos 8/0 of 8 sign-flip p 0.0078 Holm(alpha) 0.0234
+  alpha=0.2  ER  mean +0.00041 SD 0.00173 t95 [-0.00104, +0.00186] boot95 [-0.00051, +0.00166] neg/pos 4/4 of 8 sign-flip p 0.6797 Holm(alpha) 0.6797
+  alpha=0.5  ER  mean +0.00048 SD 0.00062 t95 [-0.00004, +0.00100] boot95 [+0.00011, +0.00092] neg/pos 2/6 of 8 sign-flip p 0.0469 Holm(alpha) 0.0938
+  alpha=1    ER  mean +0.00083 SD 0.00122 t95 [-0.00019, +0.00184] boot95 [+0.00021, +0.00172] neg/pos 1/7 of 8 sign-flip p 0.0234 Holm(alpha) 0.0703
+  alpha=0.2  LR  mean -0.00025 SD 0.00240 t95 [-0.00226, +0.00175] boot95 [-0.00192, +0.00118] neg/pos 4/4 of 8 sign-flip p 0.7734 Holm(alpha) 0.7734
+  alpha=0.5  LR  mean +0.00096 SD 0.00076 t95 [+0.00032, +0.00160] boot95 [+0.00046, +0.00144] neg/pos 1/7 of 8 sign-flip p 0.0156 Holm(alpha) 0.0469
+  alpha=1    LR  mean +0.00056 SD 0.00126 t95 [-0.00050, +0.00161] boot95 [-0.00017, +0.00145] neg/pos 3/5 of 8 sign-flip p 0.2734 Holm(alpha) 0.5469
+
+[3] RECOVERY WINDOWS, CITL, seed-level average (equivalence margin +/-0.003, interval inside the margin)
+  seed_avg   ER  mean +0.00057 SD 0.00105 t95 [-0.00030, +0.00145] boot95 [-0.00002, +0.00133] neg/pos 2/6 of 8 sign-flip p 0.1484 Holm(alpha) nan
+     equivalence flag: bootstrap True, t True
+  seed_avg   LR  mean +0.00042 SD 0.00123 t95 [-0.00060, +0.00145] boot95 [-0.00038, +0.00117] neg/pos 2/6 of 8 sign-flip p 0.3906 Holm(alpha) nan
+     equivalence flag: bootstrap True, t True
+  alpha=0.2  ER  mean +0.00041 SD 0.00173 t95 [-0.00104, +0.00186] boot95 [-0.00051, +0.00166] neg/pos 4/4 of 8 sign-flip p 0.6797 Holm(alpha) 0.6797 | equiv boot True, t True
+  alpha=0.5  ER  mean +0.00048 SD 0.00062 t95 [-0.00004, +0.00100] boot95 [+0.00011, +0.00092] neg/pos 2/6 of 8 sign-flip p 0.0469 Holm(alpha) 0.0938 | equiv boot True, t True
+  alpha=1    ER  mean +0.00083 SD 0.00122 t95 [-0.00019, +0.00184] boot95 [+0.00021, +0.00172] neg/pos 1/7 of 8 sign-flip p 0.0234 Holm(alpha) 0.0703 | equiv boot True, t True
+  alpha=0.2  LR  mean -0.00025 SD 0.00240 t95 [-0.00226, +0.00175] boot95 [-0.00192, +0.00118] neg/pos 4/4 of 8 sign-flip p 0.7734 Holm(alpha) 0.7734 | equiv boot True, t True
+  alpha=0.5  LR  mean +0.00096 SD 0.00076 t95 [+0.00032, +0.00160] boot95 [+0.00046, +0.00144] neg/pos 1/7 of 8 sign-flip p 0.0156 Holm(alpha) 0.0469 | equiv boot True, t True
+  alpha=1    LR  mean +0.00056 SD 0.00126 t95 [-0.00050, +0.00161] boot95 [-0.00017, +0.00145] neg/pos 3/5 of 8 sign-flip p 0.2734 Holm(alpha) 0.5469 | equiv boot True, t True
+
+[4] SECONDARY (descriptive): ECE, Brier, frozen-threshold recall and F1, seed-level average
+  ece     seed_avg   OUT mean +0.03344 SD 0.00510 t95 [+0.02917, +0.03770] boot95 [+0.03013, +0.03666] neg/pos 0/8 of 8 sign-flip p 0.0078 Holm(alpha) nan | relevance boot True, t True; equiv boot False, t False
+  ece     seed_avg   ER  mean -0.00052 SD 0.00094 t95 [-0.00130, +0.00027] boot95 [-0.00118, +0.00003] neg/pos 6/2 of 8 sign-flip p 0.1562 Holm(alpha) nan | relevance boot False, t False; equiv boot True, t True
+  ece     seed_avg   LR  mean -0.00037 SD 0.00119 t95 [-0.00136, +0.00063] boot95 [-0.00110, +0.00044] neg/pos 6/2 of 8 sign-flip p 0.4062 Holm(alpha) nan | relevance boot False, t False; equiv boot True, t True
+  brier   seed_avg   OUT mean +0.00822 SD 0.00148 t95 [+0.00698, +0.00945] boot95 [+0.00725, +0.00917] neg/pos 0/8 of 8 sign-flip p 0.0078 Holm(alpha) nan
+  brier   seed_avg   ER  mean +0.00010 SD 0.00017 t95 [-0.00004, +0.00024] boot95 [-0.00001, +0.00021] neg/pos 2/6 of 8 sign-flip p 0.1328 Holm(alpha) nan
+  brier   seed_avg   LR  mean +0.00007 SD 0.00027 t95 [-0.00015, +0.00030] boot95 [-0.00006, +0.00026] neg/pos 5/3 of 8 sign-flip p 0.6484 Holm(alpha) nan
+  recall  seed_avg   OUT mean -0.23727 SD 0.03907 t95 [-0.26993, -0.20461] boot95 [-0.26153, -0.21085] neg/pos 8/0 of 8 sign-flip p 0.0078 Holm(alpha) nan
+  recall  seed_avg   ER  mean -0.00126 SD 0.00505 t95 [-0.00548, +0.00296] boot95 [-0.00466, +0.00181] neg/pos 4/4 of 8 sign-flip p 0.4922 Holm(alpha) nan
+  recall  seed_avg   LR  mean -0.00168 SD 0.00819 t95 [-0.00853, +0.00516] boot95 [-0.00734, +0.00326] neg/pos 3/5 of 8 sign-flip p 0.6172 Holm(alpha) nan
+  f1      seed_avg   OUT mean -0.07492 SD 0.03090 t95 [-0.10075, -0.04909] boot95 [-0.09430, -0.05417] neg/pos 8/0 of 8 sign-flip p 0.0078 Holm(alpha) nan
+  f1      seed_avg   ER  mean -0.00096 SD 0.00166 t95 [-0.00234, +0.00043] boot95 [-0.00209, +0.00005] neg/pos 6/2 of 8 sign-flip p 0.1484 Holm(alpha) nan
+  f1      seed_avg   LR  mean -0.00036 SD 0.00185 t95 [-0.00190, +0.00119] boot95 [-0.00157, +0.00083] neg/pos 4/4 of 8 sign-flip p 0.6016 Holm(alpha) nan
+
+[5] LAW CHECK (frozen rho 0.3889, constant -0.0311); G_i = pi_full - pi_present from training counts at outage round 30
+  pairs 24; RMSE law 0.01211 vs constant 0.01376; difference -0.00165 seed-clustered boot95 [-0.00373, +0.00098]; Pearson(D, -G) +0.566
+  law beats constant (point estimate): True; RMSE-difference interval below 0: False
+  Failure to beat the constant is a plausible outcome (protocol s.5) and is reported as such.
+
+[6] SECONDARY (descriptive): calibration slope b and intercept-at-slope-1 a1, outage minus control, seed-level average
+  slope_b   seed_avg   OUT mean -0.02545 SD 0.00509 t95 [-0.02970, -0.02120] boot95 [-0.02869, -0.02215] neg/pos 8/0 of 8 sign-flip p 0.0078 Holm(alpha) nan
+  slope_b   seed_avg   ER  mean -0.00014 SD 0.00523 t95 [-0.00452, +0.00423] boot95 [-0.00385, +0.00286] neg/pos 3/5 of 8 sign-flip p 0.9219 Holm(alpha) nan
+  slope_b   seed_avg   LR  mean +0.00481 SD 0.00624 t95 [-0.00040, +0.01003] boot95 [+0.00085, +0.00878] neg/pos 2/6 of 8 sign-flip p 0.0781 Holm(alpha) nan
+  slope_a1  seed_avg   OUT mean +0.56286 SD 0.08618 t95 [+0.49082, +0.63491] boot95 [+0.50484, +0.61419] neg/pos 0/8 of 8 sign-flip p 0.0078 Holm(alpha) nan
+  slope_a1  seed_avg   ER  mean -0.00866 SD 0.01558 t95 [-0.02169, +0.00436] boot95 [-0.01953, +0.00027] neg/pos 6/2 of 8 sign-flip p 0.1328 Holm(alpha) nan
+  slope_a1  seed_avg   LR  mean -0.00570 SD 0.01974 t95 [-0.02220, +0.01080] boot95 [-0.01764, +0.00760] neg/pos 6/2 of 8 sign-flip p 0.4453 Holm(alpha) nan
+
+[7] CROSS-CHECK history CITL vs Baseline A raw CITL (max abs diff): a0.2 2.826e-09, a0.5 2.826e-09, a1 2.826e-09
+
+LIMITATIONS
+- Seeds vary the partition and initialisation only; the FIT/EVAL split is one fixed constant, so validation-sampling variance is not captured.
+- Alphas share seeds (same initial weights and base RNG stream), so pooled results are seed-clustered, not 24 independent pairs.
+- Simulated survey clients, one MLP, one dataset; no test split. Thresholds are protocol proposals, not universal standards.
+- The seed-level average weights the three alphas equally; the per-alpha rows show whether one alpha drives it.

@@ -1,0 +1,17 @@
+{
+ "written_IST": "2026-11-27 21:06:32 IST",
+ "dry_run": false,
+ "analysis_script_sha256": "30969d4b2241e1a9ab3e6dc59a5642703ce12c536a1e8bd8bd55332860dbf7f5",
+ "analysis_run_at_IST": "2026-11-27 21:06:32 IST",
+ "prelaunch_record_sha256": "d3d30d1ab31a1300b303c156cfc85a949e7168b4c34ae21b6293fe34849f8186",
+ "outputs_sha256": {
+  "analysis/C1_fits_per_round.csv": "5460511de7f62d2f6b8e1be06077665a3bf1ae1aa3dd27ee009aa10a76be2095",
+  "analysis/C1_H5_H6_and_decision.json": "4e1d53b9ba76c0e32945b5bb60ccb6ec4ecfe4cccf8dc06849f28ce225d505bb",
+  "analysis/C1_per_round.csv": "34706f1a7e039236208c98d31abb73603c64dd2c74426830c54d5f4ba5570c67",
+  "analysis/C1_per_run.csv": "2e724549a8ee690775b34f0a0817d0c4897509c345b5c9e01e40100eeaee949c",
+  "analysis/C1_per_seed.csv": "0e72de74b6dd50f243d7f3b2c0034ce8c5df3d2a7949920400c7d35dc7a98621",
+  "analysis/C1_results.csv": "fd16ab832608c903a21761f1401070ef2d764be6e31789da1c94a4c15a991fed",
+  "run_log.json": "71c9a30cf0eb2b729c2e878c7f10ad5a1d402d346bbad0ba94d70584a3912ffe",
+  "analyze_C1_console.log": "63af8109c34cfa8bd9860ecaf48317c612166a57789059ea15636f3173e657e1"
+ }
+}

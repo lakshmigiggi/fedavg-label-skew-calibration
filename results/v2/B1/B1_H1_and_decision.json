@@ -1,0 +1,81 @@
+{
+ "script": "analyze_B1.py",
+ "script_sha256": "99fa1811b49b8864d395e7a3a9caec3b80b6bcaec00fcbd858f096715cddbc1b",
+ "run_at": "2026-11-26 14:51:03 IST",
+ "protocol_sha256": "4e3b5049c8c6d17540601444fc4e11d72327e1f95768b12d19bc13f95e065341",
+ "checks_passed": 152,
+ "manipulation_check": {
+  "n": 8,
+  "mean": 0.8235303910056393,
+  "sd": 0.00013251317081901172,
+  "t_lo": 0.823419607222424,
+  "t_hi": 0.8236411747888546,
+  "n_neg": 0,
+  "n_pos": 8,
+  "min": 0.8233289076848562,
+  "max": 0.8237126802883765,
+  "signflip_p": ""
+ },
+ "H1a_calibration": {
+  "n": 8,
+  "mean": 0.0032110270476347577,
+  "sd": 0.0008756544649983566,
+  "t_lo": 0.0024789615946515897,
+  "t_hi": 0.003943092500617926,
+  "n_neg": 0,
+  "n_pos": 8,
+  "min": 0.0021869683260259004,
+  "max": 0.004637299558599443,
+  "signflip_p": ""
+ },
+ "H1a_contrast_primary": {
+  "n": 8,
+  "mean": -0.062338991548993944,
+  "sd": 0.028264375345359898,
+  "t_lo": -0.0859686006785791,
+  "t_hi": -0.038709382419408786,
+  "n_neg": 8,
+  "n_pos": 0,
+  "min": -0.10870642041755076,
+  "max": -0.029200490935487582,
+  "signflip_p": 0.0078125
+ },
+ "H1b": {
+  "n": 8,
+  "mean": 0.0021672273930995146,
+  "sd": 0.0024739591279046803,
+  "t_lo": 9.894580255822476e-05,
+  "t_hi": 0.004235508983640805,
+  "n_neg": 1,
+  "n_pos": 7,
+  "min": -0.0029909350115104594,
+  "max": 0.004479122208546023,
+  "signflip_p": 0.046875
+ },
+ "decision": {
+  "H1a_status": "met (pending Holm)",
+  "H1a_manipulation_check_passed": true,
+  "H1a_calibration_part_met": true,
+  "H1a_contrast_part_met_unadjusted": true,
+  "H1b_test_met_unadjusted": false,
+  "H1b_ordering_E1>E3>E5_seeds": 1,
+  "H1b_ordering_per_seed": {
+   "202": false,
+   "212": true,
+   "222": false,
+   "232": false,
+   "242": false,
+   "252": false,
+   "262": false,
+   "272": false
+  },
+  "H1b_ordering_ge_6_of_8": false,
+  "H1b_status": "not met (pending Holm)",
+  "section7_row_pending_Holm": "H1a met, H1b not monotone",
+  "note": "p values unadjusted; Holm across H1a, H1b, H3, H4 is applied once B3 and B4 exist (C2)."
+ },
+ "prevalence": {
+  "E": 0.14286055647419785,
+  "EVAL": 0.15133115366651098
+ }
+}

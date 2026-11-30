@@ -1,0 +1,27 @@
+{
+  "estimand": "Delta_s = mean over alphas of [D_H - D_R], CITL rounds 21-40, EVAL; unit = seed (n=8)",
+  "per_seed": {
+    "92": -0.09620961615698552,
+    "102": -0.015320409697911158,
+    "112": -0.04828092978334986,
+    "122": -0.055161256522806644,
+    "132": -0.07331976343647124,
+    "142": -0.05526483903048276,
+    "152": -0.03915782826918338,
+    "162": -0.052599530656007004
+  },
+  "n": 8,
+  "mean": -0.054414271694149696,
+  "sd": 0.0236267105736114,
+  "t_lo": -0.07416669604638035,
+  "t_hi": -0.03466184734191905,
+  "n_neg": 8,
+  "n_pos": 0,
+  "signflip_p": 0.0078125,
+  "boot_lo": -0.06979402022291448,
+  "boot_hi": -0.039360643126078634,
+  "relevance_flag_abs_ge_0.01_and_interval_excludes_0": true,
+  "test": "exact two-sided sign-flip (enumeration of 2^8 sign assignments) under the symmetry assumption; level 0.05",
+  "intervals": "t 95% and seed-bootstrap 95% percentile (10,000; default_rng([20261031, crc32(label)])); descriptive of precision",
+  "R_equals_H_sensitivity": "not applicable: 0 cells with R = H"
+}

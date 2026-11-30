@@ -1,0 +1,131 @@
+{
+ "written_IST": "2026-11-26 18:07:28 IST",
+ "script": "make_B3_partition.py",
+ "script_sha256": "4073d048da23b43782c774a35820467fd22243af9ebde76d3401add4f1667f8b",
+ "source": "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_validation\\brfss_processed.npz",
+ "source_sha256": "188cb127d2eab5328a354d2f287cb048595773f066fe4e99546548ed7bb4e341",
+ "arrays_read": [
+  "y_train",
+  "state_train"
+ ],
+ "partition_file": "F:\\Research_work2\\9oct_conference_paper\\scaffold_Quorumfedavg_fl_healthcare\\phase2_baseline_validation\\brfss_2025\\results_v2\\partitions\\natural\\brfss_census_divisions.npz",
+ "partition_sha256": "faafc2236c3843971e8648928a6dfb55c50b42aecc52794c44d37ee5ab10b532",
+ "clients": [
+  {
+   "client_id": 0,
+   "division": 1,
+   "name": "New England",
+   "n": 31890,
+   "positives": 4199,
+   "prevalence": 0.1316713703355284
+  },
+  {
+   "client_id": 1,
+   "division": 2,
+   "name": "Middle Atlantic",
+   "n": 16672,
+   "positives": 2243,
+   "prevalence": 0.1345369481765835
+  },
+  {
+   "client_id": 2,
+   "division": 3,
+   "name": "East North Central",
+   "n": 32896,
+   "positives": 5380,
+   "prevalence": 0.16354571984435798
+  },
+  {
+   "client_id": 3,
+   "division": 4,
+   "name": "West North Central",
+   "n": 37245,
+   "positives": 5522,
+   "prevalence": 0.14826151161229695
+  },
+  {
+   "client_id": 4,
+   "division": 5,
+   "name": "South Atlantic",
+   "n": 37948,
+   "positives": 6578,
+   "prevalence": 0.17334246864129862
+  },
+  {
+   "client_id": 5,
+   "division": 6,
+   "name": "East South Central",
+   "n": 11623,
+   "positives": 2276,
+   "prevalence": 0.1958186354641659
+  },
+  {
+   "client_id": 6,
+   "division": 7,
+   "name": "West South Central",
+   "n": 13773,
+   "positives": 2433,
+   "prevalence": 0.17664996732737964
+  },
+  {
+   "client_id": 7,
+   "division": 8,
+   "name": "Mountain",
+   "n": 29172,
+   "positives": 3684,
+   "prevalence": 0.1262854792266557
+  },
+  {
+   "client_id": 8,
+   "division": 9,
+   "name": "Pacific",
+   "n": 24830,
+   "positives": 3217,
+   "prevalence": 0.12956101490132904
+  }
+ ],
+ "excluded": {
+  "rows": 3728,
+  "positives": 747,
+  "by_state_code": {
+   "66": {
+    "rows": 1245,
+    "positives": 237
+   },
+   "72": {
+    "rows": 2483,
+    "positives": 510
+   }
+  }
+ },
+ "outage_divisions": [
+  5,
+  6,
+  7
+ ],
+ "outage_client_ids": [
+  4,
+  5,
+  6
+ ],
+ "counts_only": {
+  "All": {
+   "N": 236049,
+   "pi": 0.15052806832479698,
+   "m": -1.7395159240426237,
+   "logit_pi": -1.7304653322747927,
+   "g_a": -0.009050591767830962
+  },
+  "S_out_present_6": {
+   "N": 172705,
+   "pi": 0.14038389160707565,
+   "m": -1.8164673437473506,
+   "logit_pi": -1.8121051511320854,
+   "g_a": -0.00436219261526527
+  },
+  "delta_m": -0.07695141970472696,
+  "delta_logit_pi": -0.08163981885729266,
+  "S_out_share": 0.7316489372969172
+ },
+ "matches_prefreeze_facts": true
+}

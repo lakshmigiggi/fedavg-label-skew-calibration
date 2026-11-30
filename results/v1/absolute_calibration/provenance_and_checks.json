@@ -1,0 +1,570 @@
+{
+ "script": "phase2_baseline_validation\\brfss_2025\\gr12_absolute_calibration_2026-11-01\\extract_absolute_citl_auroc.py",
+ "script_sha256": "3fe1fbe1e48ce39cb4f140a47fe362ad137a974209564406baa5b3b5f1690695",
+ "started_utc": "2026-10-31T18:56:45.592800+00:00",
+ "finished_utc": "2026-10-31T18:57:09.823257+00:00",
+ "numpy": "2.5.2",
+ "sklearn": "1.9.0",
+ "g1a_lib_sha256": "446d08b7713a02966364cc72e19065c5ddb7ebaa3e8999eaa7d1842eb8cbe8e4",
+ "references": {
+  "random4_per_cell.csv": "aea4b8ce9aa1782edaaa5ff12faeef9f00fea7b06ec16be67769ba3797a1da27",
+  "primary_summary.csv": "16b19328e0ec35863ecf7da767aa93af6c818135be3aaae0e102f2505866003e"
+ },
+ "inputs_sha256": {
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_92\\standard\\round_probs.npz": "52951f17e295ab5a038ccec67bf46bdd3f6fb0872ec8ee5e7afddf82f44a3afc",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_92\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.2\\seed_92\\standard\\round_probs.npz": "f2560a20b53f343d9d23bf75c1200a25f89193057035d19a55e4b62bd71eb162",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.2\\seed_92\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.2\\seed_92\\standard\\round_probs.npz": "f75c8ca8c5abdb7ccfbb7719485ce092ed10feb5bcc04ec3d162f9d553de4699",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.2\\seed_92\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_102\\standard\\round_probs.npz": "557767f41d9a81761c78ca76b97943dc97415d3abe83d666c98aa3b9fa180185",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_102\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.2\\seed_102\\standard\\round_probs.npz": "22711d0d5da1fb41acf5d66fd75020628a1cd543c557359a4c0b1dd6a74d2242",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.2\\seed_102\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.2\\seed_102\\standard\\round_probs.npz": "9270173757292644227f348dfc78b55f15eb5a0782686cdfb41e8b4fa58236c1",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.2\\seed_102\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_112\\standard\\round_probs.npz": "4e52a49852cc85b1658f33ba49a950592aef3b7fef447243e2c9c9176ae521d0",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_112\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.2\\seed_112\\standard\\round_probs.npz": "d11798ae5fdd19a771434421018e3722b7a5099b80547fb1e177fc4512017f85",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.2\\seed_112\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.2\\seed_112\\standard\\round_probs.npz": "617fa46e2beafeae8b6d2acb432f0f88c931d23e202c6fd2da6e31c0724cbfdb",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.2\\seed_112\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_122\\standard\\round_probs.npz": "4e53bad9c8c0168c9ccb46d4d600d4d0b9d8ceb27890ea60d75d1af61703ad2a",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_122\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.2\\seed_122\\standard\\round_probs.npz": "8baf796f5f490a6fcddb271378f7069dd47ea5ce0fb0d100facb150c6ee363a8",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.2\\seed_122\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.2\\seed_122\\standard\\round_probs.npz": "9d0d0a91f83755c4fa9b1bb4dd2e8fed61ab6d7aa76e7b16ef3f9cbfdb79d232",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.2\\seed_122\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_132\\standard\\round_probs.npz": "b999b83c284a16f0598c6cd9f80fa8685eb62ee53cd89a890059eb3a2c1308e2",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_132\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.2\\seed_132\\standard\\round_probs.npz": "af420590594d0bfdaec50bb9dcd7452f4fd582e7bb9ffd44be1ebd440b0cb313",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.2\\seed_132\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.2\\seed_132\\standard\\round_probs.npz": "c297a2bf92eb1525ed1f7bbbb638f5c57e557aabb190516e95b2b5857ccd3475",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.2\\seed_132\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_142\\standard\\round_probs.npz": "c0099cefe95570acb1f6a871d75b0abc24b0515897b5325fc9ec0f3c6416bcb5",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_142\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.2\\seed_142\\standard\\round_probs.npz": "ce6073c96899e86b7ef6d5fb36ec9fa28465d047e66f1afe811257dcfea1c989",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.2\\seed_142\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.2\\seed_142\\standard\\round_probs.npz": "d73d93be64d72855ff021745e49942e9da7a4c8d53c4b917a9d411e985eba073",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.2\\seed_142\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_152\\standard\\round_probs.npz": "0b3c80f1328655040c3b1bb8f4964e34ee781bf12b8d2d6b9edcf93703f3da0f",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_152\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.2\\seed_152\\standard\\round_probs.npz": "8b9d8f6c2807145336272e26d74133e450ff33eca9f288e6dce0d2beff8c6953",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.2\\seed_152\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.2\\seed_152\\standard\\round_probs.npz": "6122358a5791413d38431c1feb78327036d5b93fe3e1ff6cfa154079c73b682a",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.2\\seed_152\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_162\\standard\\round_probs.npz": "8e04d7cf4f54f2db4dd4c37671e8cbcd8a14ca76281cc287b6ee3fc683a6ab32",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.2\\seed_162\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.2\\seed_162\\standard\\round_probs.npz": "b45d3f2faa01d76f6fcbd2184a32c53f96c1b941164384aaf5a3f78254c5248a",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.2\\seed_162\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.2\\seed_162\\standard\\round_probs.npz": "eb38d0996996069d2c6ec5d4af076c4099170047531207490e6f067e958e0f50",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.2\\seed_162\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_92\\standard\\round_probs.npz": "5b700ca73768b56b79e390ea71b83d3baf81a45dd299d6ae344e7b1f77e8110a",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_92\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.5\\seed_92\\standard\\round_probs.npz": "084cf9169b11fb57e68b417571dc499f338c4ad88e5cec0efcd4a63d420cfaf9",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.5\\seed_92\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.5\\seed_92\\standard\\round_probs.npz": "aa69389b1c42c55cbc8099481867c8d23a92ac528a6e1d700ca52ab67105fc4d",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.5\\seed_92\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_102\\standard\\round_probs.npz": "97ba7d7717a259515145457a87dfa262384fa7929e48ce1ebd8d7f301124a3a1",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_102\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.5\\seed_102\\standard\\round_probs.npz": "123b0159e9374798a39c86511eeff1152e968510ab9aac70f27e6268da04754c",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.5\\seed_102\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.5\\seed_102\\standard\\round_probs.npz": "71a47ef09a696a9b3879ea80d6ad0e0b6c50fde7a5706cb5e951f53f0a7104ae",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.5\\seed_102\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_112\\standard\\round_probs.npz": "ec2848ff65baaef8fffc993631023a171a1f7ddd439c16a6081f50148cc9a133",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_112\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.5\\seed_112\\standard\\round_probs.npz": "8311f0b0cffea611064d2a558df10afa56f6809b67d4c17a63d09dc9a9f8db74",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.5\\seed_112\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.5\\seed_112\\standard\\round_probs.npz": "3624e0bdfec2cd4faacd072135c3ebb90f177c6131dbde0b57ea37e79082acde",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.5\\seed_112\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_122\\standard\\round_probs.npz": "3fcc9ecce57f9766b8226bb460d97faf19ee59c35f9d85c0ccda57337c5d94d4",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_122\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.5\\seed_122\\standard\\round_probs.npz": "40b548c08b53bc43dabbf58cb72d28c2bb00ef224b3b7a0fef07eb7f7fc1a6f1",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.5\\seed_122\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.5\\seed_122\\standard\\round_probs.npz": "361af399b248c7615d88ff533c6f9b1ad7005d0533f4277730ad32128cdebb78",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.5\\seed_122\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_132\\standard\\round_probs.npz": "911d3a525b4bc2029f9f9695396a972eefc4046e91b01b4acd4e7d3b9fa99339",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_132\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.5\\seed_132\\standard\\round_probs.npz": "84a40b35d1c03f4e952329aa97d7ae084e79fdaa4d10b8f68d3a31f60d9bea70",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.5\\seed_132\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.5\\seed_132\\standard\\round_probs.npz": "f37f446881c4be98e2fd7fc7584d2574f9d00ec7a446191dea8ac05eef851f44",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.5\\seed_132\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_142\\standard\\round_probs.npz": "8511dd8bd340d44af050e33431bec90e4f45aa84f2f5008620efabdebb761942",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_142\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.5\\seed_142\\standard\\round_probs.npz": "1d2f96a27600b511f328d81678ec7f2ea113ebd11c0e21e49a2f5b2198bea7d3",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.5\\seed_142\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.5\\seed_142\\standard\\round_probs.npz": "c8b77b030d56a37e1d185e0e92b615fdefc6198860a77eb34520f546c012c45a",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.5\\seed_142\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_152\\standard\\round_probs.npz": "1dcc4e50ddba9183fbdbb4629305f9fc43d39a2d02da72d382edcb05613bb1cf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_152\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.5\\seed_152\\standard\\round_probs.npz": "e1d9f0fe35b76c744217d4b30786883ef68f303dc3060bb694e885dae48832c3",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.5\\seed_152\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.5\\seed_152\\standard\\round_probs.npz": "664840ec5398697fc561ed0f6e0b6fca956937a70316396a9955c6942b906d18",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.5\\seed_152\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_162\\standard\\round_probs.npz": "3c25709488285a9ad3560d6f208454ce7c831b62c68f1b82b0c5e1dc93260d97",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a0.5\\seed_162\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.5\\seed_162\\standard\\round_probs.npz": "48e27823553237d586d5683c1fedaab829a12325772572df091419f4c2cbcae0",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a0.5\\seed_162\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.5\\seed_162\\standard\\round_probs.npz": "4e6af8040c30e84da1e18a4236809dd200d9152129aca6fa71a575d90c2bfedc",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a0.5\\seed_162\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_92\\standard\\round_probs.npz": "0312a35af3380c47ce8520d605fddf9bc5f2f6034d5881fd2afc87074f74c1e4",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_92\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a1\\seed_92\\standard\\round_probs.npz": "a6b647fb1e478a2246af4b6b14abb6572ddfd88a44e5f944fdb17ac8b5d82c53",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a1\\seed_92\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a1\\seed_92\\standard\\round_probs.npz": "e2ee774fbcde71243a1255cb9648b39edd58caeee2cfad2d46afb65bc5a53477",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a1\\seed_92\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_102\\standard\\round_probs.npz": "42871d7abf5857b30bfecb0b8887b3eff9939532560364928fd30fffc408f7ac",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_102\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a1\\seed_102\\standard\\round_probs.npz": "8a76af4b2389c52d6b07c9aa0c27ed9fec5487e974da5e8d0d7751a7bd5925c9",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a1\\seed_102\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a1\\seed_102\\standard\\round_probs.npz": "dca7ed64a6d30d327e9633f1cc7987aada2c4a8ed8e51214c96f4f3df08b1fa7",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a1\\seed_102\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_112\\standard\\round_probs.npz": "b93e46386fbc98c69f1853c392b151efbba6148ba276a05a3e2536bf222aa4cb",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_112\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a1\\seed_112\\standard\\round_probs.npz": "1d7c68b731703d268502b0f0716b2bead930c3f1e3526ff19e34f5f39c58e4a6",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a1\\seed_112\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a1\\seed_112\\standard\\round_probs.npz": "926c4607147283f47ac9cd55aa2d5d53b1eb154c91c0e0d219bf602200853fb3",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a1\\seed_112\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_122\\standard\\round_probs.npz": "9934842faff89e7a7827701a80b88665bcb484a0e95afaa80dce5abf8a16b5ba",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_122\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a1\\seed_122\\standard\\round_probs.npz": "e42c201b7ffa2987d11a0cfb3735b90f2cd04a8bae71d20976afd648b592b8c3",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a1\\seed_122\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a1\\seed_122\\standard\\round_probs.npz": "542dd2989ce498cc2fd849275af2d3defa2249b20db4629ebec3408b05512de8",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a1\\seed_122\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_132\\standard\\round_probs.npz": "2e21cf84cfb3148644b55b0363e70150877c3da1b0746c495d9e336f6e061e29",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_132\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a1\\seed_132\\standard\\round_probs.npz": "cee0749bab94a2a53b9c0e358ec78f6c36b8450dcaf366a9e25c5d8e5f523b41",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a1\\seed_132\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a1\\seed_132\\standard\\round_probs.npz": "b0dcf3332c5781c94c7b6f18fac14edbe8fa0b3a289886a00ec31ec2362f5c20",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a1\\seed_132\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_142\\standard\\round_probs.npz": "c1f0af693df8cf00c6ddaf4ad07bf49d172a0fc97e69ec74d28e67e3cba0beba",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_142\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a1\\seed_142\\standard\\round_probs.npz": "af2d44c6bc5d4df186e3e016bd98f9bb4c3741af9a5b940a0f746a7a0f6d5b86",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a1\\seed_142\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a1\\seed_142\\standard\\round_probs.npz": "1ecd8e4626f5a875c23bed456e3c8970a54d1a8bcffeea8ebb3ab7b006a7d573",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a1\\seed_142\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_152\\standard\\round_probs.npz": "3725960b58b4f48301a6c08fbea1f85e46d4c66b4c2e75e22802e7ace2fe4a0b",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_152\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a1\\seed_152\\standard\\round_probs.npz": "37f544820be9961a27be72e803bcf18ab76219d7f37806a21320d4584d6f3ddb",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a1\\seed_152\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a1\\seed_152\\standard\\round_probs.npz": "473539e8d59133e4836c35389337c2c88da7fad29140fc10ddc0b6a068fef4df",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a1\\seed_152\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_162\\standard\\round_probs.npz": "a2ac4d2f271bc4660f6ac87a6ad01497f3cf2823c94b202426a29b4e573e96d0",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_control\\a1\\seed_162\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a1\\seed_162\\standard\\round_probs.npz": "31093609f8f1b1101792796e6db10dc549e8d9176922a8339861e66bf4c6a42a",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_confirm_outage\\a1\\seed_162\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a1\\seed_162\\standard\\round_probs.npz": "c83a37ced2d55f335bdd425b6cfea248a38af82ee95dfcaccd52212ab100047a",
+  "phase2_baseline_validation\\brfss_2025\\results_alpha\\runs_v8_random4\\a1\\seed_162\\standard\\labels_and_split.npz": "fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf"
+ },
+ "checks": [
+  [
+   "PASS",
+   "synthetic self-test passed (window means, CITL shift, AUROC invariance to a uniform shift)"
+  ],
+  [
+   "PASS",
+   "A2 frozen files and 24 cell bindings verified (r4_common)"
+  ],
+  [
+   "PASS",
+   "random4_per_cell.csv SHA-256 equals the recorded value"
+  ],
+  [
+   "PASS",
+   "primary_summary.csv SHA-256 equals the recorded value"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 92 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 92 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 92 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 92: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 102 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 102 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 102 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 102: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 112 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 112 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 112 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 112: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 122 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 122 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 122 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 122: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 132 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 132 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 132 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 132: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 142 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 142 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 142 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 142: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 152 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 152 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 152 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 152: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 162 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 162 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 162 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.2 seed 162: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 92 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 92 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 92 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 92: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 102 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 102 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 102 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 102: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 112 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 112 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 112 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 112: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 122 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 122 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 122 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 122: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 132 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 132 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 132 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 132: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 142 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 142 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 142 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 142: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 152 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 152 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 152 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 152: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 162 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 162 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 162 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a0.5 seed 162: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a1 seed 92 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 92 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 92 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 92: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a1 seed 102 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 102 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 102 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 102: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a1 seed 112 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 112 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 112 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 112: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a1 seed 122 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 122 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 122 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 122: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a1 seed 132 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 132 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 132 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 132: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a1 seed 142 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 142 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 142 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 142: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a1 seed 152 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 152 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 152 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 152: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "a1 seed 162 control: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 162 H: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 162 R: EVAL labels/split identical"
+  ],
+  [
+   "PASS",
+   "a1 seed 162: rounds 1-20 EVAL predictions bit-identical across control, H and R"
+  ],
+  [
+   "PASS",
+   "per-cell D_H and D_R CITL (OUT/ER/LR) reproduce random4_per_cell.csv (max |diff| 0.00e+00)"
+  ],
+  [
+   "PASS",
+   "seed-averaged D_H CITL (OUT/ER/LR) reproduces primary_summary.csv per_seed (max |diff| 2.51e-13)"
+  ]
+ ],
+ "status": "post-hoc descriptive extraction (plan v9.5 WP-C1/C2); not prespecified; no p-values reported"
+}

@@ -1,0 +1,87 @@
+{
+ "script": "holm_v2.py",
+ "script_sha256": "568aa17701ab19ea99e5967be8bfa284924bd8f74c344bdab6ab68c0676e0ea9",
+ "run_at": "2026-11-26 21:51:22 IST",
+ "protocol_sha256": "4e3b5049c8c6d17540601444fc4e11d72327e1f95768b12d19bc13f95e065341",
+ "family_alpha": 0.05,
+ "m": 4,
+ "checks_passed": 11,
+ "input_files_sha256": {
+  "B1/analysis/B1_H1_and_decision.json": "626b8a57c8654ec78781d88bee07804a5d3d02e11023766c71b27836a0be217e",
+  "B3/analysis/B3_H3_and_decision.json": "b7c133ebc8e2504287edece6b35ed2dee4561cef63806f11e607dbec4fec0deb",
+  "B4/analysis/B4_H4_and_decision.json": "2543c50755644abe788557f2077938fd458417e04849e82936e8c3025fdd6db4"
+ },
+ "results": {
+  "H1a": {
+   "source": "B1_H1_and_decision.json: H1a_contrast_primary (E3 - FedSGD, E)",
+   "mean": -0.062338991548993944,
+   "t_lo": -0.0859686006785791,
+   "t_hi": -0.038709382419408786,
+   "n_neg": 8,
+   "n_pos": 0,
+   "p_unadjusted": 0.0078125,
+   "holm_rank": 1,
+   "holm_multiplier": 4,
+   "p_holm": 0.03125,
+   "unadjusted_criteria": {
+    "mean_lt_0": true,
+    "manipulation_check_AUROC_ge_0.80": true,
+    "calibration_part": true
+   },
+   "final_status": "met"
+  },
+  "H1b": {
+   "source": "B1_H1_and_decision.json: H1b (E5 - E1, E, rounds 1-60)",
+   "mean": 0.0021672273930995146,
+   "t_lo": 9.894580255822476e-05,
+   "t_hi": 0.004235508983640805,
+   "n_neg": 1,
+   "n_pos": 7,
+   "p_unadjusted": 0.046875,
+   "holm_rank": 4,
+   "holm_multiplier": 1,
+   "p_holm": 0.046875,
+   "unadjusted_criteria": {
+    "mean_lt_0": false
+   },
+   "final_status": "not met"
+  },
+  "H3": {
+   "source": "B3_H3_and_decision.json: H3 (D outage - control, E, rounds 21-40)",
+   "mean": -0.004410303172890319,
+   "t_lo": -0.0046498034710430736,
+   "t_hi": -0.004170802874737565,
+   "n_neg": 8,
+   "n_pos": 0,
+   "p_unadjusted": 0.0078125,
+   "holm_rank": 2,
+   "holm_multiplier": 3,
+   "p_holm": 0.03125,
+   "unadjusted_criteria": {
+    "mean_lt_0": true
+   },
+   "final_status": "met"
+  },
+  "H4": {
+   "source": "B4_H4_and_decision.json: H4 (fed LR - pooled LR, E, rounds 1-20, mean over alpha)",
+   "mean": -0.06799120670898025,
+   "t_lo": -0.0790826822046729,
+   "t_hi": -0.0568997312132876,
+   "n_neg": 8,
+   "n_pos": 0,
+   "p_unadjusted": 0.0078125,
+   "holm_rank": 3,
+   "holm_multiplier": 2,
+   "p_holm": 0.03125,
+   "unadjusted_criteria": {
+    "mean_lt_0": true
+   },
+   "final_status": "met"
+  }
+ },
+ "section7_rows": {
+  "H1": "H1a met, H1b not monotone",
+  "H3": "H3 met",
+  "H4": "H4 met"
+ }
+}

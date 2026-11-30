@@ -1,0 +1,42 @@
+{
+ "script": "holm_v3.py",
+ "script_sha256": "e6e5b860a20d1886e52a2c2a393930fe6d18cd431acd5c742f12828f502edd42",
+ "run_at": "2026-11-27 21:06:33 IST",
+ "protocol_sha256": "a9950a056ad64039523242462ae623dc4f0ac6d4ae5ab45a92c28cf25d085619",
+ "dry_run": false,
+ "family_alpha": 0.05,
+ "m": 2,
+ "checks_passed": 7,
+ "input_file_sha256": {
+  "analysis/C1_H5_H6_and_decision.json": "4e1d53b9ba76c0e32945b5bb60ccb6ec4ecfe4cccf8dc06849f28ce225d505bb"
+ },
+ "results": {
+  "H5": {
+   "p_unadjusted": 1.9073486328125e-06,
+   "holm_rank": 1,
+   "holm_multiplier": 2,
+   "p_holm": 3.814697265625e-06,
+   "unadjusted_criteria": {
+    "mean_Q_lt_0": true,
+    "Q_t_hi_lt_0": true
+   },
+   "final_status": "met"
+  },
+  "H6": {
+   "p_unadjusted": 0.18691062927246094,
+   "holm_rank": 2,
+   "holm_multiplier": 1,
+   "p_holm": 0.18691062927246094,
+   "unadjusted_criteria": {
+    "N_t_hi_lt_margin": false,
+    "mean_N_minus_margin_lt_0": false
+   },
+   "final_status": "not met",
+   "interval_for_N": "above 0"
+  }
+ },
+ "section7_rows": {
+  "H5": "H5 met",
+  "H6": "H6 not met"
+ }
+}

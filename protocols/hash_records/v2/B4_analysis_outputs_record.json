@@ -1,0 +1,24 @@
+{
+ "written_IST": "2026-11-26 21:51:13 IST",
+ "analysis_script": "analyze_B4.py",
+ "analysis_script_sha256": "b07258b1abafaa1f7c20d4d7915c78cbc747a30a0819441c8cdbd2cf821d814f",
+ "analysis_run_at_IST": "2026-11-26 21:46:39 IST",
+ "run_log.json_sha256": "35963446680b827cf04572ee2f753a03a8b98380503ac7c0c5cbec92c7a80833",
+ "analyze_B4_console.log_sha256": "041d7fda4a46fc192e3c85f3b56bed4473fb25c0b5fc014ae29714725f26b295",
+ "outputs_sha256": {
+  "analysis/B4_cells.csv": "808a0c86673114968b3437586616ba881523bcc19507ec1f172bb64275c46de5",
+  "analysis/B4_delta_req.csv": "90149fb63eb2b994c6a26b05c414702924008c8a64f8318413bb7f2b595ebe21",
+  "analysis/B4_H4_and_decision.json": "2543c50755644abe788557f2077938fd458417e04849e82936e8c3025fdd6db4",
+  "analysis/B4_per_round.csv": "2391b3757c13aed5d43860a9a2ec1ecc617e42bbefafe498196f9612580ef50f",
+  "analysis/B4_per_seed.csv": "8bfa1d9f83c0bb429bb01e39522efca7cca4d2532c583712ce74421ebd98908d",
+  "analysis/B4_results.csv": "2c2cf7c133c3e696dbfe4ddcd4543c51e305f79c47b44dc93156d26df0716e2f"
+ },
+ "outputs_bytes": {
+  "analysis/B4_cells.csv": 14829,
+  "analysis/B4_delta_req.csv": 2308,
+  "analysis/B4_H4_and_decision.json": 2018,
+  "analysis/B4_per_round.csv": 292763,
+  "analysis/B4_per_seed.csv": 56595,
+  "analysis/B4_results.csv": 44969
+ }
+}

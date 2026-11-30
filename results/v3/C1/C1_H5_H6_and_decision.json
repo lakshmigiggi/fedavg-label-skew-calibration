@@ -1,0 +1,1415 @@
+{
+  "script": "analyze_C1.py",
+  "script_sha256": "30969d4b2241e1a9ab3e6dc59a5642703ce12c536a1e8bd8bd55332860dbf7f5",
+  "recalibrators_sha256": "d21f21ff5882214a9969b7808cb4efb2c1767f5c446ccbbed1552d6b1c06063d",
+  "run_at": "2026-11-27 21:06:32 IST",
+  "protocol_file": "protocol_v3.1_FINAL.md",
+  "protocol_sha256": "a9950a056ad64039523242462ae623dc4f0ac6d4ae5ab45a92c28cf25d085619",
+  "checks_passed": 312,
+  "checks": [
+    [
+      "PASS",
+      "analyze_C1.py unchanged since pre-launch record (30969d4b2241)"
+    ],
+    [
+      "PASS",
+      "recalibrators.py unchanged"
+    ],
+    [
+      "PASS",
+      "protocol_v3.1_FINAL.md matches v3_freeze_record.json"
+    ],
+    [
+      "PASS",
+      "run_log: 60 runs, every (alpha, seed) exactly once"
+    ],
+    [
+      "PASS",
+      "run_log: all 60 runs exit code 0"
+    ],
+    [
+      "PASS",
+      "run_log: training script and inputs unchanged before/after every run and across the batch"
+    ],
+    [
+      "PASS",
+      "run_log: train and driver hashes = pre-launch"
+    ],
+    [
+      "PASS",
+      "run_log: full batch, --smoke-test never used"
+    ],
+    [
+      "PASS",
+      "run_log: batch input hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "run_log and pre-launch record are real (not dry-run) records, as this mode requires"
+    ],
+    [
+      "PASS",
+      "EVAL half re-derived (rng 20251014) equals protocol-v1 ev_idx"
+    ],
+    [
+      "PASS",
+      "E n = 418,492 (59,786 positive); validation split n = 34,254"
+    ],
+    [
+      "PASS",
+      "a0.2 s302: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s302: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s302: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s302: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s302: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s312: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s312: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s312: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s312: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s312: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s322: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s322: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s322: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s322: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s322: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s332: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s332: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s332: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s332: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s332: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s342: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s342: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s342: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s342: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s342: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s352: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s352: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s352: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s352: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s352: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s362: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s362: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s362: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s362: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s362: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s372: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s372: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s372: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s372: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s372: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s382: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s382: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s382: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s382: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s382: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s392: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s392: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s392: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s392: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s392: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s402: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s402: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s402: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s402: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s402: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s412: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s412: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s412: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s412: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s412: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s422: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s422: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s422: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s422: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s422: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s432: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s432: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s432: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s432: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s432: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s442: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s442: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s442: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s442: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s442: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s452: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s452: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s452: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s452: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s452: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s462: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s462: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s462: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s462: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s462: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s472: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s472: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s472: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s472: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s472: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s482: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s482: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s482: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s482: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s482: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.2 s492: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.2 s492: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.2 s492: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.2 s492: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.2 s492: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s302: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s302: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s302: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s302: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s302: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s312: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s312: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s312: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s312: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s312: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s322: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s322: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s322: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s322: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s322: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s332: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s332: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s332: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s332: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s332: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s342: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s342: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s342: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s342: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s342: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s352: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s352: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s352: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s352: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s352: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s362: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s362: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s362: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s362: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s362: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s372: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s372: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s372: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s372: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s372: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s382: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s382: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s382: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s382: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s382: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s392: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s392: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s392: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s392: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s392: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s402: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s402: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s402: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s402: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s402: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s412: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s412: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s412: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s412: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s412: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s422: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s422: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s422: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s422: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s422: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s432: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s432: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s432: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s432: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s432: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s442: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s442: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s442: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s442: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s442: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s452: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s452: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s452: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s452: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s452: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s462: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s462: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s462: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s462: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s462: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s472: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s472: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s472: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s472: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s472: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s482: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s482: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s482: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s482: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s482: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a0.5 s492: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a0.5 s492: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a0.5 s492: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a0.5 s492: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a0.5 s492: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s302: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s302: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s302: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s302: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s302: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s312: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s312: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s312: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s312: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s312: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s322: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s322: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s322: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s322: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s322: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s332: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s332: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s332: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s332: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s332: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s342: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s342: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s342: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s342: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s342: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s352: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s352: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s352: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s352: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s352: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s362: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s362: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s362: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s362: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s362: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s372: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s372: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s372: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s372: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s372: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s382: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s382: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s382: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s382: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s382: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s392: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s392: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s392: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s392: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s392: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s402: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s402: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s402: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s402: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s402: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s412: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s412: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s412: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s412: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s412: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s422: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s422: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s422: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s422: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s422: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s432: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s432: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s432: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s432: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s432: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s442: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s442: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s442: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s442: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s442: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s452: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s452: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s452: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s452: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s452: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s462: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s462: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s462: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s462: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s462: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s472: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s472: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s472: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s472: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s472: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s482: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s482: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s482: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s482: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s482: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ],
+    [
+      "PASS",
+      "a1 s492: full run, 1 thread, no test, inputs unchanged, real training output"
+    ],
+    [
+      "PASS",
+      "a1 s492: script, data, E, model, partition and hold-out hashes equal pre-launch record"
+    ],
+    [
+      "PASS",
+      "a1 s492: CAL5 and CAL1 located inside the calibration sets"
+    ],
+    [
+      "PASS",
+      "a1 s492: training-portion counts reproduce"
+    ],
+    [
+      "PASS",
+      "a1 s492: rounds 41-60 of finite logits on calibration sets, training portions, E and EVAL"
+    ]
+  ],
+  "H5_primary_E": {
+    "n": 20,
+    "n_excluded": 0,
+    "mean": -0.039214560074014575,
+    "sd": 0.013385116103870375,
+    "t_lo": -0.04547898724100711,
+    "t_hi": -0.03295013290702204,
+    "n_neg": 20,
+    "n_pos": 0,
+    "min": -0.06656368614370221,
+    "max": -0.010730659460611235,
+    "signflip_p": 1.9073486328125e-06,
+    "unadjusted_criteria": {
+      "mean_lt_0": true,
+      "t_hi_lt_0": true
+    }
+  },
+  "H6_primary_E": {
+    "evaluable": true,
+    "n_failed_FIR_fits": 0,
+    "n_runs_with_failed_FIR": 0,
+    "N": {
+      "n": 20,
+      "n_excluded": 0,
+      "mean": 0.0066396410136655894,
+      "sd": 0.005369117541381162,
+      "t_lo": 0.00412681665502751,
+      "t_hi": 0.009152465372303669,
+      "n_neg": 1,
+      "n_pos": 19,
+      "min": -0.0038642983437094393,
+      "max": 0.016538227902703213,
+      "signflip_p": ""
+    },
+    "N_minus_margin": {
+      "n": 20,
+      "n_excluded": 0,
+      "mean": 0.0016396410136655896,
+      "sd": 0.005369117541381162,
+      "t_lo": -0.0008731833449724896,
+      "t_hi": 0.004152465372303669,
+      "n_neg": 10,
+      "n_pos": 10,
+      "min": -0.008864298343709439,
+      "max": 0.011538227902703212,
+      "signflip_p": 0.18691062927246094
+    },
+    "margin": 0.005,
+    "unadjusted_criteria": {
+      "N_t_hi_lt_margin": false,
+      "mean_N_minus_margin_lt_0": false
+    },
+    "signflip_p": 0.18691062927246094,
+    "interval_for_N": "above 0"
+  },
+  "sensitivity_EVAL": {
+    "H5": {
+      "n": 20,
+      "n_excluded": 0,
+      "mean": -0.04931523459802052,
+      "sd": 0.012574614936327003,
+      "t_lo": -0.05520033554225659,
+      "t_hi": -0.04343013365378445,
+      "n_neg": 20,
+      "n_pos": 0,
+      "min": -0.07522496608520991,
+      "max": -0.02402585216188848,
+      "signflip_p": 1.9073486328125e-06,
+      "unadjusted_criteria": {
+        "mean_lt_0": true,
+        "t_hi_lt_0": true
+      }
+    },
+    "H6": {
+      "evaluable": true,
+      "n_failed_FIR_fits": 0,
+      "n_runs_with_failed_FIR": 0,
+      "N": {
+        "n": 20,
+        "n_excluded": 0,
+        "mean": 0.009580162758999882,
+        "sd": 0.004412933066951704,
+        "t_lo": 0.007514846509502548,
+        "t_hi": 0.011645479008497215,
+        "n_neg": 0,
+        "n_pos": 20,
+        "min": 0.0006800947155206303,
+        "max": 0.016303400771041924,
+        "signflip_p": ""
+      },
+      "N_minus_margin": {
+        "n": 20,
+        "n_excluded": 0,
+        "mean": 0.004580162758999882,
+        "sd": 0.004412933066951704,
+        "t_lo": 0.0025148465095025485,
+        "t_hi": 0.006645479008497214,
+        "n_neg": 1,
+        "n_pos": 19,
+        "min": -0.0043199052844793695,
+        "max": 0.011303400771041923,
+        "signflip_p": 0.0002384185791015625
+      },
+      "margin": 0.005,
+      "unadjusted_criteria": {
+        "N_t_hi_lt_margin": false,
+        "mean_N_minus_margin_lt_0": false
+      },
+      "signflip_p": 0.0002384185791015625,
+      "interval_for_N": "above 0"
+    }
+  },
+  "note": "p values are unadjusted; success requires Holm-adjusted p <= 0.05 (holm_v3.py).",
+  "dry_run": false,
+  "failed_fits": {
+    "rule": "v3.1 Section 5 and clarifications 15-16: FIR failure in any run -> H6 not evaluable (not met; p = 1 in Holm); descriptives: seed dropped for that method if any alpha run failed (count reported), per-alpha rows use every run with a value; no re-fitting",
+    "n_failed_round_fits_by_method": {
+      "FIR": 0,
+      "FPS": 68,
+      "FTS": 0,
+      "MMT": 0,
+      "FIR-5": 0,
+      "FIR-1": 0
+    },
+    "n_runs_with_a_failed_fit_by_method": {
+      "FIR": 0,
+      "FPS": 4,
+      "FTS": 0,
+      "MMT": 0,
+      "FIR-5": 0,
+      "FIR-1": 0
+    }
+  },
+  "delta_LA_minus_delta_FIR_seed_level": {
+    "n": 20,
+    "n_excluded": 0,
+    "mean": 0.042758772504208134,
+    "sd": 0.062029435860271924,
+    "t_lo": 0.013728102905163821,
+    "t_hi": 0.07178944210325244,
+    "n_neg": 4,
+    "n_pos": 16,
+    "min": -0.07640118330009571,
+    "max": 0.1548178517400872,
+    "signflip_p": ""
+  },
+  "correlations": {
+    "g_a vs RAW offset, E (60 runs)": 0.9576205957122762,
+    "g_a vs RAW offset, EVAL (60 runs)": 0.9573024475869989,
+    "delta_LA vs delta_FIR (60 runs)": 0.9617162717140021
+  },
+  "prevalence": {
+    "training_2025_all_rows": 0.1513030857838742,
+    "EVAL_2025": 0.15133115366651098,
+    "E_2023": 0.14286055647419785
+  }
+}

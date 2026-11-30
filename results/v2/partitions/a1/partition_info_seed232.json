@@ -1,0 +1,47 @@
+{
+  "alpha": 1.0,
+  "seed": 232,
+  "accepted_at_attempt": 1,
+  "failed_clients": [
+    1,
+    5,
+    7,
+    9
+  ],
+  "client_sizes": [
+    50217,
+    8846,
+    24011,
+    33686,
+    19063,
+    4477,
+    48131,
+    9917,
+    28505,
+    12924
+  ],
+  "client_positive_rate": [
+    0.039,
+    0.2917,
+    0.0523,
+    0.0728,
+    0.1931,
+    0.4655,
+    0.1834,
+    0.4783,
+    0.1152,
+    0.4189
+  ],
+  "failed_share_of_rows": 0.15082347347743946,
+  "failed_share_of_positives": 0.4085283497340059,
+  "prevalence_full": 0.1513030857838742,
+  "prevalence_remaining": 0.1053861983272188,
+  "constraints": {
+    "min_samples": 100,
+    "min_positives": 30,
+    "prevalence_range": [
+      0.002,
+      0.9
+    ]
+  }
+}

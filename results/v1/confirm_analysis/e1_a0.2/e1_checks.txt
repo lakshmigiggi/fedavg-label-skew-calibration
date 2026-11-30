@@ -1,0 +1,1273 @@
+PASS  arm name outage allowed 
+PASS  arm outage given once 
+PASS  arm name control allowed 
+PASS  arm control given once 
+PASS  outage and control arms given 
+PASS  outage 92: config test_data_loaded is False 
+PASS  outage 92: config no_test is True 
+PASS  outage 92: seed matches 92
+PASS  outage 92: no test keys in npz 
+PASS  outage 92: FIT and EVAL disjoint 
+PASS  outage 92: shapes match the split 
+PASS  outage 92: labels binary 
+PASS  outage 92: schedule sha256 equals config 8fdde1c5d45ec6fff48d577b141f227bb1af4e5fd26ef74f99dafa2d34c5c1e8 vs 8fdde1c5d45ec6fff48d577b141f227bb1af4e5fd26ef74f99dafa2d34c5c1e8
+PASS  control 92: config test_data_loaded is False 
+PASS  control 92: config no_test is True 
+PASS  control 92: seed matches 92
+PASS  control 92: no test keys in npz 
+PASS  control 92: FIT and EVAL disjoint 
+PASS  control 92: shapes match the split 
+PASS  control 92: labels binary 
+PASS  outage 92: partition_file is inside folder a0.2 phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\brfss_client_partitions_seed92.npz
+PASS  outage 92: partition_sha256 equals control 
+PASS  outage 92: client sizes/rates equal control 
+PASS  outage 92: y_val, fit_idx, ev_idx identical to control 
+PASS  control 92: partition_file is inside folder a0.2 phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\brfss_client_partitions_seed92.npz
+PASS  control 92: partition_sha256 equals control 
+PASS  control 92: client sizes/rates equal control 
+PASS  control 92: y_val, fit_idx, ev_idx identical to control 
+PASS  seed 92: assignment deterministic 
+PASS  seed 92: shard class counts equal largest-remainder targets 
+PASS  seed 92: every FIT row in exactly one shard 
+PASS  seed 92: eligibility equals the >= 10 positive / >= 10 negative rule on the targets 
+PASS  outage 92: round 20 saved 
+PASS  outage 92 R20: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 92 R20: present == all (secondary round / control) 
+PASS  outage 92 R20: raw citl equals Baseline A raw -0.061998330526452566 vs -0.061998330526452566
+PASS  outage 92 R20: raw ece equals Baseline A raw 0.061998330526452566 vs 0.061998330526452566
+PASS  outage 92 R20: raw brier equals Baseline A raw 0.11454328056363852 vs 0.11454328056363852
+PASS  outage 92 R20: raw eval_logloss equals Baseline A raw 0.3693662619501104 vs 0.3693662619501104
+PASS  outage 92 R20: FedTemp single-client == Baseline A a_inv_T (exact) 0.7257748446883237 vs 0.7257748446883237 (diff 0.000e+00)
+PASS  outage 92 R20: unweighted mean of one value is that value 
+PASS  outage 92 R20: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 92: round 40 saved 
+PASS  outage 92 R40: history available_clients equal the schedule [2, 3, 5, 6, 7, 8] vs [2, 3, 5, 6, 7, 8]
+PASS  outage 92 R40: raw citl equals Baseline A raw -0.089788777613728 vs -0.089788777613728
+PASS  outage 92 R40: raw ece equals Baseline A raw 0.089788777613728 vs 0.089788777613728
+PASS  outage 92 R40: raw brier equals Baseline A raw 0.12197101094659613 vs 0.12197101094659613
+PASS  outage 92 R40: raw eval_logloss equals Baseline A raw 0.40494364707411745 vs 0.40494364707411745
+PASS  outage 92 R40: FedTemp single-client == Baseline A a_inv_T (exact) 0.6077326348909133 vs 0.6077326348909133 (diff 0.000e+00)
+PASS  outage 92 R40: unweighted mean of one value is that value 
+PASS  outage 92 R40: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 92: round 41 saved 
+PASS  outage 92 R41: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 92 R41: present == all (secondary round / control) 
+PASS  outage 92 R41: raw citl equals Baseline A raw -0.06627071019903176 vs -0.06627071019903176
+PASS  outage 92 R41: raw ece equals Baseline A raw 0.06627071019903176 vs 0.06627071019903176
+PASS  outage 92 R41: raw brier equals Baseline A raw 0.11608310519360454 vs 0.11608310519360454
+PASS  outage 92 R41: raw eval_logloss equals Baseline A raw 0.3750374627458805 vs 0.3750374627458805
+PASS  outage 92 R41: FedTemp single-client == Baseline A a_inv_T (exact) 0.7109028105067778 vs 0.7109028105067778 (diff 0.000e+00)
+PASS  outage 92 R41: unweighted mean of one value is that value 
+PASS  outage 92 R41: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 92: round 45 saved 
+PASS  outage 92 R45: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 92 R45: present == all (secondary round / control) 
+PASS  outage 92 R45: raw citl equals Baseline A raw -0.06760568293323005 vs -0.06760568293323005
+PASS  outage 92 R45: raw ece equals Baseline A raw 0.06760568293323006 vs 0.06760568293323006
+PASS  outage 92 R45: raw brier equals Baseline A raw 0.11639289876994187 vs 0.11639289876994187
+PASS  outage 92 R45: raw eval_logloss equals Baseline A raw 0.375990573004675 vs 0.375990573004675
+PASS  outage 92 R45: FedTemp single-client == Baseline A a_inv_T (exact) 0.7063888809074497 vs 0.7063888809074497 (diff 0.000e+00)
+PASS  outage 92 R45: unweighted mean of one value is that value 
+PASS  outage 92 R45: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 92: round 50 saved 
+PASS  outage 92 R50: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 92 R50: present == all (secondary round / control) 
+PASS  outage 92 R50: raw citl equals Baseline A raw -0.0695178509545808 vs -0.0695178509545808
+PASS  outage 92 R50: raw ece equals Baseline A raw 0.0695178509545808 vs 0.0695178509545808
+PASS  outage 92 R50: raw brier equals Baseline A raw 0.11693803142040594 vs 0.11693803142040594
+PASS  outage 92 R50: raw eval_logloss equals Baseline A raw 0.3790921947340929 vs 0.3790921947340929
+PASS  outage 92 R50: FedTemp single-client == Baseline A a_inv_T (exact) 0.6956370696202478 vs 0.6956370696202478 (diff 0.000e+00)
+PASS  outage 92 R50: unweighted mean of one value is that value 
+PASS  outage 92 R50: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 92: round 60 saved 
+PASS  outage 92 R60: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 92 R60: present == all (secondary round / control) 
+PASS  outage 92 R60: raw citl equals Baseline A raw -0.07116490667738168 vs -0.07116490667738168
+PASS  outage 92 R60: raw ece equals Baseline A raw 0.07116490667738168 vs 0.07116490667738168
+PASS  outage 92 R60: raw brier equals Baseline A raw 0.1177426753924872 vs 0.1177426753924872
+PASS  outage 92 R60: raw eval_logloss equals Baseline A raw 0.3816665299071702 vs 0.3816665299071702
+PASS  outage 92 R60: FedTemp single-client == Baseline A a_inv_T (exact) 0.6928084968695312 vs 0.6928084968695312 (diff 0.000e+00)
+PASS  outage 92 R60: unweighted mean of one value is that value 
+PASS  outage 92 R60: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 92: round 20 saved 
+PASS  control 92 R20: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 92 R20: present == all (secondary round / control) 
+PASS  control 92 R20: raw citl equals Baseline A raw -0.061998330526452566 vs -0.061998330526452566
+PASS  control 92 R20: raw ece equals Baseline A raw 0.061998330526452566 vs 0.061998330526452566
+PASS  control 92 R20: raw brier equals Baseline A raw 0.11454328056363852 vs 0.11454328056363852
+PASS  control 92 R20: raw eval_logloss equals Baseline A raw 0.3693662619501104 vs 0.3693662619501104
+PASS  control 92 R20: FedTemp single-client == Baseline A a_inv_T (exact) 0.7257748446883237 vs 0.7257748446883237 (diff 0.000e+00)
+PASS  control 92 R20: unweighted mean of one value is that value 
+PASS  control 92 R20: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 92: round 40 saved 
+PASS  control 92 R40: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 92 R40: present == all (secondary round / control) 
+PASS  control 92 R40: raw citl equals Baseline A raw -0.0669657110895581 vs -0.0669657110895581
+PASS  control 92 R40: raw ece equals Baseline A raw 0.0669657110895581 vs 0.0669657110895581
+PASS  control 92 R40: raw brier equals Baseline A raw 0.11596188690699288 vs 0.11596188690699288
+PASS  control 92 R40: raw eval_logloss equals Baseline A raw 0.37547397648795267 vs 0.37547397648795267
+PASS  control 92 R40: FedTemp single-client == Baseline A a_inv_T (exact) 0.7039454139640848 vs 0.7039454139640848 (diff 0.000e+00)
+PASS  control 92 R40: unweighted mean of one value is that value 
+PASS  control 92 R40: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 92: round 41 saved 
+PASS  control 92 R41: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 92 R41: present == all (secondary round / control) 
+PASS  control 92 R41: raw citl equals Baseline A raw -0.0656657099472561 vs -0.0656657099472561
+PASS  control 92 R41: raw ece equals Baseline A raw 0.0656657099472561 vs 0.0656657099472561
+PASS  control 92 R41: raw brier equals Baseline A raw 0.11587784776227117 vs 0.11587784776227117
+PASS  control 92 R41: raw eval_logloss equals Baseline A raw 0.3745622745987022 vs 0.3745622745987022
+PASS  control 92 R41: FedTemp single-client == Baseline A a_inv_T (exact) 0.7126242341922358 vs 0.7126242341922358 (diff 0.000e+00)
+PASS  control 92 R41: unweighted mean of one value is that value 
+PASS  control 92 R41: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 92: round 45 saved 
+PASS  control 92 R45: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 92 R45: present == all (secondary round / control) 
+PASS  control 92 R45: raw citl equals Baseline A raw -0.06646054241590584 vs -0.06646054241590584
+PASS  control 92 R45: raw ece equals Baseline A raw 0.06646054241590584 vs 0.06646054241590584
+PASS  control 92 R45: raw brier equals Baseline A raw 0.11615651137239186 vs 0.11615651137239186
+PASS  control 92 R45: raw eval_logloss equals Baseline A raw 0.3752116078733334 vs 0.3752116078733334
+PASS  control 92 R45: FedTemp single-client == Baseline A a_inv_T (exact) 0.7107634107441656 vs 0.7107634107441656 (diff 0.000e+00)
+PASS  control 92 R45: unweighted mean of one value is that value 
+PASS  control 92 R45: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 92: round 50 saved 
+PASS  control 92 R50: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 92 R50: present == all (secondary round / control) 
+PASS  control 92 R50: raw citl equals Baseline A raw -0.07088458596079399 vs -0.07088458596079399
+PASS  control 92 R50: raw ece equals Baseline A raw 0.07088458596079397 vs 0.07088458596079397
+PASS  control 92 R50: raw brier equals Baseline A raw 0.11728854549990465 vs 0.11728854549990465
+PASS  control 92 R50: raw eval_logloss equals Baseline A raw 0.38031862555614515 vs 0.38031862555614515
+PASS  control 92 R50: FedTemp single-client == Baseline A a_inv_T (exact) 0.6918656183332699 vs 0.6918656183332699 (diff 0.000e+00)
+PASS  control 92 R50: unweighted mean of one value is that value 
+PASS  control 92 R50: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 92: round 60 saved 
+PASS  control 92 R60: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 92 R60: present == all (secondary round / control) 
+PASS  control 92 R60: raw citl equals Baseline A raw -0.07270309603039991 vs -0.07270309603039991
+PASS  control 92 R60: raw ece equals Baseline A raw 0.0727030960303999 vs 0.0727030960303999
+PASS  control 92 R60: raw brier equals Baseline A raw 0.11804132668287046 vs 0.11804132668287046
+PASS  control 92 R60: raw eval_logloss equals Baseline A raw 0.3833687869441974 vs 0.3833687869441974
+PASS  control 92 R60: FedTemp single-client == Baseline A a_inv_T (exact) 0.6859735417873074 vs 0.6859735417873074 (diff 0.000e+00)
+PASS  control 92 R60: unweighted mean of one value is that value 
+PASS  control 92 R60: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  seed 92: E1 raw D_H(R40) equals copied Baseline A raw D_H 
+PASS  outage 102: config test_data_loaded is False 
+PASS  outage 102: config no_test is True 
+PASS  outage 102: seed matches 102
+PASS  outage 102: no test keys in npz 
+PASS  outage 102: FIT and EVAL disjoint 
+PASS  outage 102: shapes match the split 
+PASS  outage 102: labels binary 
+PASS  outage 102: schedule sha256 equals config 918b3b1715d04132d65fe6a7dbc9288d3ccf243dd1bf9124f117f16b23f53b15 vs 918b3b1715d04132d65fe6a7dbc9288d3ccf243dd1bf9124f117f16b23f53b15
+PASS  control 102: config test_data_loaded is False 
+PASS  control 102: config no_test is True 
+PASS  control 102: seed matches 102
+PASS  control 102: no test keys in npz 
+PASS  control 102: FIT and EVAL disjoint 
+PASS  control 102: shapes match the split 
+PASS  control 102: labels binary 
+PASS  outage 102: partition_file is inside folder a0.2 phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\brfss_client_partitions_seed102.npz
+PASS  outage 102: partition_sha256 equals control 
+PASS  outage 102: client sizes/rates equal control 
+PASS  outage 102: y_val, fit_idx, ev_idx identical to control 
+PASS  control 102: partition_file is inside folder a0.2 phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\brfss_client_partitions_seed102.npz
+PASS  control 102: partition_sha256 equals control 
+PASS  control 102: client sizes/rates equal control 
+PASS  control 102: y_val, fit_idx, ev_idx identical to control 
+PASS  seed 102: assignment deterministic 
+PASS  seed 102: shard class counts equal largest-remainder targets 
+PASS  seed 102: every FIT row in exactly one shard 
+PASS  seed 102: eligibility equals the >= 10 positive / >= 10 negative rule on the targets 
+PASS  outage 102: round 20 saved 
+PASS  outage 102 R20: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 102 R20: present == all (secondary round / control) 
+PASS  outage 102 R20: raw citl equals Baseline A raw -0.09659735403495305 vs -0.09659735403495305
+PASS  outage 102 R20: raw ece equals Baseline A raw 0.09659735403495304 vs 0.09659735403495304
+PASS  outage 102 R20: raw brier equals Baseline A raw 0.1232959246656425 vs 0.1232959246656425
+PASS  outage 102 R20: raw eval_logloss equals Baseline A raw 0.41551715221993757 vs 0.41551715221993757
+PASS  outage 102 R20: FedTemp single-client == Baseline A a_inv_T (exact) 0.5773124338922917 vs 0.5773124338922917 (diff 0.000e+00)
+PASS  outage 102 R20: unweighted mean of one value is that value 
+PASS  outage 102 R20: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 102: round 40 saved 
+PASS  outage 102 R40: history available_clients equal the schedule [0, 1, 2, 3, 8, 9] vs [0, 1, 2, 3, 8, 9]
+PASS  outage 102 R40: raw citl equals Baseline A raw -0.13020011351865848 vs -0.13020011351865848
+PASS  outage 102 R40: raw ece equals Baseline A raw 0.13020011351865846 vs 0.13020011351865846
+PASS  outage 102 R40: raw brier equals Baseline A raw 0.13861955871444023 vs 0.13861955871444023
+PASS  outage 102 R40: raw eval_logloss equals Baseline A raw 0.5500187228821348 vs 0.5500187228821348
+PASS  outage 102 R40: FedTemp single-client == Baseline A a_inv_T (exact) 0.4160073618142893 vs 0.4160073618142893 (diff 0.000e+00)
+PASS  outage 102 R40: unweighted mean of one value is that value 
+PASS  outage 102 R40: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 102: round 41 saved 
+PASS  outage 102 R41: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 102 R41: present == all (secondary round / control) 
+PASS  outage 102 R41: raw citl equals Baseline A raw -0.09115308416586043 vs -0.09115308416586043
+PASS  outage 102 R41: raw ece equals Baseline A raw 0.09115308416586045 vs 0.09115308416586045
+PASS  outage 102 R41: raw brier equals Baseline A raw 0.12308033397778324 vs 0.12308033397778324
+PASS  outage 102 R41: raw eval_logloss equals Baseline A raw 0.4131123634363741 vs 0.4131123634363741
+PASS  outage 102 R41: FedTemp single-client == Baseline A a_inv_T (exact) 0.5948062059624801 vs 0.5948062059624801 (diff 0.000e+00)
+PASS  outage 102 R41: unweighted mean of one value is that value 
+PASS  outage 102 R41: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 102: round 45 saved 
+PASS  outage 102 R45: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 102 R45: present == all (secondary round / control) 
+PASS  outage 102 R45: raw citl equals Baseline A raw -0.09648569155870285 vs -0.09648569155870285
+PASS  outage 102 R45: raw ece equals Baseline A raw 0.09648569155870286 vs 0.09648569155870286
+PASS  outage 102 R45: raw brier equals Baseline A raw 0.12450343078554345 vs 0.12450343078554345
+PASS  outage 102 R45: raw eval_logloss equals Baseline A raw 0.42673249871834307 vs 0.42673249871834307
+PASS  outage 102 R45: FedTemp single-client == Baseline A a_inv_T (exact) 0.5603340730636217 vs 0.5603340730636217 (diff 0.000e+00)
+PASS  outage 102 R45: unweighted mean of one value is that value 
+PASS  outage 102 R45: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 102: round 50 saved 
+PASS  outage 102 R50: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 102 R50: present == all (secondary round / control) 
+PASS  outage 102 R50: raw citl equals Baseline A raw -0.09367607920326096 vs -0.09367607920326096
+PASS  outage 102 R50: raw ece equals Baseline A raw 0.09367607920326096 vs 0.09367607920326096
+PASS  outage 102 R50: raw brier equals Baseline A raw 0.12408390750831681 vs 0.12408390750831681
+PASS  outage 102 R50: raw eval_logloss equals Baseline A raw 0.4179954063928933 vs 0.4179954063928933
+PASS  outage 102 R50: FedTemp single-client == Baseline A a_inv_T (exact) 0.5850869048623781 vs 0.5850869048623781 (diff 0.000e+00)
+PASS  outage 102 R50: unweighted mean of one value is that value 
+PASS  outage 102 R50: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 102: round 60 saved 
+PASS  outage 102 R60: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 102 R60: present == all (secondary round / control) 
+PASS  outage 102 R60: raw citl equals Baseline A raw -0.09817544172977266 vs -0.09817544172977266
+PASS  outage 102 R60: raw ece equals Baseline A raw 0.09817544172977266 vs 0.09817544172977266
+PASS  outage 102 R60: raw brier equals Baseline A raw 0.1257334871178673 vs 0.1257334871178673
+PASS  outage 102 R60: raw eval_logloss equals Baseline A raw 0.4282563906081299 vs 0.4282563906081299
+PASS  outage 102 R60: FedTemp single-client == Baseline A a_inv_T (exact) 0.5694096172449252 vs 0.5694096172449252 (diff 0.000e+00)
+PASS  outage 102 R60: unweighted mean of one value is that value 
+PASS  outage 102 R60: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 102: round 20 saved 
+PASS  control 102 R20: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 102 R20: present == all (secondary round / control) 
+PASS  control 102 R20: raw citl equals Baseline A raw -0.09659735403495305 vs -0.09659735403495305
+PASS  control 102 R20: raw ece equals Baseline A raw 0.09659735403495304 vs 0.09659735403495304
+PASS  control 102 R20: raw brier equals Baseline A raw 0.1232959246656425 vs 0.1232959246656425
+PASS  control 102 R20: raw eval_logloss equals Baseline A raw 0.41551715221993757 vs 0.41551715221993757
+PASS  control 102 R20: FedTemp single-client == Baseline A a_inv_T (exact) 0.5773124338922917 vs 0.5773124338922917 (diff 0.000e+00)
+PASS  control 102 R20: unweighted mean of one value is that value 
+PASS  control 102 R20: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 102: round 40 saved 
+PASS  control 102 R40: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 102 R40: present == all (secondary round / control) 
+PASS  control 102 R40: raw citl equals Baseline A raw -0.09568039116735276 vs -0.09568039116735276
+PASS  control 102 R40: raw ece equals Baseline A raw 0.09568039116735276 vs 0.09568039116735276
+PASS  control 102 R40: raw brier equals Baseline A raw 0.12383613633114131 vs 0.12383613633114131
+PASS  control 102 R40: raw eval_logloss equals Baseline A raw 0.42007872043350347 vs 0.42007872043350347
+PASS  control 102 R40: FedTemp single-client == Baseline A a_inv_T (exact) 0.5744760734497016 vs 0.5744760734497016 (diff 0.000e+00)
+PASS  control 102 R40: unweighted mean of one value is that value 
+PASS  control 102 R40: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 102: round 41 saved 
+PASS  control 102 R41: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 102 R41: present == all (secondary round / control) 
+PASS  control 102 R41: raw citl equals Baseline A raw -0.09078445823062423 vs -0.09078445823062423
+PASS  control 102 R41: raw ece equals Baseline A raw 0.09078445823062423 vs 0.09078445823062423
+PASS  control 102 R41: raw brier equals Baseline A raw 0.12246707108026349 vs 0.12246707108026349
+PASS  control 102 R41: raw eval_logloss equals Baseline A raw 0.4105204160970821 vs 0.4105204160970821
+PASS  control 102 R41: FedTemp single-client == Baseline A a_inv_T (exact) 0.597978506156754 vs 0.597978506156754 (diff 0.000e+00)
+PASS  control 102 R41: unweighted mean of one value is that value 
+PASS  control 102 R41: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 102: round 45 saved 
+PASS  control 102 R45: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 102 R45: present == all (secondary round / control) 
+PASS  control 102 R45: raw citl equals Baseline A raw -0.09592659502126802 vs -0.09592659502126802
+PASS  control 102 R45: raw ece equals Baseline A raw 0.09592659502126802 vs 0.09592659502126802
+PASS  control 102 R45: raw brier equals Baseline A raw 0.12374054308278783 vs 0.12374054308278783
+PASS  control 102 R45: raw eval_logloss equals Baseline A raw 0.423581021964253 vs 0.423581021964253
+PASS  control 102 R45: FedTemp single-client == Baseline A a_inv_T (exact) 0.5618656341617176 vs 0.5618656341617176 (diff 0.000e+00)
+PASS  control 102 R45: unweighted mean of one value is that value 
+PASS  control 102 R45: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 102: round 50 saved 
+PASS  control 102 R50: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 102 R50: present == all (secondary round / control) 
+PASS  control 102 R50: raw citl equals Baseline A raw -0.08793092017548988 vs -0.08793092017548988
+PASS  control 102 R50: raw ece equals Baseline A raw 0.08793092017548988 vs 0.08793092017548988
+PASS  control 102 R50: raw brier equals Baseline A raw 0.12182598784161203 vs 0.12182598784161203
+PASS  control 102 R50: raw eval_logloss equals Baseline A raw 0.40844249362422913 vs 0.40844249362422913
+PASS  control 102 R50: FedTemp single-client == Baseline A a_inv_T (exact) 0.5990341016217362 vs 0.5990341016217362 (diff 0.000e+00)
+PASS  control 102 R50: unweighted mean of one value is that value 
+PASS  control 102 R50: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 102: round 60 saved 
+PASS  control 102 R60: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 102 R60: present == all (secondary round / control) 
+PASS  control 102 R60: raw citl equals Baseline A raw -0.09227920077980659 vs -0.09227920077980659
+PASS  control 102 R60: raw ece equals Baseline A raw 0.09227920077980659 vs 0.09227920077980659
+PASS  control 102 R60: raw brier equals Baseline A raw 0.12366311345757353 vs 0.12366311345757353
+PASS  control 102 R60: raw eval_logloss equals Baseline A raw 0.4170963267845951 vs 0.4170963267845951
+PASS  control 102 R60: FedTemp single-client == Baseline A a_inv_T (exact) 0.5876422772940157 vs 0.5876422772940157 (diff 0.000e+00)
+PASS  control 102 R60: unweighted mean of one value is that value 
+PASS  control 102 R60: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  seed 102: E1 raw D_H(R40) equals copied Baseline A raw D_H 
+PASS  outage 112: config test_data_loaded is False 
+PASS  outage 112: config no_test is True 
+PASS  outage 112: seed matches 112
+PASS  outage 112: no test keys in npz 
+PASS  outage 112: FIT and EVAL disjoint 
+PASS  outage 112: shapes match the split 
+PASS  outage 112: labels binary 
+PASS  outage 112: schedule sha256 equals config 1634582e5abf6575d6a50ebc91eee9fc6b2b627cbda95a0e440c905133d594dc vs 1634582e5abf6575d6a50ebc91eee9fc6b2b627cbda95a0e440c905133d594dc
+PASS  control 112: config test_data_loaded is False 
+PASS  control 112: config no_test is True 
+PASS  control 112: seed matches 112
+PASS  control 112: no test keys in npz 
+PASS  control 112: FIT and EVAL disjoint 
+PASS  control 112: shapes match the split 
+PASS  control 112: labels binary 
+PASS  outage 112: partition_file is inside folder a0.2 phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\brfss_client_partitions_seed112.npz
+PASS  outage 112: partition_sha256 equals control 
+PASS  outage 112: client sizes/rates equal control 
+PASS  outage 112: y_val, fit_idx, ev_idx identical to control 
+PASS  control 112: partition_file is inside folder a0.2 phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\brfss_client_partitions_seed112.npz
+PASS  control 112: partition_sha256 equals control 
+PASS  control 112: client sizes/rates equal control 
+PASS  control 112: y_val, fit_idx, ev_idx identical to control 
+PASS  seed 112: assignment deterministic 
+PASS  seed 112: shard class counts equal largest-remainder targets 
+PASS  seed 112: every FIT row in exactly one shard 
+PASS  seed 112: eligibility equals the >= 10 positive / >= 10 negative rule on the targets 
+PASS  outage 112: round 20 saved 
+PASS  outage 112 R20: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 112 R20: present == all (secondary round / control) 
+PASS  outage 112 R20: raw citl equals Baseline A raw -0.028196953946537373 vs -0.028196953946537373
+PASS  outage 112 R20: raw ece equals Baseline A raw 0.029010639272516556 vs 0.029010639272516556
+PASS  outage 112 R20: raw brier equals Baseline A raw 0.10922712630736844 vs 0.10922712630736844
+PASS  outage 112 R20: raw eval_logloss equals Baseline A raw 0.34791719414427463 vs 0.34791719414427463
+PASS  outage 112 R20: FedTemp single-client == Baseline A a_inv_T (exact) 0.8838952026919078 vs 0.8838952026919078 (diff 0.000e+00)
+PASS  outage 112 R20: unweighted mean of one value is that value 
+PASS  outage 112 R20: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 112: round 40 saved 
+PASS  outage 112 R40: history available_clients equal the schedule [0, 1, 2, 4, 6, 7] vs [0, 1, 2, 4, 6, 7]
+PASS  outage 112 R40: raw citl equals Baseline A raw -0.047481594045277575 vs -0.047481594045277575
+PASS  outage 112 R40: raw ece equals Baseline A raw 0.04761428577446718 vs 0.04761428577446718
+PASS  outage 112 R40: raw brier equals Baseline A raw 0.11258454871591161 vs 0.11258454871591161
+PASS  outage 112 R40: raw eval_logloss equals Baseline A raw 0.3599039667998617 vs 0.3599039667998617
+PASS  outage 112 R40: FedTemp single-client == Baseline A a_inv_T (exact) 0.7923788290599234 vs 0.7923788290599234 (diff 0.000e+00)
+PASS  outage 112 R40: unweighted mean of one value is that value 
+PASS  outage 112 R40: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 112: round 41 saved 
+PASS  outage 112 R41: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 112 R41: present == all (secondary round / control) 
+PASS  outage 112 R41: raw citl equals Baseline A raw -0.0336918979272435 vs -0.0336918979272435
+PASS  outage 112 R41: raw ece equals Baseline A raw 0.034230414567552124 vs 0.034230414567552124
+PASS  outage 112 R41: raw brier equals Baseline A raw 0.11065483409513481 vs 0.11065483409513481
+PASS  outage 112 R41: raw eval_logloss equals Baseline A raw 0.35270720764040003 vs 0.35270720764040003
+PASS  outage 112 R41: FedTemp single-client == Baseline A a_inv_T (exact) 0.8540952596363034 vs 0.8540952596363034 (diff 0.000e+00)
+PASS  outage 112 R41: unweighted mean of one value is that value 
+PASS  outage 112 R41: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 112: round 45 saved 
+PASS  outage 112 R45: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 112 R45: present == all (secondary round / control) 
+PASS  outage 112 R45: raw citl equals Baseline A raw -0.03726189927517572 vs -0.03726189927517572
+PASS  outage 112 R45: raw ece equals Baseline A raw 0.03743874864434242 vs 0.03743874864434242
+PASS  outage 112 R45: raw brier equals Baseline A raw 0.11105551320928995 vs 0.11105551320928995
+PASS  outage 112 R45: raw eval_logloss equals Baseline A raw 0.35441362248894853 vs 0.35441362248894853
+PASS  outage 112 R45: FedTemp single-client == Baseline A a_inv_T (exact) 0.834817757441511 vs 0.834817757441511 (diff 0.000e+00)
+PASS  outage 112 R45: unweighted mean of one value is that value 
+PASS  outage 112 R45: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 112: round 50 saved 
+PASS  outage 112 R50: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 112 R50: present == all (secondary round / control) 
+PASS  outage 112 R50: raw citl equals Baseline A raw -0.03561106349180672 vs -0.03561106349180672
+PASS  outage 112 R50: raw ece equals Baseline A raw 0.03571944105650125 vs 0.03571944105650125
+PASS  outage 112 R50: raw brier equals Baseline A raw 0.11117364801895695 vs 0.11117364801895695
+PASS  outage 112 R50: raw eval_logloss equals Baseline A raw 0.35450961429810546 vs 0.35450961429810546
+PASS  outage 112 R50: FedTemp single-client == Baseline A a_inv_T (exact) 0.8401663241994266 vs 0.8401663241994266 (diff 0.000e+00)
+PASS  outage 112 R50: unweighted mean of one value is that value 
+PASS  outage 112 R50: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 112: round 60 saved 
+PASS  outage 112 R60: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 112 R60: present == all (secondary round / control) 
+PASS  outage 112 R60: raw citl equals Baseline A raw -0.040971152020597604 vs -0.040971152020597604
+PASS  outage 112 R60: raw ece equals Baseline A raw 0.040971152020597604 vs 0.040971152020597604
+PASS  outage 112 R60: raw brier equals Baseline A raw 0.11192009285895009 vs 0.11192009285895009
+PASS  outage 112 R60: raw eval_logloss equals Baseline A raw 0.35766977279911755 vs 0.35766977279911755
+PASS  outage 112 R60: FedTemp single-client == Baseline A a_inv_T (exact) 0.8092182349400265 vs 0.8092182349400265 (diff 0.000e+00)
+PASS  outage 112 R60: unweighted mean of one value is that value 
+PASS  outage 112 R60: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 112: round 20 saved 
+PASS  control 112 R20: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 112 R20: present == all (secondary round / control) 
+PASS  control 112 R20: raw citl equals Baseline A raw -0.028196953946537373 vs -0.028196953946537373
+PASS  control 112 R20: raw ece equals Baseline A raw 0.029010639272516556 vs 0.029010639272516556
+PASS  control 112 R20: raw brier equals Baseline A raw 0.10922712630736844 vs 0.10922712630736844
+PASS  control 112 R20: raw eval_logloss equals Baseline A raw 0.34791719414427463 vs 0.34791719414427463
+PASS  control 112 R20: FedTemp single-client == Baseline A a_inv_T (exact) 0.8838952026919078 vs 0.8838952026919078 (diff 0.000e+00)
+PASS  control 112 R20: unweighted mean of one value is that value 
+PASS  control 112 R20: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 112: round 40 saved 
+PASS  control 112 R40: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 112 R40: present == all (secondary round / control) 
+PASS  control 112 R40: raw citl equals Baseline A raw -0.03513997158278914 vs -0.03513997158278914
+PASS  control 112 R40: raw ece equals Baseline A raw 0.03539290445610224 vs 0.03539290445610224
+PASS  control 112 R40: raw brier equals Baseline A raw 0.11093851619693886 vs 0.11093851619693886
+PASS  control 112 R40: raw eval_logloss equals Baseline A raw 0.3537182381177327 vs 0.3537182381177327
+PASS  control 112 R40: FedTemp single-client == Baseline A a_inv_T (exact) 0.8445324205014606 vs 0.8445324205014606 (diff 0.000e+00)
+PASS  control 112 R40: unweighted mean of one value is that value 
+PASS  control 112 R40: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 112: round 41 saved 
+PASS  control 112 R41: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 112 R41: present == all (secondary round / control) 
+PASS  control 112 R41: raw citl equals Baseline A raw -0.03346466286915961 vs -0.03346466286915961
+PASS  control 112 R41: raw ece equals Baseline A raw 0.03360395208616279 vs 0.03360395208616279
+PASS  control 112 R41: raw brier equals Baseline A raw 0.11053482288508767 vs 0.11053482288508767
+PASS  control 112 R41: raw eval_logloss equals Baseline A raw 0.3525730691470347 vs 0.3525730691470347
+PASS  control 112 R41: FedTemp single-client == Baseline A a_inv_T (exact) 0.8520020923688829 vs 0.8520020923688829 (diff 0.000e+00)
+PASS  control 112 R41: unweighted mean of one value is that value 
+PASS  control 112 R41: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 112: round 45 saved 
+PASS  control 112 R45: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 112 R45: present == all (secondary round / control) 
+PASS  control 112 R45: raw citl equals Baseline A raw -0.036369736205522016 vs -0.036369736205522016
+PASS  control 112 R45: raw ece equals Baseline A raw 0.03656903785842812 vs 0.03656903785842812
+PASS  control 112 R45: raw brier equals Baseline A raw 0.11074479154893184 vs 0.11074479154893184
+PASS  control 112 R45: raw eval_logloss equals Baseline A raw 0.353598351569369 vs 0.353598351569369
+PASS  control 112 R45: FedTemp single-client == Baseline A a_inv_T (exact) 0.8379765715237573 vs 0.8379765715237573 (diff 0.000e+00)
+PASS  control 112 R45: unweighted mean of one value is that value 
+PASS  control 112 R45: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 112: round 50 saved 
+PASS  control 112 R50: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 112 R50: present == all (secondary round / control) 
+PASS  control 112 R50: raw citl equals Baseline A raw -0.03525864387893542 vs -0.03525864387893542
+PASS  control 112 R50: raw ece equals Baseline A raw 0.03572123811280584 vs 0.03572123811280584
+PASS  control 112 R50: raw brier equals Baseline A raw 0.11113006631024994 vs 0.11113006631024994
+PASS  control 112 R50: raw eval_logloss equals Baseline A raw 0.3543547424703885 vs 0.3543547424703885
+PASS  control 112 R50: FedTemp single-client == Baseline A a_inv_T (exact) 0.8444004800555498 vs 0.8444004800555498 (diff 0.000e+00)
+PASS  control 112 R50: unweighted mean of one value is that value 
+PASS  control 112 R50: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 112: round 60 saved 
+PASS  control 112 R60: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 112 R60: present == all (secondary round / control) 
+PASS  control 112 R60: raw citl equals Baseline A raw -0.04142540052335615 vs -0.04142540052335615
+PASS  control 112 R60: raw ece equals Baseline A raw 0.041425400523356165 vs 0.041425400523356165
+PASS  control 112 R60: raw brier equals Baseline A raw 0.11157648170844099 vs 0.11157648170844099
+PASS  control 112 R60: raw eval_logloss equals Baseline A raw 0.3569883552646428 vs 0.3569883552646428
+PASS  control 112 R60: FedTemp single-client == Baseline A a_inv_T (exact) 0.8066820202880656 vs 0.8066820202880656 (diff 0.000e+00)
+PASS  control 112 R60: unweighted mean of one value is that value 
+PASS  control 112 R60: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  seed 112: E1 raw D_H(R40) equals copied Baseline A raw D_H 
+PASS  outage 122: config test_data_loaded is False 
+PASS  outage 122: config no_test is True 
+PASS  outage 122: seed matches 122
+PASS  outage 122: no test keys in npz 
+PASS  outage 122: FIT and EVAL disjoint 
+PASS  outage 122: shapes match the split 
+PASS  outage 122: labels binary 
+PASS  outage 122: schedule sha256 equals config 4358edd50ec094e34f0f673f55d68d2f0fb508931385b660b8fa83730227a2c5 vs 4358edd50ec094e34f0f673f55d68d2f0fb508931385b660b8fa83730227a2c5
+PASS  control 122: config test_data_loaded is False 
+PASS  control 122: config no_test is True 
+PASS  control 122: seed matches 122
+PASS  control 122: no test keys in npz 
+PASS  control 122: FIT and EVAL disjoint 
+PASS  control 122: shapes match the split 
+PASS  control 122: labels binary 
+PASS  outage 122: partition_file is inside folder a0.2 phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\brfss_client_partitions_seed122.npz
+PASS  outage 122: partition_sha256 equals control 
+PASS  outage 122: client sizes/rates equal control 
+PASS  outage 122: y_val, fit_idx, ev_idx identical to control 
+PASS  control 122: partition_file is inside folder a0.2 phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\brfss_client_partitions_seed122.npz
+PASS  control 122: partition_sha256 equals control 
+PASS  control 122: client sizes/rates equal control 
+PASS  control 122: y_val, fit_idx, ev_idx identical to control 
+PASS  seed 122: assignment deterministic 
+PASS  seed 122: shard class counts equal largest-remainder targets 
+PASS  seed 122: every FIT row in exactly one shard 
+PASS  seed 122: eligibility equals the >= 10 positive / >= 10 negative rule on the targets 
+PASS  outage 122: round 20 saved 
+PASS  outage 122 R20: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 122 R20: present == all (secondary round / control) 
+PASS  outage 122 R20: raw citl equals Baseline A raw -0.07979313896265888 vs -0.07979313896265888
+PASS  outage 122 R20: raw ece equals Baseline A raw 0.07979313896265888 vs 0.07979313896265888
+PASS  outage 122 R20: raw brier equals Baseline A raw 0.11959268689707941 vs 0.11959268689707941
+PASS  outage 122 R20: raw eval_logloss equals Baseline A raw 0.3891524360520544 vs 0.3891524360520544
+PASS  outage 122 R20: FedTemp single-client == Baseline A a_inv_T (exact) 0.6623496729513791 vs 0.6623496729513791 (diff 0.000e+00)
+PASS  outage 122 R20: unweighted mean of one value is that value 
+PASS  outage 122 R20: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 122: round 40 saved 
+PASS  outage 122 R40: history available_clients equal the schedule [0, 1, 4, 5, 6, 8] vs [0, 1, 4, 5, 6, 8]
+PASS  outage 122 R40: raw citl equals Baseline A raw -0.10956879481853084 vs -0.10956879481853084
+PASS  outage 122 R40: raw ece equals Baseline A raw 0.10956879481853084 vs 0.10956879481853084
+PASS  outage 122 R40: raw brier equals Baseline A raw 0.12990025104828412 vs 0.12990025104828412
+PASS  outage 122 R40: raw eval_logloss equals Baseline A raw 0.45146366571713104 vs 0.45146366571713104
+PASS  outage 122 R40: FedTemp single-client == Baseline A a_inv_T (exact) 0.5308996941881281 vs 0.5308996941881281 (diff 0.000e+00)
+PASS  outage 122 R40: unweighted mean of one value is that value 
+PASS  outage 122 R40: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 122: round 41 saved 
+PASS  outage 122 R41: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 122 R41: present == all (secondary round / control) 
+PASS  outage 122 R41: raw citl equals Baseline A raw -0.0835167291629258 vs -0.0835167291629258
+PASS  outage 122 R41: raw ece equals Baseline A raw 0.08351672916292578 vs 0.08351672916292578
+PASS  outage 122 R41: raw brier equals Baseline A raw 0.12161476956780996 vs 0.12161476956780996
+PASS  outage 122 R41: raw eval_logloss equals Baseline A raw 0.398949551912415 vs 0.398949551912415
+PASS  outage 122 R41: FedTemp single-client == Baseline A a_inv_T (exact) 0.6444400754228863 vs 0.6444400754228863 (diff 0.000e+00)
+PASS  outage 122 R41: unweighted mean of one value is that value 
+PASS  outage 122 R41: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 122: round 45 saved 
+PASS  outage 122 R45: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 122 R45: present == all (secondary round / control) 
+PASS  outage 122 R45: raw citl equals Baseline A raw -0.08290785970733687 vs -0.08290785970733687
+PASS  outage 122 R45: raw ece equals Baseline A raw 0.08290785970733687 vs 0.08290785970733687
+PASS  outage 122 R45: raw brier equals Baseline A raw 0.12142426304196074 vs 0.12142426304196074
+PASS  outage 122 R45: raw eval_logloss equals Baseline A raw 0.3994201498514322 vs 0.3994201498514322
+PASS  outage 122 R45: FedTemp single-client == Baseline A a_inv_T (exact) 0.6409180970303598 vs 0.6409180970303598 (diff 0.000e+00)
+PASS  outage 122 R45: unweighted mean of one value is that value 
+PASS  outage 122 R45: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 122: round 50 saved 
+PASS  outage 122 R50: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 122 R50: present == all (secondary round / control) 
+PASS  outage 122 R50: raw citl equals Baseline A raw -0.0854693189459951 vs -0.0854693189459951
+PASS  outage 122 R50: raw ece equals Baseline A raw 0.0854693189459951 vs 0.0854693189459951
+PASS  outage 122 R50: raw brier equals Baseline A raw 0.12250217586239771 vs 0.12250217586239771
+PASS  outage 122 R50: raw eval_logloss equals Baseline A raw 0.4041053730655847 vs 0.4041053730655847
+PASS  outage 122 R50: FedTemp single-client == Baseline A a_inv_T (exact) 0.6315605362766183 vs 0.6315605362766183 (diff 0.000e+00)
+PASS  outage 122 R50: unweighted mean of one value is that value 
+PASS  outage 122 R50: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 122: round 60 saved 
+PASS  outage 122 R60: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 122 R60: present == all (secondary round / control) 
+PASS  outage 122 R60: raw citl equals Baseline A raw -0.08895764547453963 vs -0.08895764547453963
+PASS  outage 122 R60: raw ece equals Baseline A raw 0.08895764547453963 vs 0.08895764547453963
+PASS  outage 122 R60: raw brier equals Baseline A raw 0.12321628647101482 vs 0.12321628647101482
+PASS  outage 122 R60: raw eval_logloss equals Baseline A raw 0.40826478005220157 vs 0.40826478005220157
+PASS  outage 122 R60: FedTemp single-client == Baseline A a_inv_T (exact) 0.6192998690849165 vs 0.6192998690849165 (diff 0.000e+00)
+PASS  outage 122 R60: unweighted mean of one value is that value 
+PASS  outage 122 R60: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 122: round 20 saved 
+PASS  control 122 R20: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 122 R20: present == all (secondary round / control) 
+PASS  control 122 R20: raw citl equals Baseline A raw -0.07979313896265888 vs -0.07979313896265888
+PASS  control 122 R20: raw ece equals Baseline A raw 0.07979313896265888 vs 0.07979313896265888
+PASS  control 122 R20: raw brier equals Baseline A raw 0.11959268689707941 vs 0.11959268689707941
+PASS  control 122 R20: raw eval_logloss equals Baseline A raw 0.3891524360520544 vs 0.3891524360520544
+PASS  control 122 R20: FedTemp single-client == Baseline A a_inv_T (exact) 0.6623496729513791 vs 0.6623496729513791 (diff 0.000e+00)
+PASS  control 122 R20: unweighted mean of one value is that value 
+PASS  control 122 R20: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 122: round 40 saved 
+PASS  control 122 R40: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 122 R40: present == all (secondary round / control) 
+PASS  control 122 R40: raw citl equals Baseline A raw -0.08341378843160044 vs -0.08341378843160044
+PASS  control 122 R40: raw ece equals Baseline A raw 0.08341378843160044 vs 0.08341378843160044
+PASS  control 122 R40: raw brier equals Baseline A raw 0.12123768724470932 vs 0.12123768724470932
+PASS  control 122 R40: raw eval_logloss equals Baseline A raw 0.3980783402134668 vs 0.3980783402134668
+PASS  control 122 R40: FedTemp single-client == Baseline A a_inv_T (exact) 0.643834476267187 vs 0.643834476267187 (diff 0.000e+00)
+PASS  control 122 R40: unweighted mean of one value is that value 
+PASS  control 122 R40: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 122: round 41 saved 
+PASS  control 122 R41: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 122 R41: present == all (secondary round / control) 
+PASS  control 122 R41: raw citl equals Baseline A raw -0.08208203633746972 vs -0.08208203633746972
+PASS  control 122 R41: raw ece equals Baseline A raw 0.08208203633746972 vs 0.08208203633746972
+PASS  control 122 R41: raw brier equals Baseline A raw 0.12082541901810774 vs 0.12082541901810774
+PASS  control 122 R41: raw eval_logloss equals Baseline A raw 0.3960891903085334 vs 0.3960891903085334
+PASS  control 122 R41: FedTemp single-client == Baseline A a_inv_T (exact) 0.6497811254102202 vs 0.6497811254102202 (diff 0.000e+00)
+PASS  control 122 R41: unweighted mean of one value is that value 
+PASS  control 122 R41: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 122: round 45 saved 
+PASS  control 122 R45: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 122 R45: present == all (secondary round / control) 
+PASS  control 122 R45: raw citl equals Baseline A raw -0.08378227743856444 vs -0.08378227743856444
+PASS  control 122 R45: raw ece equals Baseline A raw 0.08378227743856444 vs 0.08378227743856444
+PASS  control 122 R45: raw brier equals Baseline A raw 0.12152541247959296 vs 0.12152541247959296
+PASS  control 122 R45: raw eval_logloss equals Baseline A raw 0.4000806158546117 vs 0.4000806158546117
+PASS  control 122 R45: FedTemp single-client == Baseline A a_inv_T (exact) 0.637744095135115 vs 0.637744095135115 (diff 0.000e+00)
+PASS  control 122 R45: unweighted mean of one value is that value 
+PASS  control 122 R45: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 122: round 50 saved 
+PASS  control 122 R50: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 122 R50: present == all (secondary round / control) 
+PASS  control 122 R50: raw citl equals Baseline A raw -0.08650509266463983 vs -0.08650509266463983
+PASS  control 122 R50: raw ece equals Baseline A raw 0.08650509266463983 vs 0.08650509266463983
+PASS  control 122 R50: raw brier equals Baseline A raw 0.12226015429415096 vs 0.12226015429415096
+PASS  control 122 R50: raw eval_logloss equals Baseline A raw 0.40390221502210616 vs 0.40390221502210616
+PASS  control 122 R50: FedTemp single-client == Baseline A a_inv_T (exact) 0.6261133609342975 vs 0.6261133609342975 (diff 0.000e+00)
+PASS  control 122 R50: unweighted mean of one value is that value 
+PASS  control 122 R50: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 122: round 60 saved 
+PASS  control 122 R60: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 122 R60: present == all (secondary round / control) 
+PASS  control 122 R60: raw citl equals Baseline A raw -0.09180578876413135 vs -0.09180578876413135
+PASS  control 122 R60: raw ece equals Baseline A raw 0.09180578876413134 vs 0.09180578876413134
+PASS  control 122 R60: raw brier equals Baseline A raw 0.12426627823273165 vs 0.12426627823273165
+PASS  control 122 R60: raw eval_logloss equals Baseline A raw 0.4135060433656201 vs 0.4135060433656201
+PASS  control 122 R60: FedTemp single-client == Baseline A a_inv_T (exact) 0.6063882433088355 vs 0.6063882433088355 (diff 0.000e+00)
+PASS  control 122 R60: unweighted mean of one value is that value 
+PASS  control 122 R60: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  seed 122: E1 raw D_H(R40) equals copied Baseline A raw D_H 
+PASS  outage 132: config test_data_loaded is False 
+PASS  outage 132: config no_test is True 
+PASS  outage 132: seed matches 132
+PASS  outage 132: no test keys in npz 
+PASS  outage 132: FIT and EVAL disjoint 
+PASS  outage 132: shapes match the split 
+PASS  outage 132: labels binary 
+PASS  outage 132: schedule sha256 equals config 3fdf2032384ce1f501c9a94022f5e8835094aa2ee6746a0f430a07937a4d96f7 vs 3fdf2032384ce1f501c9a94022f5e8835094aa2ee6746a0f430a07937a4d96f7
+PASS  control 132: config test_data_loaded is False 
+PASS  control 132: config no_test is True 
+PASS  control 132: seed matches 132
+PASS  control 132: no test keys in npz 
+PASS  control 132: FIT and EVAL disjoint 
+PASS  control 132: shapes match the split 
+PASS  control 132: labels binary 
+PASS  outage 132: partition_file is inside folder a0.2 phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\brfss_client_partitions_seed132.npz
+PASS  outage 132: partition_sha256 equals control 
+PASS  outage 132: client sizes/rates equal control 
+PASS  outage 132: y_val, fit_idx, ev_idx identical to control 
+PASS  control 132: partition_file is inside folder a0.2 phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\brfss_client_partitions_seed132.npz
+PASS  control 132: partition_sha256 equals control 
+PASS  control 132: client sizes/rates equal control 
+PASS  control 132: y_val, fit_idx, ev_idx identical to control 
+PASS  seed 132: assignment deterministic 
+PASS  seed 132: shard class counts equal largest-remainder targets 
+PASS  seed 132: every FIT row in exactly one shard 
+PASS  seed 132: eligibility equals the >= 10 positive / >= 10 negative rule on the targets 
+PASS  outage 132: round 20 saved 
+PASS  outage 132 R20: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 132 R20: present == all (secondary round / control) 
+PASS  outage 132 R20: raw citl equals Baseline A raw -0.03563570636197723 vs -0.03563570636197723
+PASS  outage 132 R20: raw ece equals Baseline A raw 0.03563570636197723 vs 0.03563570636197723
+PASS  outage 132 R20: raw brier equals Baseline A raw 0.10937806638529156 vs 0.10937806638529156
+PASS  outage 132 R20: raw eval_logloss equals Baseline A raw 0.3490138864502404 vs 0.3490138864502404
+PASS  outage 132 R20: FedTemp single-client == Baseline A a_inv_T (exact) 0.8412727887654854 vs 0.8412727887654854 (diff 0.000e+00)
+PASS  outage 132 R20: unweighted mean of one value is that value 
+PASS  outage 132 R20: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 132: round 40 saved 
+PASS  outage 132 R40: history available_clients equal the schedule [1, 2, 3, 4, 6, 7] vs [1, 2, 3, 4, 6, 7]
+PASS  outage 132 R40: raw citl equals Baseline A raw -0.0968059100871112 vs -0.0968059100871112
+PASS  outage 132 R40: raw ece equals Baseline A raw 0.09680591008711119 vs 0.09680591008711119
+PASS  outage 132 R40: raw brier equals Baseline A raw 0.12451554229108792 vs 0.12451554229108792
+PASS  outage 132 R40: raw eval_logloss equals Baseline A raw 0.4179576051674369 vs 0.4179576051674369
+PASS  outage 132 R40: FedTemp single-client == Baseline A a_inv_T (exact) 0.5833701860036116 vs 0.5833701860036116 (diff 0.000e+00)
+PASS  outage 132 R40: unweighted mean of one value is that value 
+PASS  outage 132 R40: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 132: round 41 saved 
+PASS  outage 132 R41: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 132 R41: present == all (secondary round / control) 
+PASS  outage 132 R41: raw citl equals Baseline A raw -0.040887744850352375 vs -0.040887744850352375
+PASS  outage 132 R41: raw ece equals Baseline A raw 0.041016391625221485 vs 0.041016391625221485
+PASS  outage 132 R41: raw brier equals Baseline A raw 0.1112975483229668 vs 0.1112975483229668
+PASS  outage 132 R41: raw eval_logloss equals Baseline A raw 0.3546085686329137 vs 0.3546085686329137
+PASS  outage 132 R41: FedTemp single-client == Baseline A a_inv_T (exact) 0.819554727063595 vs 0.819554727063595 (diff 0.000e+00)
+PASS  outage 132 R41: unweighted mean of one value is that value 
+PASS  outage 132 R41: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 132: round 45 saved 
+PASS  outage 132 R45: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 132 R45: present == all (secondary round / control) 
+PASS  outage 132 R45: raw citl equals Baseline A raw -0.03979891659472938 vs -0.03979891659472938
+PASS  outage 132 R45: raw ece equals Baseline A raw 0.039798916594729374 vs 0.039798916594729374
+PASS  outage 132 R45: raw brier equals Baseline A raw 0.11063210538269419 vs 0.11063210538269419
+PASS  outage 132 R45: raw eval_logloss equals Baseline A raw 0.3527903280826442 vs 0.3527903280826442
+PASS  outage 132 R45: FedTemp single-client == Baseline A a_inv_T (exact) 0.8199691430856357 vs 0.8199691430856357 (diff 0.000e+00)
+PASS  outage 132 R45: unweighted mean of one value is that value 
+PASS  outage 132 R45: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 132: round 50 saved 
+PASS  outage 132 R50: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 132 R50: present == all (secondary round / control) 
+PASS  outage 132 R50: raw citl equals Baseline A raw -0.03694767286269619 vs -0.03694767286269619
+PASS  outage 132 R50: raw ece equals Baseline A raw 0.03719860331879673 vs 0.03719860331879673
+PASS  outage 132 R50: raw brier equals Baseline A raw 0.11022584722311518 vs 0.11022584722311518
+PASS  outage 132 R50: raw eval_logloss equals Baseline A raw 0.3512986060698951 vs 0.3512986060698951
+PASS  outage 132 R50: FedTemp single-client == Baseline A a_inv_T (exact) 0.8337432426892697 vs 0.8337432426892697 (diff 0.000e+00)
+PASS  outage 132 R50: unweighted mean of one value is that value 
+PASS  outage 132 R50: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 132: round 60 saved 
+PASS  outage 132 R60: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 132 R60: present == all (secondary round / control) 
+PASS  outage 132 R60: raw citl equals Baseline A raw -0.03957480525910807 vs -0.03957480525910807
+PASS  outage 132 R60: raw ece equals Baseline A raw 0.039844448615544426 vs 0.039844448615544426
+PASS  outage 132 R60: raw brier equals Baseline A raw 0.11076954810143862 vs 0.11076954810143862
+PASS  outage 132 R60: raw eval_logloss equals Baseline A raw 0.35303127394125705 vs 0.35303127394125705
+PASS  outage 132 R60: FedTemp single-client == Baseline A a_inv_T (exact) 0.8226297623679673 vs 0.8226297623679673 (diff 0.000e+00)
+PASS  outage 132 R60: unweighted mean of one value is that value 
+PASS  outage 132 R60: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 132: round 20 saved 
+PASS  control 132 R20: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 132 R20: present == all (secondary round / control) 
+PASS  control 132 R20: raw citl equals Baseline A raw -0.03563570636197723 vs -0.03563570636197723
+PASS  control 132 R20: raw ece equals Baseline A raw 0.03563570636197723 vs 0.03563570636197723
+PASS  control 132 R20: raw brier equals Baseline A raw 0.10937806638529156 vs 0.10937806638529156
+PASS  control 132 R20: raw eval_logloss equals Baseline A raw 0.3490138864502404 vs 0.3490138864502404
+PASS  control 132 R20: FedTemp single-client == Baseline A a_inv_T (exact) 0.8412727887654854 vs 0.8412727887654854 (diff 0.000e+00)
+PASS  control 132 R20: unweighted mean of one value is that value 
+PASS  control 132 R20: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 132: round 40 saved 
+PASS  control 132 R40: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 132 R40: present == all (secondary round / control) 
+PASS  control 132 R40: raw citl equals Baseline A raw -0.03867877201139941 vs -0.03867877201139941
+PASS  control 132 R40: raw ece equals Baseline A raw 0.0386787720113994 vs 0.0386787720113994
+PASS  control 132 R40: raw brier equals Baseline A raw 0.1102238323303263 vs 0.1102238323303263
+PASS  control 132 R40: raw eval_logloss equals Baseline A raw 0.35202712507430983 vs 0.35202712507430983
+PASS  control 132 R40: FedTemp single-client == Baseline A a_inv_T (exact) 0.8277502139790724 vs 0.8277502139790724 (diff 0.000e+00)
+PASS  control 132 R40: unweighted mean of one value is that value 
+PASS  control 132 R40: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 132: round 41 saved 
+PASS  control 132 R41: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 132 R41: present == all (secondary round / control) 
+PASS  control 132 R41: raw citl equals Baseline A raw -0.04069671560414037 vs -0.04069671560414037
+PASS  control 132 R41: raw ece equals Baseline A raw 0.04069671560414036 vs 0.04069671560414036
+PASS  control 132 R41: raw brier equals Baseline A raw 0.11028645684164819 vs 0.11028645684164819
+PASS  control 132 R41: raw eval_logloss equals Baseline A raw 0.3525523500567921 vs 0.3525523500567921
+PASS  control 132 R41: FedTemp single-client == Baseline A a_inv_T (exact) 0.8153281273477511 vs 0.8153281273477511 (diff 0.000e+00)
+PASS  control 132 R41: unweighted mean of one value is that value 
+PASS  control 132 R41: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 132: round 45 saved 
+PASS  control 132 R45: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 132 R45: present == all (secondary round / control) 
+PASS  control 132 R45: raw citl equals Baseline A raw -0.04120814745811713 vs -0.04120814745811713
+PASS  control 132 R45: raw ece equals Baseline A raw 0.04120814745811712 vs 0.04120814745811712
+PASS  control 132 R45: raw brier equals Baseline A raw 0.11062442964321116 vs 0.11062442964321116
+PASS  control 132 R45: raw eval_logloss equals Baseline A raw 0.3535976715159693 vs 0.3535976715159693
+PASS  control 132 R45: FedTemp single-client == Baseline A a_inv_T (exact) 0.8141761976332753 vs 0.8141761976332753 (diff 0.000e+00)
+PASS  control 132 R45: unweighted mean of one value is that value 
+PASS  control 132 R45: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 132: round 50 saved 
+PASS  control 132 R50: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 132 R50: present == all (secondary round / control) 
+PASS  control 132 R50: raw citl equals Baseline A raw -0.03521343680614604 vs -0.03521343680614604
+PASS  control 132 R50: raw ece equals Baseline A raw 0.0352415598376795 vs 0.0352415598376795
+PASS  control 132 R50: raw brier equals Baseline A raw 0.10994558967307072 vs 0.10994558967307072
+PASS  control 132 R50: raw eval_logloss equals Baseline A raw 0.35101652075338824 vs 0.35101652075338824
+PASS  control 132 R50: FedTemp single-client == Baseline A a_inv_T (exact) 0.8393986372761395 vs 0.8393986372761395 (diff 0.000e+00)
+PASS  control 132 R50: unweighted mean of one value is that value 
+PASS  control 132 R50: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 132: round 60 saved 
+PASS  control 132 R60: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 132 R60: present == all (secondary round / control) 
+PASS  control 132 R60: raw citl equals Baseline A raw -0.03996180056102823 vs -0.03996180056102823
+PASS  control 132 R60: raw ece equals Baseline A raw 0.040143072844284707 vs 0.040143072844284707
+PASS  control 132 R60: raw brier equals Baseline A raw 0.11075169052739392 vs 0.11075169052739392
+PASS  control 132 R60: raw eval_logloss equals Baseline A raw 0.35371156963838646 vs 0.35371156963838646
+PASS  control 132 R60: FedTemp single-client == Baseline A a_inv_T (exact) 0.8203913389829436 vs 0.8203913389829436 (diff 0.000e+00)
+PASS  control 132 R60: unweighted mean of one value is that value 
+PASS  control 132 R60: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  seed 132: E1 raw D_H(R40) equals copied Baseline A raw D_H 
+PASS  outage 142: config test_data_loaded is False 
+PASS  outage 142: config no_test is True 
+PASS  outage 142: seed matches 142
+PASS  outage 142: no test keys in npz 
+PASS  outage 142: FIT and EVAL disjoint 
+PASS  outage 142: shapes match the split 
+PASS  outage 142: labels binary 
+PASS  outage 142: schedule sha256 equals config 80774924d3f8821a61b3f857732d9fbc40e20f2513d56c8d20ccbcbb198f42c5 vs 80774924d3f8821a61b3f857732d9fbc40e20f2513d56c8d20ccbcbb198f42c5
+PASS  control 142: config test_data_loaded is False 
+PASS  control 142: config no_test is True 
+PASS  control 142: seed matches 142
+PASS  control 142: no test keys in npz 
+PASS  control 142: FIT and EVAL disjoint 
+PASS  control 142: shapes match the split 
+PASS  control 142: labels binary 
+PASS  outage 142: partition_file is inside folder a0.2 phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\brfss_client_partitions_seed142.npz
+PASS  outage 142: partition_sha256 equals control 
+PASS  outage 142: client sizes/rates equal control 
+PASS  outage 142: y_val, fit_idx, ev_idx identical to control 
+PASS  control 142: partition_file is inside folder a0.2 phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\brfss_client_partitions_seed142.npz
+PASS  control 142: partition_sha256 equals control 
+PASS  control 142: client sizes/rates equal control 
+PASS  control 142: y_val, fit_idx, ev_idx identical to control 
+PASS  seed 142: assignment deterministic 
+PASS  seed 142: shard class counts equal largest-remainder targets 
+PASS  seed 142: every FIT row in exactly one shard 
+PASS  seed 142: eligibility equals the >= 10 positive / >= 10 negative rule on the targets 
+PASS  outage 142: round 20 saved 
+PASS  outage 142 R20: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 142 R20: present == all (secondary round / control) 
+PASS  outage 142 R20: raw citl equals Baseline A raw -0.07823551270879213 vs -0.07823551270879213
+PASS  outage 142 R20: raw ece equals Baseline A raw 0.07823551270879212 vs 0.07823551270879212
+PASS  outage 142 R20: raw brier equals Baseline A raw 0.11842855755901903 vs 0.11842855755901903
+PASS  outage 142 R20: raw eval_logloss equals Baseline A raw 0.38371006274353764 vs 0.38371006274353764
+PASS  outage 142 R20: FedTemp single-client == Baseline A a_inv_T (exact) 0.6747178265180565 vs 0.6747178265180565 (diff 0.000e+00)
+PASS  outage 142 R20: unweighted mean of one value is that value 
+PASS  outage 142 R20: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 142: round 40 saved 
+PASS  outage 142 R40: history available_clients equal the schedule [0, 1, 2, 3, 4, 5] vs [0, 1, 2, 3, 4, 5]
+PASS  outage 142 R40: raw citl equals Baseline A raw -0.1178325351537791 vs -0.1178325351537791
+PASS  outage 142 R40: raw ece equals Baseline A raw 0.11783253515377912 vs 0.11783253515377912
+PASS  outage 142 R40: raw brier equals Baseline A raw 0.13298700121820212 vs 0.13298700121820212
+PASS  outage 142 R40: raw eval_logloss equals Baseline A raw 0.48061762489386234 vs 0.48061762489386234
+PASS  outage 142 R40: FedTemp single-client == Baseline A a_inv_T (exact) 0.4843315386853795 vs 0.4843315386853795 (diff 0.000e+00)
+PASS  outage 142 R40: unweighted mean of one value is that value 
+PASS  outage 142 R40: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 142: round 41 saved 
+PASS  outage 142 R41: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 142 R41: present == all (secondary round / control) 
+PASS  outage 142 R41: raw citl equals Baseline A raw -0.08238153868767158 vs -0.08238153868767158
+PASS  outage 142 R41: raw ece equals Baseline A raw 0.08238153868767156 vs 0.08238153868767156
+PASS  outage 142 R41: raw brier equals Baseline A raw 0.12071576032439599 vs 0.12071576032439599
+PASS  outage 142 R41: raw eval_logloss equals Baseline A raw 0.39620859430015515 vs 0.39620859430015515
+PASS  outage 142 R41: FedTemp single-client == Baseline A a_inv_T (exact) 0.6467538103640962 vs 0.6467538103640962 (diff 0.000e+00)
+PASS  outage 142 R41: unweighted mean of one value is that value 
+PASS  outage 142 R41: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 142: round 45 saved 
+PASS  outage 142 R45: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 142 R45: present == all (secondary round / control) 
+PASS  outage 142 R45: raw citl equals Baseline A raw -0.08389212646807188 vs -0.08389212646807188
+PASS  outage 142 R45: raw ece equals Baseline A raw 0.08389212646807188 vs 0.08389212646807188
+PASS  outage 142 R45: raw brier equals Baseline A raw 0.12065545480614334 vs 0.12065545480614334
+PASS  outage 142 R45: raw eval_logloss equals Baseline A raw 0.39732493912171096 vs 0.39732493912171096
+PASS  outage 142 R45: FedTemp single-client == Baseline A a_inv_T (exact) 0.6362876395407522 vs 0.6362876395407522 (diff 0.000e+00)
+PASS  outage 142 R45: unweighted mean of one value is that value 
+PASS  outage 142 R45: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 142: round 50 saved 
+PASS  outage 142 R50: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 142 R50: present == all (secondary round / control) 
+PASS  outage 142 R50: raw citl equals Baseline A raw -0.08518289877268773 vs -0.08518289877268773
+PASS  outage 142 R50: raw ece equals Baseline A raw 0.08518289877268773 vs 0.08518289877268773
+PASS  outage 142 R50: raw brier equals Baseline A raw 0.12091185993661735 vs 0.12091185993661735
+PASS  outage 142 R50: raw eval_logloss equals Baseline A raw 0.3987232020170759 vs 0.3987232020170759
+PASS  outage 142 R50: FedTemp single-client == Baseline A a_inv_T (exact) 0.6321458896049437 vs 0.6321458896049437 (diff 0.000e+00)
+PASS  outage 142 R50: unweighted mean of one value is that value 
+PASS  outage 142 R50: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 142: round 60 saved 
+PASS  outage 142 R60: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 142 R60: present == all (secondary round / control) 
+PASS  outage 142 R60: raw citl equals Baseline A raw -0.08522603016558297 vs -0.08522603016558297
+PASS  outage 142 R60: raw ece equals Baseline A raw 0.08522603016558297 vs 0.08522603016558297
+PASS  outage 142 R60: raw brier equals Baseline A raw 0.12136233939970444 vs 0.12136233939970444
+PASS  outage 142 R60: raw eval_logloss equals Baseline A raw 0.40057924055214256 vs 0.40057924055214256
+PASS  outage 142 R60: FedTemp single-client == Baseline A a_inv_T (exact) 0.6313593124374328 vs 0.6313593124374328 (diff 0.000e+00)
+PASS  outage 142 R60: unweighted mean of one value is that value 
+PASS  outage 142 R60: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 142: round 20 saved 
+PASS  control 142 R20: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 142 R20: present == all (secondary round / control) 
+PASS  control 142 R20: raw citl equals Baseline A raw -0.07823551270879213 vs -0.07823551270879213
+PASS  control 142 R20: raw ece equals Baseline A raw 0.07823551270879212 vs 0.07823551270879212
+PASS  control 142 R20: raw brier equals Baseline A raw 0.11842855755901903 vs 0.11842855755901903
+PASS  control 142 R20: raw eval_logloss equals Baseline A raw 0.38371006274353764 vs 0.38371006274353764
+PASS  control 142 R20: FedTemp single-client == Baseline A a_inv_T (exact) 0.6747178265180565 vs 0.6747178265180565 (diff 0.000e+00)
+PASS  control 142 R20: unweighted mean of one value is that value 
+PASS  control 142 R20: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 142: round 40 saved 
+PASS  control 142 R40: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 142 R40: present == all (secondary round / control) 
+PASS  control 142 R40: raw citl equals Baseline A raw -0.08239210027731754 vs -0.08239210027731754
+PASS  control 142 R40: raw ece equals Baseline A raw 0.08239210027731754 vs 0.08239210027731754
+PASS  control 142 R40: raw brier equals Baseline A raw 0.11933273337058925 vs 0.11933273337058925
+PASS  control 142 R40: raw eval_logloss equals Baseline A raw 0.3935588745636792 vs 0.3935588745636792
+PASS  control 142 R40: FedTemp single-client == Baseline A a_inv_T (exact) 0.636061830874429 vs 0.636061830874429 (diff 0.000e+00)
+PASS  control 142 R40: unweighted mean of one value is that value 
+PASS  control 142 R40: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 142: round 41 saved 
+PASS  control 142 R41: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 142 R41: present == all (secondary round / control) 
+PASS  control 142 R41: raw citl equals Baseline A raw -0.08418664432145133 vs -0.08418664432145133
+PASS  control 142 R41: raw ece equals Baseline A raw 0.08418664432145133 vs 0.08418664432145133
+PASS  control 142 R41: raw brier equals Baseline A raw 0.1201097976718001 vs 0.1201097976718001
+PASS  control 142 R41: raw eval_logloss equals Baseline A raw 0.3952891500176219 vs 0.3952891500176219
+PASS  control 142 R41: FedTemp single-client == Baseline A a_inv_T (exact) 0.6398307853602689 vs 0.6398307853602689 (diff 0.000e+00)
+PASS  control 142 R41: unweighted mean of one value is that value 
+PASS  control 142 R41: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 142: round 45 saved 
+PASS  control 142 R45: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 142 R45: present == all (secondary round / control) 
+PASS  control 142 R45: raw citl equals Baseline A raw -0.08882724534005078 vs -0.08882724534005078
+PASS  control 142 R45: raw ece equals Baseline A raw 0.08882724534005076 vs 0.08882724534005076
+PASS  control 142 R45: raw brier equals Baseline A raw 0.12152157019846768 vs 0.12152157019846768
+PASS  control 142 R45: raw eval_logloss equals Baseline A raw 0.40308490481365683 vs 0.40308490481365683
+PASS  control 142 R45: FedTemp single-client == Baseline A a_inv_T (exact) 0.6167059049392583 vs 0.6167059049392583 (diff 0.000e+00)
+PASS  control 142 R45: unweighted mean of one value is that value 
+PASS  control 142 R45: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 142: round 50 saved 
+PASS  control 142 R50: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 142 R50: present == all (secondary round / control) 
+PASS  control 142 R50: raw citl equals Baseline A raw -0.09105992732847579 vs -0.09105992732847579
+PASS  control 142 R50: raw ece equals Baseline A raw 0.0910599273284758 vs 0.0910599273284758
+PASS  control 142 R50: raw brier equals Baseline A raw 0.12245686572556085 vs 0.12245686572556085
+PASS  control 142 R50: raw eval_logloss equals Baseline A raw 0.4077176699298051 vs 0.4077176699298051
+PASS  control 142 R50: FedTemp single-client == Baseline A a_inv_T (exact) 0.6066819415443443 vs 0.6066819415443443 (diff 0.000e+00)
+PASS  control 142 R50: unweighted mean of one value is that value 
+PASS  control 142 R50: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 142: round 60 saved 
+PASS  control 142 R60: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 142 R60: present == all (secondary round / control) 
+PASS  control 142 R60: raw citl equals Baseline A raw -0.08986315078926434 vs -0.08986315078926434
+PASS  control 142 R60: raw ece equals Baseline A raw 0.08986315078926434 vs 0.08986315078926434
+PASS  control 142 R60: raw brier equals Baseline A raw 0.12223578612404071 vs 0.12223578612404071
+PASS  control 142 R60: raw eval_logloss equals Baseline A raw 0.407348688167747 vs 0.407348688167747
+PASS  control 142 R60: FedTemp single-client == Baseline A a_inv_T (exact) 0.6104193271290796 vs 0.6104193271290796 (diff 0.000e+00)
+PASS  control 142 R60: unweighted mean of one value is that value 
+PASS  control 142 R60: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  seed 142: E1 raw D_H(R40) equals copied Baseline A raw D_H 
+PASS  outage 152: config test_data_loaded is False 
+PASS  outage 152: config no_test is True 
+PASS  outage 152: seed matches 152
+PASS  outage 152: no test keys in npz 
+PASS  outage 152: FIT and EVAL disjoint 
+PASS  outage 152: shapes match the split 
+PASS  outage 152: labels binary 
+PASS  outage 152: schedule sha256 equals config 5268b3686d2b11cce53f524f41b47090aba8c8708c800aad3741723327f4efb9 vs 5268b3686d2b11cce53f524f41b47090aba8c8708c800aad3741723327f4efb9
+PASS  control 152: config test_data_loaded is False 
+PASS  control 152: config no_test is True 
+PASS  control 152: seed matches 152
+PASS  control 152: no test keys in npz 
+PASS  control 152: FIT and EVAL disjoint 
+PASS  control 152: shapes match the split 
+PASS  control 152: labels binary 
+PASS  outage 152: partition_file is inside folder a0.2 phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\brfss_client_partitions_seed152.npz
+PASS  outage 152: partition_sha256 equals control 
+PASS  outage 152: client sizes/rates equal control 
+PASS  outage 152: y_val, fit_idx, ev_idx identical to control 
+PASS  control 152: partition_file is inside folder a0.2 phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\brfss_client_partitions_seed152.npz
+PASS  control 152: partition_sha256 equals control 
+PASS  control 152: client sizes/rates equal control 
+PASS  control 152: y_val, fit_idx, ev_idx identical to control 
+PASS  seed 152: assignment deterministic 
+PASS  seed 152: shard class counts equal largest-remainder targets 
+PASS  seed 152: every FIT row in exactly one shard 
+PASS  seed 152: eligibility equals the >= 10 positive / >= 10 negative rule on the targets 
+PASS  outage 152: round 20 saved 
+PASS  outage 152 R20: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 152 R20: present == all (secondary round / control) 
+PASS  outage 152 R20: raw citl equals Baseline A raw -0.05960922373587964 vs -0.05960922373587964
+PASS  outage 152 R20: raw ece equals Baseline A raw 0.05960922373587964 vs 0.05960922373587964
+PASS  outage 152 R20: raw brier equals Baseline A raw 0.1130417394928178 vs 0.1130417394928178
+PASS  outage 152 R20: raw eval_logloss equals Baseline A raw 0.36542514814321336 vs 0.36542514814321336
+PASS  outage 152 R20: FedTemp single-client == Baseline A a_inv_T (exact) 0.7254834683094022 vs 0.7254834683094022 (diff 0.000e+00)
+PASS  outage 152 R20: unweighted mean of one value is that value 
+PASS  outage 152 R20: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 152: round 40 saved 
+PASS  outage 152 R40: history available_clients equal the schedule [1, 2, 5, 6, 7, 8] vs [1, 2, 5, 6, 7, 8]
+PASS  outage 152 R40: raw citl equals Baseline A raw -0.08268825841402012 vs -0.08268825841402012
+PASS  outage 152 R40: raw ece equals Baseline A raw 0.08268825841402012 vs 0.08268825841402012
+PASS  outage 152 R40: raw brier equals Baseline A raw 0.11911932729296262 vs 0.11911932729296262
+PASS  outage 152 R40: raw eval_logloss equals Baseline A raw 0.39538957450412726 vs 0.39538957450412726
+PASS  outage 152 R40: FedTemp single-client == Baseline A a_inv_T (exact) 0.6261758170004044 vs 0.6261758170004044 (diff 0.000e+00)
+PASS  outage 152 R40: unweighted mean of one value is that value 
+PASS  outage 152 R40: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 152: round 41 saved 
+PASS  outage 152 R41: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 152 R41: present == all (secondary round / control) 
+PASS  outage 152 R41: raw citl equals Baseline A raw -0.062455772100677834 vs -0.062455772100677834
+PASS  outage 152 R41: raw ece equals Baseline A raw 0.062455772100677834 vs 0.062455772100677834
+PASS  outage 152 R41: raw brier equals Baseline A raw 0.11430826127527344 vs 0.11430826127527344
+PASS  outage 152 R41: raw eval_logloss equals Baseline A raw 0.37008175249417996 vs 0.37008175249417996
+PASS  outage 152 R41: FedTemp single-client == Baseline A a_inv_T (exact) 0.7165355997541012 vs 0.7165355997541012 (diff 0.000e+00)
+PASS  outage 152 R41: unweighted mean of one value is that value 
+PASS  outage 152 R41: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 152: round 45 saved 
+PASS  outage 152 R45: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 152 R45: present == all (secondary round / control) 
+PASS  outage 152 R45: raw citl equals Baseline A raw -0.05567274656273655 vs -0.05567274656273655
+PASS  outage 152 R45: raw ece equals Baseline A raw 0.05567274656273655 vs 0.05567274656273655
+PASS  outage 152 R45: raw brier equals Baseline A raw 0.11296229963407403 vs 0.11296229963407403
+PASS  outage 152 R45: raw eval_logloss equals Baseline A raw 0.3644715013646848 vs 0.3644715013646848
+PASS  outage 152 R45: FedTemp single-client == Baseline A a_inv_T (exact) 0.7430752594670622 vs 0.7430752594670622 (diff 0.000e+00)
+PASS  outage 152 R45: unweighted mean of one value is that value 
+PASS  outage 152 R45: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 152: round 50 saved 
+PASS  outage 152 R50: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 152 R50: present == all (secondary round / control) 
+PASS  outage 152 R50: raw citl equals Baseline A raw -0.055965910187914344 vs -0.055965910187914344
+PASS  outage 152 R50: raw ece equals Baseline A raw 0.05596591018791435 vs 0.05596591018791435
+PASS  outage 152 R50: raw brier equals Baseline A raw 0.11296048942213788 vs 0.11296048942213788
+PASS  outage 152 R50: raw eval_logloss equals Baseline A raw 0.36491860590973413 vs 0.36491860590973413
+PASS  outage 152 R50: FedTemp single-client == Baseline A a_inv_T (exact) 0.7410260024763233 vs 0.7410260024763233 (diff 0.000e+00)
+PASS  outage 152 R50: unweighted mean of one value is that value 
+PASS  outage 152 R50: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 152: round 60 saved 
+PASS  outage 152 R60: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 152 R60: present == all (secondary round / control) 
+PASS  outage 152 R60: raw citl equals Baseline A raw -0.06304326053838652 vs -0.06304326053838652
+PASS  outage 152 R60: raw ece equals Baseline A raw 0.06304326053838652 vs 0.06304326053838652
+PASS  outage 152 R60: raw brier equals Baseline A raw 0.11448969744707535 vs 0.11448969744707535
+PASS  outage 152 R60: raw eval_logloss equals Baseline A raw 0.3733770588091346 vs 0.3733770588091346
+PASS  outage 152 R60: FedTemp single-client == Baseline A a_inv_T (exact) 0.7005701060006544 vs 0.7005701060006544 (diff 0.000e+00)
+PASS  outage 152 R60: unweighted mean of one value is that value 
+PASS  outage 152 R60: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 152: round 20 saved 
+PASS  control 152 R20: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 152 R20: present == all (secondary round / control) 
+PASS  control 152 R20: raw citl equals Baseline A raw -0.05960922373587964 vs -0.05960922373587964
+PASS  control 152 R20: raw ece equals Baseline A raw 0.05960922373587964 vs 0.05960922373587964
+PASS  control 152 R20: raw brier equals Baseline A raw 0.1130417394928178 vs 0.1130417394928178
+PASS  control 152 R20: raw eval_logloss equals Baseline A raw 0.36542514814321336 vs 0.36542514814321336
+PASS  control 152 R20: FedTemp single-client == Baseline A a_inv_T (exact) 0.7254834683094022 vs 0.7254834683094022 (diff 0.000e+00)
+PASS  control 152 R20: unweighted mean of one value is that value 
+PASS  control 152 R20: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 152: round 40 saved 
+PASS  control 152 R40: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 152 R40: present == all (secondary round / control) 
+PASS  control 152 R40: raw citl equals Baseline A raw -0.05747128720365191 vs -0.05747128720365191
+PASS  control 152 R40: raw ece equals Baseline A raw 0.05747128720365191 vs 0.05747128720365191
+PASS  control 152 R40: raw brier equals Baseline A raw 0.11291250029961725 vs 0.11291250029961725
+PASS  control 152 R40: raw eval_logloss equals Baseline A raw 0.36536538652012923 vs 0.36536538652012923
+PASS  control 152 R40: FedTemp single-client == Baseline A a_inv_T (exact) 0.7302511953323358 vs 0.7302511953323358 (diff 0.000e+00)
+PASS  control 152 R40: unweighted mean of one value is that value 
+PASS  control 152 R40: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 152: round 41 saved 
+PASS  control 152 R41: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 152 R41: present == all (secondary round / control) 
+PASS  control 152 R41: raw citl equals Baseline A raw -0.06259765574152136 vs -0.06259765574152136
+PASS  control 152 R41: raw ece equals Baseline A raw 0.06259765574152135 vs 0.06259765574152135
+PASS  control 152 R41: raw brier equals Baseline A raw 0.11403404909343001 vs 0.11403404909343001
+PASS  control 152 R41: raw eval_logloss equals Baseline A raw 0.36930793397888323 vs 0.36930793397888323
+PASS  control 152 R41: FedTemp single-client == Baseline A a_inv_T (exact) 0.7176816741684391 vs 0.7176816741684391 (diff 0.000e+00)
+PASS  control 152 R41: unweighted mean of one value is that value 
+PASS  control 152 R41: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 152: round 45 saved 
+PASS  control 152 R45: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 152 R45: present == all (secondary round / control) 
+PASS  control 152 R45: raw citl equals Baseline A raw -0.05424731725086608 vs -0.05424731725086608
+PASS  control 152 R45: raw ece equals Baseline A raw 0.05424731725086609 vs 0.05424731725086609
+PASS  control 152 R45: raw brier equals Baseline A raw 0.11255985322590242 vs 0.11255985322590242
+PASS  control 152 R45: raw eval_logloss equals Baseline A raw 0.3630053429565667 vs 0.3630053429565667
+PASS  control 152 R45: FedTemp single-client == Baseline A a_inv_T (exact) 0.7491412849413859 vs 0.7491412849413859 (diff 0.000e+00)
+PASS  control 152 R45: unweighted mean of one value is that value 
+PASS  control 152 R45: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 152: round 50 saved 
+PASS  control 152 R50: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 152 R50: present == all (secondary round / control) 
+PASS  control 152 R50: raw citl equals Baseline A raw -0.05453565170142506 vs -0.05453565170142506
+PASS  control 152 R50: raw ece equals Baseline A raw 0.05453565170142507 vs 0.05453565170142507
+PASS  control 152 R50: raw brier equals Baseline A raw 0.11282644319874445 vs 0.11282644319874445
+PASS  control 152 R50: raw eval_logloss equals Baseline A raw 0.3638622654039829 vs 0.3638622654039829
+PASS  control 152 R50: FedTemp single-client == Baseline A a_inv_T (exact) 0.7498105411843041 vs 0.7498105411843041 (diff 0.000e+00)
+PASS  control 152 R50: unweighted mean of one value is that value 
+PASS  control 152 R50: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 152: round 60 saved 
+PASS  control 152 R60: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 152 R60: present == all (secondary round / control) 
+PASS  control 152 R60: raw citl equals Baseline A raw -0.06337239436247195 vs -0.06337239436247195
+PASS  control 152 R60: raw ece equals Baseline A raw 0.06337239436247195 vs 0.06337239436247195
+PASS  control 152 R60: raw brier equals Baseline A raw 0.11468693522707184 vs 0.11468693522707184
+PASS  control 152 R60: raw eval_logloss equals Baseline A raw 0.37353270357836615 vs 0.37353270357836615
+PASS  control 152 R60: FedTemp single-client == Baseline A a_inv_T (exact) 0.6982625134778198 vs 0.6982625134778198 (diff 0.000e+00)
+PASS  control 152 R60: unweighted mean of one value is that value 
+PASS  control 152 R60: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  seed 152: E1 raw D_H(R40) equals copied Baseline A raw D_H 
+PASS  outage 162: config test_data_loaded is False 
+PASS  outage 162: config no_test is True 
+PASS  outage 162: seed matches 162
+PASS  outage 162: no test keys in npz 
+PASS  outage 162: FIT and EVAL disjoint 
+PASS  outage 162: shapes match the split 
+PASS  outage 162: labels binary 
+PASS  outage 162: schedule sha256 equals config 33ec1321e0e2222f4ec0f657f81a1a05c0f74ae0f4971acf3d9ccf43c719cbea vs 33ec1321e0e2222f4ec0f657f81a1a05c0f74ae0f4971acf3d9ccf43c719cbea
+PASS  control 162: config test_data_loaded is False 
+PASS  control 162: config no_test is True 
+PASS  control 162: seed matches 162
+PASS  control 162: no test keys in npz 
+PASS  control 162: FIT and EVAL disjoint 
+PASS  control 162: shapes match the split 
+PASS  control 162: labels binary 
+PASS  outage 162: partition_file is inside folder a0.2 phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\brfss_client_partitions_seed162.npz
+PASS  outage 162: partition_sha256 equals control 
+PASS  outage 162: client sizes/rates equal control 
+PASS  outage 162: y_val, fit_idx, ev_idx identical to control 
+PASS  control 162: partition_file is inside folder a0.2 phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\brfss_client_partitions_seed162.npz
+PASS  control 162: partition_sha256 equals control 
+PASS  control 162: client sizes/rates equal control 
+PASS  control 162: y_val, fit_idx, ev_idx identical to control 
+PASS  seed 162: assignment deterministic 
+PASS  seed 162: shard class counts equal largest-remainder targets 
+PASS  seed 162: every FIT row in exactly one shard 
+PASS  seed 162: eligibility equals the >= 10 positive / >= 10 negative rule on the targets 
+PASS  outage 162: round 20 saved 
+PASS  outage 162 R20: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 162 R20: present == all (secondary round / control) 
+PASS  outage 162 R20: raw citl equals Baseline A raw -0.08432291905057486 vs -0.08432291905057486
+PASS  outage 162 R20: raw ece equals Baseline A raw 0.08432291905057485 vs 0.08432291905057485
+PASS  outage 162 R20: raw brier equals Baseline A raw 0.12140811888412066 vs 0.12140811888412066
+PASS  outage 162 R20: raw eval_logloss equals Baseline A raw 0.3980546757405456 vs 0.3980546757405456
+PASS  outage 162 R20: FedTemp single-client == Baseline A a_inv_T (exact) 0.639356682398236 vs 0.639356682398236 (diff 0.000e+00)
+PASS  outage 162 R20: unweighted mean of one value is that value 
+PASS  outage 162 R20: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 162: round 40 saved 
+PASS  outage 162 R40: history available_clients equal the schedule [2, 3, 5, 6, 8, 9] vs [2, 3, 5, 6, 8, 9]
+PASS  outage 162 R40: raw citl equals Baseline A raw -0.11936495690511796 vs -0.11936495690511796
+PASS  outage 162 R40: raw ece equals Baseline A raw 0.11936495690511797 vs 0.11936495690511797
+PASS  outage 162 R40: raw brier equals Baseline A raw 0.13422594486410255 vs 0.13422594486410255
+PASS  outage 162 R40: raw eval_logloss equals Baseline A raw 0.49006019269259654 vs 0.49006019269259654
+PASS  outage 162 R40: FedTemp single-client == Baseline A a_inv_T (exact) 0.47885333851340106 vs 0.47885333851340106 (diff 0.000e+00)
+PASS  outage 162 R40: unweighted mean of one value is that value 
+PASS  outage 162 R40: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 162: round 41 saved 
+PASS  outage 162 R41: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 162 R41: present == all (secondary round / control) 
+PASS  outage 162 R41: raw citl equals Baseline A raw -0.07901694177665508 vs -0.07901694177665508
+PASS  outage 162 R41: raw ece equals Baseline A raw 0.07901694177665508 vs 0.07901694177665508
+PASS  outage 162 R41: raw brier equals Baseline A raw 0.12103050705592458 vs 0.12103050705592458
+PASS  outage 162 R41: raw eval_logloss equals Baseline A raw 0.3956973715629081 vs 0.3956973715629081
+PASS  outage 162 R41: FedTemp single-client == Baseline A a_inv_T (exact) 0.6547884037909708 vs 0.6547884037909708 (diff 0.000e+00)
+PASS  outage 162 R41: unweighted mean of one value is that value 
+PASS  outage 162 R41: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 162: round 45 saved 
+PASS  outage 162 R45: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 162 R45: present == all (secondary round / control) 
+PASS  outage 162 R45: raw citl equals Baseline A raw -0.07600018552467662 vs -0.07600018552467662
+PASS  outage 162 R45: raw ece equals Baseline A raw 0.0760001855246766 vs 0.0760001855246766
+PASS  outage 162 R45: raw brier equals Baseline A raw 0.11991816892374871 vs 0.11991816892374871
+PASS  outage 162 R45: raw eval_logloss equals Baseline A raw 0.39094546920966305 vs 0.39094546920966305
+PASS  outage 162 R45: FedTemp single-client == Baseline A a_inv_T (exact) 0.6631984750262885 vs 0.6631984750262885 (diff 0.000e+00)
+PASS  outage 162 R45: unweighted mean of one value is that value 
+PASS  outage 162 R45: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 162: round 50 saved 
+PASS  outage 162 R50: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 162 R50: present == all (secondary round / control) 
+PASS  outage 162 R50: raw citl equals Baseline A raw -0.07948489752701317 vs -0.07948489752701317
+PASS  outage 162 R50: raw ece equals Baseline A raw 0.07948489752701317 vs 0.07948489752701317
+PASS  outage 162 R50: raw brier equals Baseline A raw 0.12128906799637602 vs 0.12128906799637602
+PASS  outage 162 R50: raw eval_logloss equals Baseline A raw 0.39648192317641867 vs 0.39648192317641867
+PASS  outage 162 R50: FedTemp single-client == Baseline A a_inv_T (exact) 0.6594696216084144 vs 0.6594696216084144 (diff 0.000e+00)
+PASS  outage 162 R50: unweighted mean of one value is that value 
+PASS  outage 162 R50: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  outage 162: round 60 saved 
+PASS  outage 162 R60: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  outage 162 R60: present == all (secondary round / control) 
+PASS  outage 162 R60: raw citl equals Baseline A raw -0.08158826091990541 vs -0.08158826091990541
+PASS  outage 162 R60: raw ece equals Baseline A raw 0.08158826091990541 vs 0.08158826091990541
+PASS  outage 162 R60: raw brier equals Baseline A raw 0.12187698634342753 vs 0.12187698634342753
+PASS  outage 162 R60: raw eval_logloss equals Baseline A raw 0.40025350643634927 vs 0.40025350643634927
+PASS  outage 162 R60: FedTemp single-client == Baseline A a_inv_T (exact) 0.6451230536891615 vs 0.6451230536891615 (diff 0.000e+00)
+PASS  outage 162 R60: unweighted mean of one value is that value 
+PASS  outage 162 R60: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 162: round 20 saved 
+PASS  control 162 R20: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 162 R20: present == all (secondary round / control) 
+PASS  control 162 R20: raw citl equals Baseline A raw -0.08432291905057486 vs -0.08432291905057486
+PASS  control 162 R20: raw ece equals Baseline A raw 0.08432291905057485 vs 0.08432291905057485
+PASS  control 162 R20: raw brier equals Baseline A raw 0.12140811888412066 vs 0.12140811888412066
+PASS  control 162 R20: raw eval_logloss equals Baseline A raw 0.3980546757405456 vs 0.3980546757405456
+PASS  control 162 R20: FedTemp single-client == Baseline A a_inv_T (exact) 0.639356682398236 vs 0.639356682398236 (diff 0.000e+00)
+PASS  control 162 R20: unweighted mean of one value is that value 
+PASS  control 162 R20: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 162: round 40 saved 
+PASS  control 162 R40: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 162 R40: present == all (secondary round / control) 
+PASS  control 162 R40: raw citl equals Baseline A raw -0.08452429995353324 vs -0.08452429995353324
+PASS  control 162 R40: raw ece equals Baseline A raw 0.08452429995353324 vs 0.08452429995353324
+PASS  control 162 R40: raw brier equals Baseline A raw 0.12230268432260698 vs 0.12230268432260698
+PASS  control 162 R40: raw eval_logloss equals Baseline A raw 0.4029420546977207 vs 0.4029420546977207
+PASS  control 162 R40: FedTemp single-client == Baseline A a_inv_T (exact) 0.6296386110384218 vs 0.6296386110384218 (diff 0.000e+00)
+PASS  control 162 R40: unweighted mean of one value is that value 
+PASS  control 162 R40: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 162: round 41 saved 
+PASS  control 162 R41: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 162 R41: present == all (secondary round / control) 
+PASS  control 162 R41: raw citl equals Baseline A raw -0.08007885759061627 vs -0.08007885759061627
+PASS  control 162 R41: raw ece equals Baseline A raw 0.08007885759061625 vs 0.08007885759061625
+PASS  control 162 R41: raw brier equals Baseline A raw 0.12064736063136469 vs 0.12064736063136469
+PASS  control 162 R41: raw eval_logloss equals Baseline A raw 0.39605209648599865 vs 0.39605209648599865
+PASS  control 162 R41: FedTemp single-client == Baseline A a_inv_T (exact) 0.6411550895831812 vs 0.6411550895831812 (diff 0.000e+00)
+PASS  control 162 R41: unweighted mean of one value is that value 
+PASS  control 162 R41: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 162: round 45 saved 
+PASS  control 162 R45: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 162 R45: present == all (secondary round / control) 
+PASS  control 162 R45: raw citl equals Baseline A raw -0.07494805074873233 vs -0.07494805074873233
+PASS  control 162 R45: raw ece equals Baseline A raw 0.07494805074873233 vs 0.07494805074873233
+PASS  control 162 R45: raw brier equals Baseline A raw 0.11963490732639782 vs 0.11963490732639782
+PASS  control 162 R45: raw eval_logloss equals Baseline A raw 0.39034939537078417 vs 0.39034939537078417
+PASS  control 162 R45: FedTemp single-client == Baseline A a_inv_T (exact) 0.6603847251139889 vs 0.6603847251139889 (diff 0.000e+00)
+PASS  control 162 R45: unweighted mean of one value is that value 
+PASS  control 162 R45: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 162: round 50 saved 
+PASS  control 162 R50: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 162 R50: present == all (secondary round / control) 
+PASS  control 162 R50: raw citl equals Baseline A raw -0.07846006670832349 vs -0.07846006670832349
+PASS  control 162 R50: raw ece equals Baseline A raw 0.07846006670832349 vs 0.07846006670832349
+PASS  control 162 R50: raw brier equals Baseline A raw 0.12094713098388957 vs 0.12094713098388957
+PASS  control 162 R50: raw eval_logloss equals Baseline A raw 0.3942721199527977 vs 0.3942721199527977
+PASS  control 162 R50: FedTemp single-client == Baseline A a_inv_T (exact) 0.6617969432724213 vs 0.6617969432724213 (diff 0.000e+00)
+PASS  control 162 R50: unweighted mean of one value is that value 
+PASS  control 162 R50: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  control 162: round 60 saved 
+PASS  control 162 R60: history available_clients equal the schedule [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] vs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS  control 162 R60: present == all (secondary round / control) 
+PASS  control 162 R60: raw citl equals Baseline A raw -0.08246439237289507 vs -0.08246439237289507
+PASS  control 162 R60: raw ece equals Baseline A raw 0.08246439237289506 vs 0.08246439237289506
+PASS  control 162 R60: raw brier equals Baseline A raw 0.1218237371556688 vs 0.1218237371556688
+PASS  control 162 R60: raw eval_logloss equals Baseline A raw 0.4009362402870263 vs 0.4009362402870263
+PASS  control 162 R60: FedTemp single-client == Baseline A a_inv_T (exact) 0.6373507559499467 vs 0.6373507559499467 (diff 0.000e+00)
+PASS  control 162 R60: unweighted mean of one value is that value 
+PASS  control 162 R60: FedBin-all histograms == pooled FIT histograms (exact) 
+PASS  seed 162: E1 raw D_H(R40) equals copied Baseline A raw D_H 
+PASS  round 20: every arm equals control for every E1 variant []
+PASS  present and all variants identical wherever all clients are present []
+
+script_sha256 fd67ffc6831de51e9b8378f883f5b420971f1b8fcf587078f9bb5311f33a9829
+imported baseline_a_temperature_scaling.py d75b4b3cada458fd2ea37ebd681447578751ccaeef929214e61181a4513cffa3
+imported analyze_baseline_a_paired.py 7e9bcf5d8a41920990623461048f51f135eecef7a663bb599c8d9d8d37109651
+python 3.13.14 numpy 2.5.2
+settings rounds=(20, 40, 41, 45, 50, 60) primary=40 bins=10 assign_salt=20261018 n_boot=10000 boot_seed=20261018 min_denom=0.001 min_elig_pos=10 min_elig_neg=10 min_seeds_for_stats=2
+alpha 0.2; seeds [92, 102, 112, 122, 132, 142, 152, 162]
+files read (sha256):
+  a0c1be6172f66c92dbe80d3d2a9205d9a8a4682e9653c4f7bc83d9afd93d4d17  phase2_baseline_validation\brfss_2025\results_alpha\confirm_analysis\baseline_a_a0.2\baseline_a_scores.csv
+  e0c57b15a40153010171f51dff025b090f67f77773f81289829b901b2108835c  phase2_baseline_validation\brfss_2025\results_alpha\confirm_analysis\paired_a0.2\paired_effects_a0.2.csv
+  0063fd164f72cf949ca5d29537ef8fbcea480db46abd9858ea34193b01359fa0  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_102\config.json
+  50806f6054e387ed7d23732d6b53278fcbaae7387b94d159fe50af27ff78dedf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_102\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_102\standard\labels_and_split.npz
+  557767f41d9a81761c78ca76b97943dc97415d3abe83d666c98aa3b9fa180185  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_102\standard\round_probs.npz
+  ef99f2d364a91a74be3a1ce6d67a0247ae57cefa1224b7cdd1acd8f5ba74fe3e  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_112\config.json
+  84d90a0b008b638c8bc38fddbdff4b1e3945562420f339dcfefe9377199f3827  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_112\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_112\standard\labels_and_split.npz
+  4e52a49852cc85b1658f33ba49a950592aef3b7fef447243e2c9c9176ae521d0  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_112\standard\round_probs.npz
+  97b279efc3c2abd06a2044d8cb57a2ed26dfb4d1fd35eb5c0d36c8b15ebb70bf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_122\config.json
+  71b9749e013210e8f27fb9ac6ca5824f7b4736242cf45f7d2a8ed9cc2a19014c  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_122\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_122\standard\labels_and_split.npz
+  4e53bad9c8c0168c9ccb46d4d600d4d0b9d8ceb27890ea60d75d1af61703ad2a  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_122\standard\round_probs.npz
+  df28ac80c22e2ca3fd3393da10b37b6009fbad10f4d1842d2882cfd1d9fbba36  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_132\config.json
+  94fa8a765f1f8fb9484e2cf96c0b41e1a47a3bac6465e57f34cefa6191095ce1  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_132\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_132\standard\labels_and_split.npz
+  b999b83c284a16f0598c6cd9f80fa8685eb62ee53cd89a890059eb3a2c1308e2  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_132\standard\round_probs.npz
+  337c6e339ff713a050a26491ab4186942e5aca6a7e5c357420d8a43a96cdf2e2  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_142\config.json
+  af72ffc19a8eacb9e5d545bcd427ed809f15ab8a408d3a780eb2e499d569333b  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_142\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_142\standard\labels_and_split.npz
+  c0099cefe95570acb1f6a871d75b0abc24b0515897b5325fc9ec0f3c6416bcb5  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_142\standard\round_probs.npz
+  464793b80ad736a45bca074e712687b0ba36740d94e6666ace71960172c3c1dc  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_152\config.json
+  9c26c71a967e9c91977866d9f396557611b88aec8543a6fbc503e74e3b6017f6  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_152\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_152\standard\labels_and_split.npz
+  0b3c80f1328655040c3b1bb8f4964e34ee781bf12b8d2d6b9edcf93703f3da0f  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_152\standard\round_probs.npz
+  ec7b68e043fd0938e762f7fab342980c6de98d6cc563d049907eba2fb18864d1  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_162\config.json
+  9763532e0561d067a2c0558cd13087545f643b3961a76583b66b1d1a2bc6573e  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_162\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_162\standard\labels_and_split.npz
+  8e04d7cf4f54f2db4dd4c37671e8cbcd8a14ca76281cc287b6ee3fc683a6ab32  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_162\standard\round_probs.npz
+  e5758967a406bc0d38c132ecc009f66394f15da6f97c97662e7d82af620ce174  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_92\config.json
+  e7e31bfbe33002c9c0ce38a2fe2bb46f9dcae87137a0bd2be566b26277906f4e  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_92\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_92\standard\labels_and_split.npz
+  52951f17e295ab5a038ccec67bf46bdd3f6fb0872ec8ee5e7afddf82f44a3afc  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_control\a0.2\seed_92\standard\round_probs.npz
+  3b935c90bf937bdfd24f488c44142f353e217d4ae99af9da0fcac9776672e762  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_102\config.json
+  db62bae130767863c1b1754a257d569caf95b59687035e6755440a3d3a722fd9  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_102\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_102\standard\labels_and_split.npz
+  22711d0d5da1fb41acf5d66fd75020628a1cd543c557359a4c0b1dd6a74d2242  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_102\standard\round_probs.npz
+  da7b1637f1e6dbb7949a6bb820112a62b7bc2796f2cac71f27cce4ad10405b57  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_112\config.json
+  8c67b4cce7390061bd317f875f5c70c3d3ac5cbad8f19ebdae5977432eb941ca  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_112\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_112\standard\labels_and_split.npz
+  d11798ae5fdd19a771434421018e3722b7a5099b80547fb1e177fc4512017f85  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_112\standard\round_probs.npz
+  6e8ce6bf2765c48a0ee2b58925bcb43ea2d93cf91e22f561ec0bd69fc8807ac4  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_122\config.json
+  526ae97f9efeec727ef2e501a7ab465d5c29bf93fd878a66684357f10597e067  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_122\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_122\standard\labels_and_split.npz
+  8baf796f5f490a6fcddb271378f7069dd47ea5ce0fb0d100facb150c6ee363a8  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_122\standard\round_probs.npz
+  11f118bc29811279f3e6535aa3506e023ed5466c910a2422220b5bd09ed19551  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_132\config.json
+  e493f12ea8483dbef3b181a575eb1ff907ebe822673c874a10ffc142192b9179  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_132\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_132\standard\labels_and_split.npz
+  af420590594d0bfdaec50bb9dcd7452f4fd582e7bb9ffd44be1ebd440b0cb313  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_132\standard\round_probs.npz
+  01b2f9c659d896ffaf670b1f6e0b24e1f32adc431bb46cd3620519e9631014ea  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_142\config.json
+  5b90b40ddd0b921fa44820a9d9d95bd8a6f4d6688fa8f290efd8752d46b1ab45  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_142\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_142\standard\labels_and_split.npz
+  ce6073c96899e86b7ef6d5fb36ec9fa28465d047e66f1afe811257dcfea1c989  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_142\standard\round_probs.npz
+  fc96d0eb44e331e772f4de769ec18a5906d8234a8505d43f7214449e0571a2c4  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_152\config.json
+  f996d65766c27291ae83916adafbc6f9c9f198c846df6ca59e58a22adecaaa93  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_152\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_152\standard\labels_and_split.npz
+  8b9d8f6c2807145336272e26d74133e450ff33eca9f288e6dce0d2beff8c6953  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_152\standard\round_probs.npz
+  ea39c6e24273ff0a65540ef3a51f786029b8e36ab01efd3d95271b0fe6449055  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_162\config.json
+  c836f14f760ab54202350822472317f69b66aafa9d873f9748ce1c88c8ab3341  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_162\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_162\standard\labels_and_split.npz
+  b45d3f2faa01d76f6fcbd2184a32c53f96c1b941164384aaf5a3f78254c5248a  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_162\standard\round_probs.npz
+  c0d0573a7e6e52e087900a90d126ae5dc8203e3b6db0bc569eb1687fa856e8c3  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_92\config.json
+  b447f1497ae41aaaed7260731af2a662f2086b2b4bb69e0604c377e2cd6a825d  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_92\standard\history.csv
+  fcae895e9769a413d2ebb3a04c767f7b0b267e4991fe93691b4c78998bb38dcf  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_92\standard\labels_and_split.npz
+  f2560a20b53f343d9d23bf75c1200a25f89193057035d19a55e4b62bd71eb162  phase2_baseline_validation\brfss_2025\results_alpha\runs_v8_confirm_outage\a0.2\seed_92\standard\round_probs.npz
+  918b3b1715d04132d65fe6a7dbc9288d3ccf243dd1bf9124f117f16b23f53b15  phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\schedule_seed102_highest_prevalence_k4_r21-40.json
+  1634582e5abf6575d6a50ebc91eee9fc6b2b627cbda95a0e440c905133d594dc  phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\schedule_seed112_highest_prevalence_k4_r21-40.json
+  4358edd50ec094e34f0f673f55d68d2f0fb508931385b660b8fa83730227a2c5  phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\schedule_seed122_highest_prevalence_k4_r21-40.json
+  3fdf2032384ce1f501c9a94022f5e8835094aa2ee6746a0f430a07937a4d96f7  phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\schedule_seed132_highest_prevalence_k4_r21-40.json
+  80774924d3f8821a61b3f857732d9fbc40e20f2513d56c8d20ccbcbb198f42c5  phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\schedule_seed142_highest_prevalence_k4_r21-40.json
+  5268b3686d2b11cce53f524f41b47090aba8c8708c800aad3741723327f4efb9  phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\schedule_seed152_highest_prevalence_k4_r21-40.json
+  33ec1321e0e2222f4ec0f657f81a1a05c0f74ae0f4971acf3d9ccf43c719cbea  phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\schedule_seed162_highest_prevalence_k4_r21-40.json
+  8fdde1c5d45ec6fff48d577b141f227bb1af4e5fd26ef74f99dafa2d34c5c1e8  phase2_baseline_validation\brfss_2025\results_alpha_confirm\a0.2\schedule_seed92_highest_prevalence_k4_r21-40.json
+written assignment 53f11517c13c29235726f891d915b62eb6ae1cfc526fbb877511b47c09402b36  e1_assignment_seed92.npz
+written assignment 74acce1bae5bc961f4dcb57e8891fb5a1ce24778c252536a7dfc5d78d2414e6b  e1_assignment_seed102.npz
+written assignment fea2066bdc241d7b9992a34421fdf629be23149f6bd7bd9dfad9422dcaea8c32  e1_assignment_seed112.npz
+written assignment e01663efece61c444332fb6043056a9646f0ad424074dfdfdaea384245cbea85  e1_assignment_seed122.npz
+written assignment 7c1f635a0dca7a47899c1189eb9314b06c03df05aad270348fb40c89fa1edd7e  e1_assignment_seed132.npz
+written assignment b58d9a91da40f3f16174acac447e491aff03c6573b0ed59cd15b6596156196bb  e1_assignment_seed142.npz
+written assignment 62d102e4f90716ed868667b4b6a0010a42737c10bf4a4ba2630e57878b08c968  e1_assignment_seed152.npz
+written assignment 47e40078b12aa7976768600335fc35a9313bd9a6694a6568a219d45b4d76f78a  e1_assignment_seed162.npz

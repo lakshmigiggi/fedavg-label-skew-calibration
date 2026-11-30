@@ -1,0 +1,123 @@
+{
+ "script": "analyze_B3.py",
+ "script_sha256": "6e1ac38cbbd3e8a825afea8cdc9548adb92094d1e2396f85847a2dce2937ca04",
+ "run_at": "2026-11-26 19:25:31 IST",
+ "protocol_sha256": "4e3b5049c8c6d17540601444fc4e11d72327e1f95768b12d19bc13f95e065341",
+ "checks_passed": 92,
+ "H3": {
+  "n": 8,
+  "mean": -0.004410303172890319,
+  "sd": 0.00028647644085824566,
+  "t_lo": -0.0046498034710430736,
+  "t_hi": -0.004170802874737565,
+  "n_neg": 8,
+  "n_pos": 0,
+  "min": -0.004758557506065903,
+  "max": -0.0039029222786337173,
+  "signflip_p": 0.0078125
+ },
+ "P1": {
+  "EVAL": {
+   "n": 8,
+   "mean": 0.0012105390889604229,
+   "sd": 0.0009357822712968782,
+   "t_lo": 0.0004282055319313353,
+   "t_hi": 0.0019928726459895103,
+   "n_neg": 0,
+   "n_pos": 8,
+   "min": 0.0001438801933405648,
+   "max": 0.0032662455090313428,
+   "signflip_p": 0.0078125
+  },
+  "E": {
+   "n": 8,
+   "mean": 0.007634817171374401,
+   "sd": 0.0008766397307996153,
+   "t_lo": 0.006901928015567872,
+   "t_hi": 0.008367706327180929,
+   "n_neg": 0,
+   "n_pos": 8,
+   "min": 0.006507564932004701,
+   "max": 0.009498159544677245,
+   "signflip_p": 0.0078125
+  }
+ },
+ "P2": {
+  "E": {
+   "n": 8,
+   "mean": -0.004410303172890319,
+   "sd": 0.00028647644085824566,
+   "t_lo": -0.0046498034710430736,
+   "t_hi": -0.004170802874737565,
+   "n_neg": 8,
+   "n_pos": 0,
+   "min": -0.004758557506065903,
+   "max": -0.0039029222786337173,
+   "signflip_p": 0.0078125
+  },
+  "EVAL": {
+   "n": 8,
+   "mean": -0.0045319392965306165,
+   "sd": 0.0003162750882132807,
+   "t_lo": -0.004796351887312736,
+   "t_hi": -0.004267526705748497,
+   "n_neg": 8,
+   "n_pos": 0,
+   "min": -0.004934651662164788,
+   "max": -0.004067379707510945,
+   "signflip_p": 0.0078125
+  }
+ },
+ "counts_only": {
+  "pi_All": 0.15052806832479698,
+  "logit_pi_All": -1.7304653322747927,
+  "m_All": -1.7395159240426237,
+  "g_a_All": -0.009050591767830962,
+  "pi_S_out": 0.14038389160707565,
+  "logit_pi_S_out": -1.8121051511320854,
+  "m_S_out": -1.8164673437473506,
+  "g_a_S_out": -0.00436219261526527,
+  "S_out_share_of_N": 0.7316489372969172,
+  "delta_m": -0.07695141970472696,
+  "delta_logit_pi": -0.08163981885729266,
+  "delta_pi": -0.010144176717721332,
+  "LA_delta": 0.009050591767830962,
+  "P2_predicted_abs_D": 0.009839729479081575
+ },
+ "decision": {
+  "H3_status": "met (pending Holm)",
+  "H3_met_unadjusted": true,
+  "section7_row_pending_Holm": "H3 met",
+  "section7_consequence": "The outage effect generalises to geographic clients.",
+  "g_a_All_near_zero": {
+   "g_a_All": -0.009050591767830962,
+   "abs_lt_0.02": true
+  },
+  "P1_holds": {
+   "EVAL": false,
+   "E": false
+  },
+  "P2": {
+   "E": {
+    "mean": -0.004410303172890319,
+    "negative": true,
+    "abs_le_v1_outage_effect_0.0335": true,
+    "predicted_abs_D_pi(1-pi)|dm|": 0.009839729479081575,
+    "ratio_abs_mean_to_prediction": 0.44821386423948417
+   },
+   "EVAL": {
+    "mean": -0.0045319392965306165,
+    "negative": true,
+    "abs_le_v1_outage_effect_0.0335": true,
+    "predicted_abs_D_pi(1-pi)|dm|": 0.009839729479081575,
+    "ratio_abs_mean_to_prediction": 0.46057559876672755
+   }
+  },
+  "delta_req_ratio": "not reported: |delta_j| = 0.00905 < 0.02 (protocol Section 5)",
+  "note": "p values unadjusted; Holm across H1a, H1b, H3, H4 is applied once B4 exists."
+ },
+ "prevalence": {
+  "E": 0.14286055647419785,
+  "EVAL": 0.15133115366651098
+ }
+}

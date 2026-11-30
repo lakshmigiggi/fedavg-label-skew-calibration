@@ -1,0 +1,8 @@
+Addendum A3 freeze record
+file            : F:\Research_work2\cbm_v10\addendum_A3_centralized_baseline.md
+sha256          : 7b810ebe495e869125fa1ce3718aca9f4b585253fdb7632e07b432dd69cef263
+checked at (IST): 2026-11-25 15:59:39
+pre-launch freeze: A3_freeze_record.json, 2026-11-25 15:46:51 IST, sha256 7b810ebe495e869125fa1ce3718aca9f4b585253fdb7632e07b432dd69cef263
+hash match with pre-launch freeze: True
+note: this file was written AFTER the batch launch (run_A3_batch.py started 2026-11-25 15:52:24 IST); the freeze that
+      precedes all runs is A3_freeze_record.json. The addendum's own 'Freeze record' line is still [FILL] (file not edited).

@@ -1,0 +1,372 @@
+PASS  training script on disk still has the frozen SHA-256 (context only; it is not executed)
+PASS  outage a0.2 s92: labels_and_split hash as frozen
+PASS  outage a0.2 s92: round_probs has rounds 1..60 and both halves
+PASS  outage a0.2 s92: probabilities finite
+PASS  outage a0.2 s92: config seed/alpha/no-test/script as expected
+PASS  outage a0.2 s92: schedule present only for outage
+PASS  outage a0.2 s102: labels_and_split hash as frozen
+PASS  outage a0.2 s102: round_probs has rounds 1..60 and both halves
+PASS  outage a0.2 s102: probabilities finite
+PASS  outage a0.2 s102: config seed/alpha/no-test/script as expected
+PASS  outage a0.2 s102: schedule present only for outage
+PASS  outage a0.2 s102: labels/split identical to first run
+PASS  outage a0.2 s112: labels_and_split hash as frozen
+PASS  outage a0.2 s112: round_probs has rounds 1..60 and both halves
+PASS  outage a0.2 s112: probabilities finite
+PASS  outage a0.2 s112: config seed/alpha/no-test/script as expected
+PASS  outage a0.2 s112: schedule present only for outage
+PASS  outage a0.2 s112: labels/split identical to first run
+PASS  outage a0.2 s122: labels_and_split hash as frozen
+PASS  outage a0.2 s122: round_probs has rounds 1..60 and both halves
+PASS  outage a0.2 s122: probabilities finite
+PASS  outage a0.2 s122: config seed/alpha/no-test/script as expected
+PASS  outage a0.2 s122: schedule present only for outage
+PASS  outage a0.2 s122: labels/split identical to first run
+PASS  outage a0.2 s132: labels_and_split hash as frozen
+PASS  outage a0.2 s132: round_probs has rounds 1..60 and both halves
+PASS  outage a0.2 s132: probabilities finite
+PASS  outage a0.2 s132: config seed/alpha/no-test/script as expected
+PASS  outage a0.2 s132: schedule present only for outage
+PASS  outage a0.2 s132: labels/split identical to first run
+PASS  outage a0.2 s142: labels_and_split hash as frozen
+PASS  outage a0.2 s142: round_probs has rounds 1..60 and both halves
+PASS  outage a0.2 s142: probabilities finite
+PASS  outage a0.2 s142: config seed/alpha/no-test/script as expected
+PASS  outage a0.2 s142: schedule present only for outage
+PASS  outage a0.2 s142: labels/split identical to first run
+PASS  outage a0.2 s152: labels_and_split hash as frozen
+PASS  outage a0.2 s152: round_probs has rounds 1..60 and both halves
+PASS  outage a0.2 s152: probabilities finite
+PASS  outage a0.2 s152: config seed/alpha/no-test/script as expected
+PASS  outage a0.2 s152: schedule present only for outage
+PASS  outage a0.2 s152: labels/split identical to first run
+PASS  outage a0.2 s162: labels_and_split hash as frozen
+PASS  outage a0.2 s162: round_probs has rounds 1..60 and both halves
+PASS  outage a0.2 s162: probabilities finite
+PASS  outage a0.2 s162: config seed/alpha/no-test/script as expected
+PASS  outage a0.2 s162: schedule present only for outage
+PASS  outage a0.2 s162: labels/split identical to first run
+PASS  outage a0.5 s92: labels_and_split hash as frozen
+PASS  outage a0.5 s92: round_probs has rounds 1..60 and both halves
+PASS  outage a0.5 s92: probabilities finite
+PASS  outage a0.5 s92: config seed/alpha/no-test/script as expected
+PASS  outage a0.5 s92: schedule present only for outage
+PASS  outage a0.5 s92: labels/split identical to first run
+PASS  outage a0.5 s102: labels_and_split hash as frozen
+PASS  outage a0.5 s102: round_probs has rounds 1..60 and both halves
+PASS  outage a0.5 s102: probabilities finite
+PASS  outage a0.5 s102: config seed/alpha/no-test/script as expected
+PASS  outage a0.5 s102: schedule present only for outage
+PASS  outage a0.5 s102: labels/split identical to first run
+PASS  outage a0.5 s112: labels_and_split hash as frozen
+PASS  outage a0.5 s112: round_probs has rounds 1..60 and both halves
+PASS  outage a0.5 s112: probabilities finite
+PASS  outage a0.5 s112: config seed/alpha/no-test/script as expected
+PASS  outage a0.5 s112: schedule present only for outage
+PASS  outage a0.5 s112: labels/split identical to first run
+PASS  outage a0.5 s122: labels_and_split hash as frozen
+PASS  outage a0.5 s122: round_probs has rounds 1..60 and both halves
+PASS  outage a0.5 s122: probabilities finite
+PASS  outage a0.5 s122: config seed/alpha/no-test/script as expected
+PASS  outage a0.5 s122: schedule present only for outage
+PASS  outage a0.5 s122: labels/split identical to first run
+PASS  outage a0.5 s132: labels_and_split hash as frozen
+PASS  outage a0.5 s132: round_probs has rounds 1..60 and both halves
+PASS  outage a0.5 s132: probabilities finite
+PASS  outage a0.5 s132: config seed/alpha/no-test/script as expected
+PASS  outage a0.5 s132: schedule present only for outage
+PASS  outage a0.5 s132: labels/split identical to first run
+PASS  outage a0.5 s142: labels_and_split hash as frozen
+PASS  outage a0.5 s142: round_probs has rounds 1..60 and both halves
+PASS  outage a0.5 s142: probabilities finite
+PASS  outage a0.5 s142: config seed/alpha/no-test/script as expected
+PASS  outage a0.5 s142: schedule present only for outage
+PASS  outage a0.5 s142: labels/split identical to first run
+PASS  outage a0.5 s152: labels_and_split hash as frozen
+PASS  outage a0.5 s152: round_probs has rounds 1..60 and both halves
+PASS  outage a0.5 s152: probabilities finite
+PASS  outage a0.5 s152: config seed/alpha/no-test/script as expected
+PASS  outage a0.5 s152: schedule present only for outage
+PASS  outage a0.5 s152: labels/split identical to first run
+PASS  outage a0.5 s162: labels_and_split hash as frozen
+PASS  outage a0.5 s162: round_probs has rounds 1..60 and both halves
+PASS  outage a0.5 s162: probabilities finite
+PASS  outage a0.5 s162: config seed/alpha/no-test/script as expected
+PASS  outage a0.5 s162: schedule present only for outage
+PASS  outage a0.5 s162: labels/split identical to first run
+PASS  outage a1 s92: labels_and_split hash as frozen
+PASS  outage a1 s92: round_probs has rounds 1..60 and both halves
+PASS  outage a1 s92: probabilities finite
+PASS  outage a1 s92: config seed/alpha/no-test/script as expected
+PASS  outage a1 s92: schedule present only for outage
+PASS  outage a1 s92: labels/split identical to first run
+PASS  outage a1 s102: labels_and_split hash as frozen
+PASS  outage a1 s102: round_probs has rounds 1..60 and both halves
+PASS  outage a1 s102: probabilities finite
+PASS  outage a1 s102: config seed/alpha/no-test/script as expected
+PASS  outage a1 s102: schedule present only for outage
+PASS  outage a1 s102: labels/split identical to first run
+PASS  outage a1 s112: labels_and_split hash as frozen
+PASS  outage a1 s112: round_probs has rounds 1..60 and both halves
+PASS  outage a1 s112: probabilities finite
+PASS  outage a1 s112: config seed/alpha/no-test/script as expected
+PASS  outage a1 s112: schedule present only for outage
+PASS  outage a1 s112: labels/split identical to first run
+PASS  outage a1 s122: labels_and_split hash as frozen
+PASS  outage a1 s122: round_probs has rounds 1..60 and both halves
+PASS  outage a1 s122: probabilities finite
+PASS  outage a1 s122: config seed/alpha/no-test/script as expected
+PASS  outage a1 s122: schedule present only for outage
+PASS  outage a1 s122: labels/split identical to first run
+PASS  outage a1 s132: labels_and_split hash as frozen
+PASS  outage a1 s132: round_probs has rounds 1..60 and both halves
+PASS  outage a1 s132: probabilities finite
+PASS  outage a1 s132: config seed/alpha/no-test/script as expected
+PASS  outage a1 s132: schedule present only for outage
+PASS  outage a1 s132: labels/split identical to first run
+PASS  outage a1 s142: labels_and_split hash as frozen
+PASS  outage a1 s142: round_probs has rounds 1..60 and both halves
+PASS  outage a1 s142: probabilities finite
+PASS  outage a1 s142: config seed/alpha/no-test/script as expected
+PASS  outage a1 s142: schedule present only for outage
+PASS  outage a1 s142: labels/split identical to first run
+PASS  outage a1 s152: labels_and_split hash as frozen
+PASS  outage a1 s152: round_probs has rounds 1..60 and both halves
+PASS  outage a1 s152: probabilities finite
+PASS  outage a1 s152: config seed/alpha/no-test/script as expected
+PASS  outage a1 s152: schedule present only for outage
+PASS  outage a1 s152: labels/split identical to first run
+PASS  outage a1 s162: labels_and_split hash as frozen
+PASS  outage a1 s162: round_probs has rounds 1..60 and both halves
+PASS  outage a1 s162: probabilities finite
+PASS  outage a1 s162: config seed/alpha/no-test/script as expected
+PASS  outage a1 s162: schedule present only for outage
+PASS  outage a1 s162: labels/split identical to first run
+PASS  control a0.2 s92: labels_and_split hash as frozen
+PASS  control a0.2 s92: round_probs has rounds 1..60 and both halves
+PASS  control a0.2 s92: probabilities finite
+PASS  control a0.2 s92: config seed/alpha/no-test/script as expected
+PASS  control a0.2 s92: schedule present only for outage
+PASS  control a0.2 s92: labels/split identical to first run
+PASS  control a0.2 s102: labels_and_split hash as frozen
+PASS  control a0.2 s102: round_probs has rounds 1..60 and both halves
+PASS  control a0.2 s102: probabilities finite
+PASS  control a0.2 s102: config seed/alpha/no-test/script as expected
+PASS  control a0.2 s102: schedule present only for outage
+PASS  control a0.2 s102: labels/split identical to first run
+PASS  control a0.2 s112: labels_and_split hash as frozen
+PASS  control a0.2 s112: round_probs has rounds 1..60 and both halves
+PASS  control a0.2 s112: probabilities finite
+PASS  control a0.2 s112: config seed/alpha/no-test/script as expected
+PASS  control a0.2 s112: schedule present only for outage
+PASS  control a0.2 s112: labels/split identical to first run
+PASS  control a0.2 s122: labels_and_split hash as frozen
+PASS  control a0.2 s122: round_probs has rounds 1..60 and both halves
+PASS  control a0.2 s122: probabilities finite
+PASS  control a0.2 s122: config seed/alpha/no-test/script as expected
+PASS  control a0.2 s122: schedule present only for outage
+PASS  control a0.2 s122: labels/split identical to first run
+PASS  control a0.2 s132: labels_and_split hash as frozen
+PASS  control a0.2 s132: round_probs has rounds 1..60 and both halves
+PASS  control a0.2 s132: probabilities finite
+PASS  control a0.2 s132: config seed/alpha/no-test/script as expected
+PASS  control a0.2 s132: schedule present only for outage
+PASS  control a0.2 s132: labels/split identical to first run
+PASS  control a0.2 s142: labels_and_split hash as frozen
+PASS  control a0.2 s142: round_probs has rounds 1..60 and both halves
+PASS  control a0.2 s142: probabilities finite
+PASS  control a0.2 s142: config seed/alpha/no-test/script as expected
+PASS  control a0.2 s142: schedule present only for outage
+PASS  control a0.2 s142: labels/split identical to first run
+PASS  control a0.2 s152: labels_and_split hash as frozen
+PASS  control a0.2 s152: round_probs has rounds 1..60 and both halves
+PASS  control a0.2 s152: probabilities finite
+PASS  control a0.2 s152: config seed/alpha/no-test/script as expected
+PASS  control a0.2 s152: schedule present only for outage
+PASS  control a0.2 s152: labels/split identical to first run
+PASS  control a0.2 s162: labels_and_split hash as frozen
+PASS  control a0.2 s162: round_probs has rounds 1..60 and both halves
+PASS  control a0.2 s162: probabilities finite
+PASS  control a0.2 s162: config seed/alpha/no-test/script as expected
+PASS  control a0.2 s162: schedule present only for outage
+PASS  control a0.2 s162: labels/split identical to first run
+PASS  control a0.5 s92: labels_and_split hash as frozen
+PASS  control a0.5 s92: round_probs has rounds 1..60 and both halves
+PASS  control a0.5 s92: probabilities finite
+PASS  control a0.5 s92: config seed/alpha/no-test/script as expected
+PASS  control a0.5 s92: schedule present only for outage
+PASS  control a0.5 s92: labels/split identical to first run
+PASS  control a0.5 s102: labels_and_split hash as frozen
+PASS  control a0.5 s102: round_probs has rounds 1..60 and both halves
+PASS  control a0.5 s102: probabilities finite
+PASS  control a0.5 s102: config seed/alpha/no-test/script as expected
+PASS  control a0.5 s102: schedule present only for outage
+PASS  control a0.5 s102: labels/split identical to first run
+PASS  control a0.5 s112: labels_and_split hash as frozen
+PASS  control a0.5 s112: round_probs has rounds 1..60 and both halves
+PASS  control a0.5 s112: probabilities finite
+PASS  control a0.5 s112: config seed/alpha/no-test/script as expected
+PASS  control a0.5 s112: schedule present only for outage
+PASS  control a0.5 s112: labels/split identical to first run
+PASS  control a0.5 s122: labels_and_split hash as frozen
+PASS  control a0.5 s122: round_probs has rounds 1..60 and both halves
+PASS  control a0.5 s122: probabilities finite
+PASS  control a0.5 s122: config seed/alpha/no-test/script as expected
+PASS  control a0.5 s122: schedule present only for outage
+PASS  control a0.5 s122: labels/split identical to first run
+PASS  control a0.5 s132: labels_and_split hash as frozen
+PASS  control a0.5 s132: round_probs has rounds 1..60 and both halves
+PASS  control a0.5 s132: probabilities finite
+PASS  control a0.5 s132: config seed/alpha/no-test/script as expected
+PASS  control a0.5 s132: schedule present only for outage
+PASS  control a0.5 s132: labels/split identical to first run
+PASS  control a0.5 s142: labels_and_split hash as frozen
+PASS  control a0.5 s142: round_probs has rounds 1..60 and both halves
+PASS  control a0.5 s142: probabilities finite
+PASS  control a0.5 s142: config seed/alpha/no-test/script as expected
+PASS  control a0.5 s142: schedule present only for outage
+PASS  control a0.5 s142: labels/split identical to first run
+PASS  control a0.5 s152: labels_and_split hash as frozen
+PASS  control a0.5 s152: round_probs has rounds 1..60 and both halves
+PASS  control a0.5 s152: probabilities finite
+PASS  control a0.5 s152: config seed/alpha/no-test/script as expected
+PASS  control a0.5 s152: schedule present only for outage
+PASS  control a0.5 s152: labels/split identical to first run
+PASS  control a0.5 s162: labels_and_split hash as frozen
+PASS  control a0.5 s162: round_probs has rounds 1..60 and both halves
+PASS  control a0.5 s162: probabilities finite
+PASS  control a0.5 s162: config seed/alpha/no-test/script as expected
+PASS  control a0.5 s162: schedule present only for outage
+PASS  control a0.5 s162: labels/split identical to first run
+PASS  control a1 s92: labels_and_split hash as frozen
+PASS  control a1 s92: round_probs has rounds 1..60 and both halves
+PASS  control a1 s92: probabilities finite
+PASS  control a1 s92: config seed/alpha/no-test/script as expected
+PASS  control a1 s92: schedule present only for outage
+PASS  control a1 s92: labels/split identical to first run
+PASS  control a1 s102: labels_and_split hash as frozen
+PASS  control a1 s102: round_probs has rounds 1..60 and both halves
+PASS  control a1 s102: probabilities finite
+PASS  control a1 s102: config seed/alpha/no-test/script as expected
+PASS  control a1 s102: schedule present only for outage
+PASS  control a1 s102: labels/split identical to first run
+PASS  control a1 s112: labels_and_split hash as frozen
+PASS  control a1 s112: round_probs has rounds 1..60 and both halves
+PASS  control a1 s112: probabilities finite
+PASS  control a1 s112: config seed/alpha/no-test/script as expected
+PASS  control a1 s112: schedule present only for outage
+PASS  control a1 s112: labels/split identical to first run
+PASS  control a1 s122: labels_and_split hash as frozen
+PASS  control a1 s122: round_probs has rounds 1..60 and both halves
+PASS  control a1 s122: probabilities finite
+PASS  control a1 s122: config seed/alpha/no-test/script as expected
+PASS  control a1 s122: schedule present only for outage
+PASS  control a1 s122: labels/split identical to first run
+PASS  control a1 s132: labels_and_split hash as frozen
+PASS  control a1 s132: round_probs has rounds 1..60 and both halves
+PASS  control a1 s132: probabilities finite
+PASS  control a1 s132: config seed/alpha/no-test/script as expected
+PASS  control a1 s132: schedule present only for outage
+PASS  control a1 s132: labels/split identical to first run
+PASS  control a1 s142: labels_and_split hash as frozen
+PASS  control a1 s142: round_probs has rounds 1..60 and both halves
+PASS  control a1 s142: probabilities finite
+PASS  control a1 s142: config seed/alpha/no-test/script as expected
+PASS  control a1 s142: schedule present only for outage
+PASS  control a1 s142: labels/split identical to first run
+PASS  control a1 s152: labels_and_split hash as frozen
+PASS  control a1 s152: round_probs has rounds 1..60 and both halves
+PASS  control a1 s152: probabilities finite
+PASS  control a1 s152: config seed/alpha/no-test/script as expected
+PASS  control a1 s152: schedule present only for outage
+PASS  control a1 s152: labels/split identical to first run
+PASS  control a1 s162: labels_and_split hash as frozen
+PASS  control a1 s162: round_probs has rounds 1..60 and both halves
+PASS  control a1 s162: probabilities finite
+PASS  control a1 s162: config seed/alpha/no-test/script as expected
+PASS  control a1 s162: schedule present only for outage
+PASS  control a1 s162: labels/split identical to first run
+PASS  a0.2 s92: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a0.2 s92: arms differ from round 21
+PASS  a0.2 s102: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a0.2 s102: arms differ from round 21
+PASS  a0.2 s112: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a0.2 s112: arms differ from round 21
+PASS  a0.2 s122: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a0.2 s122: arms differ from round 21
+PASS  a0.2 s132: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a0.2 s132: arms differ from round 21
+PASS  a0.2 s142: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a0.2 s142: arms differ from round 21
+PASS  a0.2 s152: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a0.2 s152: arms differ from round 21
+PASS  a0.2 s162: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a0.2 s162: arms differ from round 21
+PASS  a0.5 s92: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a0.5 s92: arms differ from round 21
+PASS  a0.5 s102: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a0.5 s102: arms differ from round 21
+PASS  a0.5 s112: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a0.5 s112: arms differ from round 21
+PASS  a0.5 s122: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a0.5 s122: arms differ from round 21
+PASS  a0.5 s132: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a0.5 s132: arms differ from round 21
+PASS  a0.5 s142: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a0.5 s142: arms differ from round 21
+PASS  a0.5 s152: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a0.5 s152: arms differ from round 21
+PASS  a0.5 s162: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a0.5 s162: arms differ from round 21
+PASS  a1 s92: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a1 s92: arms differ from round 21
+PASS  a1 s102: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a1 s102: arms differ from round 21
+PASS  a1 s112: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a1 s112: arms differ from round 21
+PASS  a1 s122: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a1 s122: arms differ from round 21
+PASS  a1 s132: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a1 s132: arms differ from round 21
+PASS  a1 s142: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a1 s142: arms differ from round 21
+PASS  a1 s152: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a1 s152: arms differ from round 21
+PASS  a1 s162: rounds 1-20 probabilities bit-identical across arms (EVAL and FIT)
+PASS  a1 s162: arms differ from round 21
+PASS  slope/intercept fits converged for all 5760 run-split-rounds (non-ok: 0)
+PASS  per-round cross-check hist_citl: max |diff| 7.106e-12 <= 1e-06 over 2880 values
+PASS  per-round cross-check rcal_citl: max |diff| 7.106e-12 <= 1e-06 over 2880 values
+PASS  per-round cross-check rcal_ece: max |diff| 7.106e-12 <= 1e-06 over 2880 values
+PASS  per-round cross-check rcal_brier: max |diff| 2.776e-17 <= 1e-06 over 2880 values
+PASS  per-round cross-check rcal_logloss: max |diff| 1.110e-16 <= 1e-06 over 2880 values
+PASS  per-round cross-check hist_pcr_ece: max |diff| 7.106e-12 <= 1e-06 over 2880 values
+PASS  per-round cross-check hist_pcr_brier: max |diff| 2.776e-17 <= 1e-06 over 2880 values
+PASS  per-round cross-check slope_scores_b: max |diff| 7.772e-16 <= 1e-06 over 2880 values
+PASS  per-round cross-check slope_scores_a: max |diff| 2.665e-15 <= 1e-06 over 2880 values
+PASS  per-round cross-check slope_scores_a1: max |diff| 2.220e-16 <= 1e-06 over 2880 values
+PASS  D_citl exactly 0 in rounds 1-20 for all 24 pairs and both halves
+PASS  D_abs_citl exactly 0 in rounds 1-20 for all 24 pairs and both halves
+PASS  D_ece exactly 0 in rounds 1-20 for all 24 pairs and both halves
+PASS  D_brier exactly 0 in rounds 1-20 for all 24 pairs and both halves
+PASS  D_logloss exactly 0 in rounds 1-20 for all 24 pairs and both halves
+PASS  D_slope_b exactly 0 in rounds 1-20 for all 24 pairs and both halves
+PASS  D_intercept_a exactly 0 in rounds 1-20 for all 24 pairs and both halves
+PASS  D_intercept_a1 exactly 0 in rounds 1-20 for all 24 pairs and both halves
+PASS  pair-level D_citl (24 pairs x 3 windows) matches primary_pair_table.csv: max |diff| 7.542e-13
+PASS  A OUT 0.2: negative/positive seed counts match existing summary
+PASS  A OUT 0.5: negative/positive seed counts match existing summary
+PASS  A OUT 1: negative/positive seed counts match existing summary
+PASS  A OUT seed_avg: negative/positive seed counts match existing summary
+PASS  A ER 0.2: negative/positive seed counts match existing summary
+PASS  A ER 0.5: negative/positive seed counts match existing summary
+PASS  A ER 1: negative/positive seed counts match existing summary
+PASS  A ER seed_avg: negative/positive seed counts match existing summary
+PASS  A LR 0.2: negative/positive seed counts match existing summary
+PASS  A LR 0.5: negative/positive seed counts match existing summary
+PASS  A LR 1: negative/positive seed counts match existing summary
+PASS  A LR seed_avg: negative/positive seed counts match existing summary
+PASS  deterministic statistics (mean, SD, t interval, sign-flip p) match primary_summary.csv: max |diff| 1.259e-13
+PASS  reliability bins match saved round_calibration.csv at rounds (20, 30, 40, 41, 45, 50, 60): max |diff| 3.339e-11
+
+370 checks, 0 failed

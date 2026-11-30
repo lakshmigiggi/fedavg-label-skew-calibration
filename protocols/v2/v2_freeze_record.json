@@ -1,0 +1,15 @@
+{
+  "protocol_file": "cbm_v10/protocol_v2.md",
+  "version": "v2.1 (final text for freezing)",
+  "sha256": "4e3b5049c8c6d17540601444fc4e11d72327e1f95768b12d19bc13f95e065341",
+  "size_bytes": 14305,
+  "protocol_last_write_local": "2026-11-25 19:55:26 IST",
+  "frozen_at_IST": "2026-11-25 19:58:32 IST",
+  "status": "adopted by the authors",
+  "checks_at_freeze": {
+    "fill_markers": 0,
+    "line3": "**Version:** v2.1 (final text for freezing). Replaces the earlier v2.0 draft and the 19:27 v2.1 draft."
+  },
+  "written_by": "Claude (AI assistant) at the authors' instruction, before any v2 run",
+  "note": "Do not edit protocol_v2.md after this record; log changes in its Section 11."
+}
